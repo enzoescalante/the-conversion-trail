@@ -1,0 +1,72 @@
+name: Nightly publish
+# Phase 5: once a night, if anything changed (a Publish in the /admin editor or a code change),
+# walk all 14 stops on phone, tablet and desktop, and only if that passes, ask Netlify to build and
+# publish (through the build hook pasted into the NETLIFY_BUILD_HOOK secret; no Netlify key needed). Clinicians see changes the next morning. To publish right away, use
+# "Run workflow" on this page in GitHub.
+on:
+  # The nightly timer is switched off in this repository. To turn it on in your own copy,
+  # remove the "#" in front of the next two lines.
+  # schedule:
+  #   - cron: '0 7 * * *'   # 2 AM Eastern in winter, 3 AM in summer
+  workflow_dispatch:
+    inputs:
+      force:
+        description: Publish even if nothing changed
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+  actions: read
+
+concurrency:
+  group: publish
+  cancel-in-progress: false
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      go: ${{ steps.plan.outputs.go }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - id: plan
+        run: node scripts/publish-plan.mjs
+        env:
+          NETLIFY_BUILD_HOOK: ${{ secrets.NETLIFY_BUILD_HOOK }}
+          GITHUB_TOKEN: ${{ github.token }}
+          PUBLISH_CAP: ${{ vars.PUBLISH_CAP }}
+          FORCE: ${{ inputs.force }}
+
+  quality:
+    needs: plan
+    if: needs.plan.outputs.go == 'true'
+    uses: ./.github/workflows/quality.yml
+
+  publish:
+    needs: [plan, quality]
+    if: needs.plan.outputs.go == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Make sure main has not moved since the walk
+        run: |
+          now=$(git ls-remote origin refs/heads/main | cut -f1)
+          if [ "$now" != "$GITHUB_SHA" ]; then
+            echo "main changed during tonight's walk; the newer version is walked and published tomorrow night." >> "$GITHUB_STEP_SUMMARY"
+            exit 1
+          fi
+      - name: Ask Netlify to publish
+        run: |
+          # A POST with an empty body; the title shows in Netlify's Deploys list.
+          curl -fsS -X POST -d '{}' -o /dev/null \
+            "${NETLIFY_BUILD_HOOK}?trigger_branch=main&trigger_title=Nightly+publish+of+${GITHUB_SHA::7}"
+          echo "Asked Netlify to publish ${GITHUB_SHA::7}. It appears in Netlify's Deploys list in a minute or two." >> "$GITHUB_STEP_SUMMARY"
+        env:
+          NETLIFY_BUILD_HOOK: ${{ secrets.NETLIFY_BUILD_HOOK }}

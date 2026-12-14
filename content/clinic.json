@@ -1,0 +1,9 @@
+{
+  "clinicName": "Law Clinic",
+  "clinicShort": "Clinic",
+  "caseSystem": "Case System",
+  "approver": "Director",
+  "clinicCc": "Clinic file inbox; clinic contact inbox",
+  "homeState": "Pennsylvania",
+  "targetState": "Delaware"
+}

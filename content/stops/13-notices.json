@@ -1,0 +1,59 @@
+{
+  "n": 13,
+  "label": "Notices",
+  "title": "Newspaper notices and annual obligations",
+  "when": "April to June · and every year after",
+  "lede": "These are the company's responsibilities going forward. Publication is outside what the clinic does, but the clinic must tell the client about it in writing.",
+  "client": [
+    "Places the two newspaper notices and keeps the proofs of publication with the corporate records.",
+    "Sets recurring calendar reminders for March 1 (Delaware) and June 30 (Pennsylvania).",
+    "Pays the Delaware registered agent each year."
+  ],
+  "clinic": [
+    "Put each obligation in an email, with the deadline and the consequence of missing it.",
+    "Do not place the notices for the client. Tell them how.",
+    "Note in {{caseSystem}} what was handed off and when."
+  ],
+  "matter": [
+    "<strong>Publication.</strong> A foreign corporation advertises its intention to register, or its registration, in two newspapers of general circulation, one a legal journal if possible. Before or after filing. Proofs go in the minute book, not to the Department of State. {{badge:verified}} The clinic pointed its client to the legal journal and a general paper in the county of the registered office. {{badge:clinic}}",
+    "<strong>Pennsylvania annual report.</strong> Corporations, including registered foreign ones, file by June 30 each year. $7. Missing it can cost the registration. {{badge:verified}}",
+    "<strong>Delaware franchise tax and annual report.</strong> Due March 1. $50 report fee. Late: $200 plus 1.5% a month. {{badge:verified}}",
+    "<strong>Method.</strong> Authorized shares method on 10,000,000 shares: $85,165. Assumed par value capital method: usually the $400 minimum for a small company. {{badge:verified}}"
+  ],
+  "commsLead": "Fold these into the close-out email at the next stop so the client has everything in one place.",
+  "comms": {
+    "to": "Members A, B and C",
+    "cc": "{{clinicCc}}",
+    "subject": "{{clinicShort}}: Acme, Corp., Publication and Annual Filings",
+    "body": [
+      "Pennsylvania requires the company to advertise its foreign registration in two newspapers of general circulation in the county of its registered office, one of which should be the county legal journal. Once both run, request proofs of publication and keep them with the corporate records. They are not filed with the state.",
+      "Please also calendar two annual deadlines: Delaware franchise tax and annual report by March 1, and the Pennsylvania annual report by June 30."
+    ]
+  },
+  "pack": [
+    {
+      "document": "Proofs of publication (2)",
+      "status": "Client obtains, keeps with minutes"
+    },
+    {
+      "document": "Annual deadline reminders",
+      "status": "Client calendars"
+    }
+  ],
+  "hazard": "The first Delaware franchise tax notice. It will show the authorized shares method. Remind the client of the alternative before they pay.",
+  "auth": "<span class=\"mono\">15 Pa.C.S. § 4124(b)</span> (cross-referenced in <span class=\"mono\">§ 412(c)</span>) and Department of State guidance; Pennsylvania annual report schedule; Delaware franchise tax pages {{badge:verified}}",
+  "ask": [
+    {
+      "who": "client",
+      "question": "Have you placed both notices and asked each paper for a proof of publication?"
+    },
+    {
+      "who": "client",
+      "question": "Who at the company owns the March 1 and June 30 deadlines?"
+    },
+    {
+      "who": "yourself",
+      "question": "Did I put each obligation in writing, with its deadline?"
+    }
+  ]
+}

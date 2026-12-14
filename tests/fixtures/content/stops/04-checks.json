@@ -1,0 +1,68 @@
+{
+  "n": 4,
+  "label": "Checks",
+  "title": "Pre-filing checks",
+  "when": "February · weeks 4 to 5",
+  "lede": "Four things have to be settled before the charter can be finalized. Two of them are the client's job, so ask early and say exactly what you need back.",
+  "client": [
+    "Picks a Delaware registered agent from the state's list and engages it under the future corporate name, not the LLC's name.",
+    "Sends the agent's exact legal name and Delaware street address.",
+    "Talks to an accountant about the tax side of becoming a corporation."
+  ],
+  "clinic": [
+    "Send the weekly status update even when the only news is \"waiting on the registered agent.\"",
+    "Log the open item in the tracker and in the weekly {{caseSystem}} comment.",
+    "Tell the client in writing that tax advice is outside the clinic's scope and to consult a tax advisor."
+  ],
+  "matter": [
+    "<strong>Delaware agent.</strong> The charter must name a registered office and agent in Delaware. {{badge:inferred}} Annual fees commonly run $50 to $300. {{badge:clinic}}",
+    "<strong>Pennsylvania good standing.</strong> Look Acme up on the state business search: active, annual reports current, record matches the operating agreement.",
+    "<strong>Names.</strong> Check \"Acme, Corp.\" in Delaware and in Pennsylvania, since the corporation registers back in. Keep the backup ready.",
+    "<strong>Pennsylvania office.</strong> A registered foreign corporation must keep a Pennsylvania registered office, which can be its place of business. Acme uses its existing address. {{badge:verified}}"
+  ],
+  "commsLead": "An action email. Put the ask in the subject line, number the steps, and say what is blocked until it is done.",
+  "comms": {
+    "to": "Member A",
+    "cc": "{{clinicCc}}",
+    "subject": "[ACTION REQUIRED] {{clinicShort}}: Acme, LLC, Delaware Registered Agent Request",
+    "body": [
+      "Delaware requires every corporation to name a registered agent with a physical address in the state. We cannot finalize the Certificate of Incorporation or the filings until you have chosen one.",
+      "1. Review Delaware's list of registered agents. 2. Pick a provider; most charge a flat annual fee. 3. Sign up under the name \"Acme, Corp.\" 4. Send me the agent's exact legal name and Delaware address.",
+      "This is separate from Acme's Pennsylvania address, which already serves as its registered office here. No action is needed there."
+    ]
+  },
+  "pack": [
+    {
+      "document": "Registered agent confirmation",
+      "status": "From client"
+    },
+    {
+      "document": "PA business search printout",
+      "status": "Saved to file"
+    },
+    {
+      "document": "Name availability checks, DE and PA",
+      "status": "Saved to file"
+    }
+  ],
+  "hazard": "Agent engaged under the LLC's name. The agent serves the corporation, so the sign-up should use the corporate name.",
+  "auth": "<span class=\"mono\">15 Pa.C.S. § 411(f)</span> {{badge:verified}} · <span class=\"mono\">8 Del. C. § 102(a)(2)</span> {{badge:inferred}}",
+  "ask": [
+    {
+      "who": "client",
+      "question": "Which Delaware registered agent did you choose? What is its exact legal name and street address?"
+    },
+    {
+      "who": "client",
+      "question": "Do you have an accountant, and have you talked with them about becoming a C corporation?"
+    },
+    {
+      "who": "yourself",
+      "question": "Is the LLC active and current on its Pennsylvania annual report? Does the state record match the operating agreement?"
+    },
+    {
+      "who": "yourself",
+      "question": "Is \"Acme, Corp.\" available in both states?"
+    }
+  ]
+}

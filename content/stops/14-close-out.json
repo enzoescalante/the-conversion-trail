@@ -1,0 +1,65 @@
+{
+  "n": 14,
+  "label": "Close-out",
+  "title": "Close out the matter",
+  "when": "Apr. 5 · trail's end",
+  "lede": "The representation ends on purpose, in writing. The close-out email says it is over, lists what remains the company's job, and tells the client how to come back.",
+  "client": [
+    "Receives the final documents and the close-out email.",
+    "Fills out the client satisfaction survey.",
+    "Reapplies to the clinic for any new need, such as review of the revised license."
+  ],
+  "clinic": [
+    "Send the close-out email from the clinic template. It does not require attorney review before sending.",
+    "Include the client satisfaction survey.",
+    "Set the {{caseSystem}} matter status to Closed.",
+    "Make sure every email and final document is in {{caseSystem}} and the file, with final status names.",
+    "Finish your time entries and the last {{caseSystem}} comment."
+  ],
+  "matter": [
+    "Final set for the client: plan and member consent, stamped Delaware certificates, Pennsylvania filings, bylaws, board consent, stock certificates and ledger, stockholders' agreement.",
+    "State the three open items clearly: publication, annual reports, license amendment.",
+    "State that the file is closed and the clinic is no longer monitoring deadlines."
+  ],
+  "commsLead": "The last email. Congratulate, conclude, list, invite.",
+  "comms": {
+    "to": "Members A, B and C",
+    "cc": "{{clinicCc}}",
+    "subject": "{{clinicShort}}: Close Out + Important Information",
+    "body": [
+      "Congratulations again on completing the conversion. Acme, Corp. became a Delaware corporation effective {EFFY}.",
+      "I am writing to let you know that our representation has concluded and your file will be closed. Three items remain the company's responsibility: 1. the two-newspaper publication, 2. the Pennsylvania annual report due each June 30 and the Delaware franchise tax due each March 1, 3. the license amendment to reference Acme, Corp.",
+      "I have enjoyed working with you. If you have other requests for services, please reapply to the clinic. A short satisfaction survey is linked below."
+    ]
+  },
+  "pack": [
+    {
+      "document": "Close-out email with survey",
+      "status": "Sent"
+    },
+    {
+      "document": "{{caseSystem}} matter",
+      "status": "Closed"
+    },
+    {
+      "document": "Final document set",
+      "status": "Delivered"
+    }
+  ],
+  "hazard": "A file that never closes. Without a close-out email the client may assume the clinic is still watching the June 30 and March 1 deadlines.",
+  "auth": "Closing procedures: clinic syllabus {{badge:clinic}}",
+  "ask": [
+    {
+      "who": "yourself",
+      "question": "Is everything in {{caseSystem}}: every email, the final documents, all my time?"
+    },
+    {
+      "who": "yourself",
+      "question": "Is anything outstanding before I send the close-out?"
+    },
+    {
+      "who": "client",
+      "question": "Would you take two minutes for the satisfaction survey?"
+    }
+  ]
+}

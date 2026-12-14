@@ -1,0 +1,77 @@
+{
+  "n": 8,
+  "label": "Sign",
+  "title": "Set the effective date and sign bucket 1",
+  "when": "Mar. 15 · signing day",
+  "lede": "Pick an effective date and treat it as the creek on the map. Everything that approves the conversion is dated before it. Everything the corporation does is dated on or after it. This is the hardest thing to explain to a client, so do not explain the process. Send buckets.",
+  "client": [
+    "Every member signs the unanimous written consent and the plan. Counterparts are fine.",
+    "Member A alone signs the Certificate of Conversion (authorized person), the Certificate of Incorporation (incorporator) and the Pennsylvania foreign registration (president).",
+    "Uses one signing date on everything and leaves the printed effective date alone."
+  ],
+  "clinic": [
+    "Send only attorney-approved documents. Rename to PENDING CLIENT APPROVAL, then COMPLETED CLIENT SIGNED as signatures come back.",
+    "Put instructions in two places: the email, and comments on the documents showing where to sign, who signs, where to date, and what date to write. Mark exhibits \"reference copy, do not sign.\"",
+    "Check every returned signature page before scheduling the filing meeting.",
+    "Save the signed set to the file and the emails to {{caseSystem}}."
+  ],
+  "matter": [
+    "<strong>Approval.</strong> The members' consent approves the plan, charter, bylaws, unit conversion, directors and officers. Delaware accepts the approval the LLC's documents and home law require. {{badge:verified}}",
+    "<strong>Future effective date.</strong> Delaware allows one up to the 90th day after filing. Pennsylvania's statement can carry a delayed date, and the conversion is effective on the later of the two states' times. Use the same date in both. {{badge:verified}}",
+    "File early so there is room for a rejection and a second try. {{badge:clinic}}"
+  ],
+  "commsLead": "The signing email. Number the documents, say who signs each and in what capacity, and give the date rule in one line.",
+  "comms": {
+    "to": "Members A, B and C",
+    "cc": "{{clinicCc}}",
+    "subject": "[ACTION REQUIRED] {{clinicShort}}: Acme, LLC, Conversion Documents for Signature",
+    "body": [
+      "The conversion documents are final and ready to sign. I have attached four. Only the first needs all three signatures.",
+      "1. Plan of Conversion: all three of you sign on the signature page. The attachments are for your review and are not signed. 2. Certificate of Incorporation: Member A alone, as Incorporator. 3. Certificate of Conversion: Member A alone, as Authorized Person. 4. Foreign Registration Statement: Member A alone, as President.",
+      "One date on everything: the day you sign. The {EFF} dates already printed in the documents are the date the conversion takes effect. Please leave those as they are. Once everything is back, we will schedule the filing meeting."
+    ]
+  },
+  "tool": "dates",
+  "pack": [
+    {
+      "document": "Members' unanimous consent",
+      "status": "Completed and executed"
+    },
+    {
+      "document": "Plan of Conversion",
+      "status": "Completed and executed"
+    },
+    {
+      "document": "Certificate of Conversion",
+      "status": "Client signed"
+    },
+    {
+      "document": "Certificate of Incorporation",
+      "status": "Client signed"
+    },
+    {
+      "document": "Foreign Registration Statement",
+      "status": "Client signed"
+    }
+  ],
+  "hazard": "A member signs an exhibit, or changes the printed effective date to the signing date. Both are easy mistakes when the instructions live only in the email, which is why the comments go on the documents themselves.",
+  "auth": "<span class=\"mono\">8 Del. C. §§ 103(d), 265(d), (h)</span>; <span class=\"mono\">15 Pa.C.S. § 355(b)(3), (g)</span> {{badge:verified}}",
+  "ask": [
+    {
+      "who": "client",
+      "question": "Which day will the three of you sign?"
+    },
+    {
+      "who": "client",
+      "question": "Is it clear which pages each of you signs, and which you only read?"
+    },
+    {
+      "who": "attorney",
+      "question": "Is this effective date far enough out for both states to review?"
+    },
+    {
+      "who": "yourself",
+      "question": "Did every signature page come back complete, with a date before the effective date?"
+    }
+  ]
+}

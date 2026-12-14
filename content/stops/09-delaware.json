@@ -1,0 +1,64 @@
+{
+  "n": 9,
+  "label": "Delaware",
+  "title": "The filing meeting: Delaware",
+  "when": "Mar. 18 · filing meeting, part 1",
+  "lede": "Online state filings are done together, in person or on Zoom, with student and client both looking at the screen before anything is submitted. Never by phone. The client files and pays.",
+  "client": [
+    "Shares their screen, uploads the two signed certificates through Delaware's Document Upload Service, enters the future effective date, and pays by card.",
+    "Asked beforehand: \"how much is this going to cost me?\" Have the answer ready."
+  ],
+  "clinic": [
+    "Schedule one meeting for both states. Send the calendar invite with what the client should have open and in hand.",
+    "Walk the client through each screen. Read the confirmation page together before submitting.",
+    "Save the submission confirmation. Rename documents FILED, SUBMITTED and later FILED, CONFIRMED when the stamped copies arrive.",
+    "Leave a {{caseSystem}} note the same day."
+  ],
+  "matter": [
+    "<strong>Two documents, filed simultaneously.</strong> A one-page Certificate of Conversion and the Certificate of Incorporation. {{badge:verified}}",
+    "<strong>Conversion certificate states:</strong> date and jurisdiction of formation (Pennsylvania, March 4, 2024), name and type before filing (Acme, LLC), the corporation's name (Acme, Corp.), and the plan-approval statement. Signed by any one authorized person. {{badge:verified}}",
+    "<strong>Fees.</strong> $184 for the conversion, $109 minimum for a one-page charter, $9 for each added page. {{badge:verified}}",
+    "In the clinic's filing the card was not charged until Delaware reviewed and accepted the documents. {{badge:clinic}}"
+  ],
+  "commsLead": "Send the fee breakdown before the meeting, with the schedule attached.",
+  "comms": {
+    "to": "Member A",
+    "cc": "{{clinicCc}}",
+    "subject": "Delaware Filing Fee Breakdown: Acme, Corp.",
+    "body": [
+      "Attached is the Delaware Division of Corporations fee schedule. Based on the current drafts: Certificate of Conversion (1 page) $184. Certificate of Incorporation (3 pages) $127. Delaware total $311. Pennsylvania adds $320, for about $631 in state fees.",
+      "The charter runs $109 for the first page plus $9 for each additional page."
+    ]
+  },
+  "tool": "fees",
+  "pack": [
+    {
+      "document": "Certificate of Conversion",
+      "status": "Filed, submitted"
+    },
+    {
+      "document": "Certificate of Incorporation",
+      "status": "Filed, submitted"
+    },
+    {
+      "document": "Delaware confirmation",
+      "status": "Saved to file"
+    }
+  ],
+  "hazard": "Filing only one certificate, or with mismatched names. Delaware requires both together, and the corporation's name must match across them exactly.",
+  "auth": "<span class=\"mono\">8 Del. C. § 265(b), (c), (i)</span>; Delaware fee schedule revised Aug. 1, 2026 {{badge:verified}} · Filing-meeting rule: clinic syllabus {{badge:clinic}}",
+  "ask": [
+    {
+      "who": "client",
+      "question": "Do you have the signed PDFs and a payment card ready for the meeting?"
+    },
+    {
+      "who": "client",
+      "question": "Before you submit, will you read the corporation's name back to me exactly as it appears?"
+    },
+    {
+      "who": "attorney",
+      "question": "Do you want to join the filing meeting or review the confirmation after?"
+    }
+  ]
+}

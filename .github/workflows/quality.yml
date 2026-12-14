@@ -1,0 +1,57 @@
+name: Quality checks
+# Phase 4: walks the whole trail on a phone, a tablet and a desktop, with an accessibility check
+# on every screen. The report is saved with each run.
+#
+# When it runs: before every publish (the nightly publish calls it and publishes only if it passes),
+# and whenever someone presses "Run workflow" on this page. It no longer runs on each save to the
+# repo, because one walk uses about 36 of GitHub's free monthly minutes for private repos.
+# Nothing reaches clinicians unwalked.
+on:
+  workflow_dispatch:
+    inputs:
+      rehearse:
+        description: Rehearse an editor save (rewords the text on the test machine only, then runs every check; nothing is saved or published)
+        type: boolean
+        default: false
+  workflow_call:
+    inputs:
+      rehearse:
+        type: boolean
+        default: false
+
+jobs:
+  walk:
+    # each screen size walks on its own machine at the same time
+    strategy:
+      fail-fast: false
+      matrix:
+        size: [phone, tablet, desktop]
+    name: walk (${{ matrix.size }})
+    runs-on: ubuntu-latest
+    # room for the slowest machines; the walk itself stops after 45 minutes (playwright.config.js)
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      # Only when "Rehearse an editor save" is ticked on a manual run: proves that text saved in the
+      # /admin editor passes the check and the walk. The reworded text never leaves this machine.
+      - name: Rehearse an editor save
+        if: ${{ inputs.rehearse }}
+        run: node tests/rehearse-editor-save.mjs
+      # The code still builds the trail the same way, and the live content is sound. Text changed in
+      # the /admin editor passes; see scripts/check-stops.mjs.
+      - run: npm run check
+      - run: npx playwright install --with-deps chromium
+      - run: npx playwright test --project=${{ matrix.size }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: quality-report-${{ matrix.size }}
+          path: |
+            playwright-report/
+            test-results/
+          retention-days: 7

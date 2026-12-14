@@ -1,0 +1,75 @@
+import { defineConfig } from 'vite';
+import fs from 'node:fs';
+import { fileURLToPath } from 'node:url';
+import { VitePWA } from 'vite-plugin-pwa';
+import trailContent from './trail-content.js';
+
+const here = (p) => fileURLToPath(new URL(p, import.meta.url));
+
+export default defineConfig({
+  base: './',
+  plugins: [
+    trailContent(),
+    // Phase 5: the trail installs like an app on a phone, tablet or computer and keeps working offline.
+    // A new version is picked up by itself the next time the trail is opened online.
+    VitePWA({
+      registerType: 'autoUpdate',
+      injectRegister: 'script-defer',
+      manifest: {
+        name: 'The Conversion Trail',
+        short_name: 'Conversion Trail',
+        description: 'A teaching walk through converting a Pennsylvania LLC into a Delaware corporation, with Wilma the black Lab.',
+        start_url: './',
+        scope: './',
+        display: 'standalone',
+        orientation: 'any',
+        background_color: '#1d2a14',
+        theme_color: '#1d2a14',
+        icons: [
+          { src: 'icons/icon-192.png', sizes: '192x192', type: 'image/png' },
+          { src: 'icons/icon-512.png', sizes: '512x512', type: 'image/png' },
+          { src: 'icons/maskable-512.png', sizes: '512x512', type: 'image/png', purpose: 'maskable' },
+        ],
+      },
+      workbox: {
+        // Everything the walk needs, saved on the first visit. The sharper big-screen art, the sample
+        // document pictures and the Word templates are saved the first time they are used.
+        globPatterns: ['index.html', 'assets/**/*.{js,css}', 'js/**/*.js', 'fonts/**/*', 'img/*.webp', 'icons/icon-192.png'],
+        globIgnores: ['admin/**', 'img/dos-*.webp'],
+        maximumFileSizeToCacheInBytes: 4 * 1024 * 1024,
+        navigateFallback: 'index.html',
+        // The /admin editor always comes from the network, so editors see the latest version.
+        navigateFallbackDenylist: [/\/admin(\/|$)/],
+        cleanupOutdatedCaches: true,
+        runtimeCaching: [
+          { urlPattern: /\/img\/2x\/.*\.webp$/, handler: 'CacheFirst', options: { cacheName: 'trail-art-2x', expiration: { maxEntries: 20 } } },
+          { urlPattern: /\/img\/dos-\d+\.webp(\?.*)?$/, handler: 'CacheFirst', options: { cacheName: 'trail-doc-pictures', expiration: { maxEntries: 40 } } },
+          { urlPattern: /\/templates\/.*$/, handler: 'StaleWhileRevalidate', options: { cacheName: 'trail-templates', expiration: { maxEntries: 40 } } },
+        ],
+      },
+    }),
+    // The /admin editor is not part of the installable trail: keep the app's manifest and
+    // offline helper off that page.
+    {
+      name: 'admin-without-pwa',
+      apply: 'build',
+      enforce: 'post',
+      closeBundle() {
+        const file = here('./dist/admin/index.html');
+        if (!fs.existsSync(file)) return;
+        const html = fs.readFileSync(file, 'utf8')
+          .replace(/<link rel="manifest"[^>]*>/g, '')
+          .replace(/<script id="vite-plugin-pwa:register-sw"[^>]*><\/script>/g, '');
+        fs.writeFileSync(file, html);
+      },
+    },
+  ],
+  build: {
+    outDir: 'dist',
+    assetsInlineLimit: 0,
+    rollupOptions: {
+      // The trail itself, and the content editor at /admin.
+      input: { main: here('./index.html'), admin: here('./admin/index.html') },
+    },
+  },
+});

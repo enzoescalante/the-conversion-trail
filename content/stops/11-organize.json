@@ -1,0 +1,73 @@
+{
+  "n": 11,
+  "label": "Organize",
+  "title": "Organize the corporation: bucket 2",
+  "when": "Apr. 1 · effective date",
+  "lede": "Acme, Corp. now exists. It is the same entity with the same history, assets and debts. Three internal documents are signed on or after this date. None is filed anywhere.",
+  "client": [
+    "All three directors sign the organizational board consent.",
+    "The company and every stockholder sign the stockholders' agreement. Member A signs twice: for the company and individually.",
+    "Member A signs each stock certificate twice, as president and as secretary. Holders do not sign."
+  ],
+  "clinic": [
+    "Send bucket 2 with the same discipline as bucket 1: who signs, where, in what capacity, what date.",
+    "Check every date on the returned documents. Anything dated before {EFF} gets re-signed.",
+    "Assemble the minute book index for the client.",
+    "Rename to COMPLETED AND EXECUTED and save."
+  ],
+  "matter": [
+    "<strong>Board consent.</strong> Acknowledges the conversion, confirms the charter and bylaws, confirms the directors and officers named in the plan, approves certificated shares and the form of certificate, opens the stock ledger, covers banking and fiscal year. Section 265(l) already deems the plan's actions approved; the consent gives the minute book a clean start. {{badge:verified}} {{badge:clinic}}",
+    "<strong>Bylaws.</strong> Took effect with the conversion because they were part of the approved plan. {{badge:verified}}",
+    "<strong>Stock.</strong> Units converted at the effective time as the plan provides. Certificates C-1 to C-3 for 500,000, 300,000 and 200,000 shares, two officer signatures each, logged in the ledger. {{badge:verified}}",
+    "<strong>Licensor shares.</strong> Not issued now. They issue from the authorized pool when the license is signed. Recalculate if anything else is issued first. {{badge:clinic}}"
+  ],
+  "commsLead": "The second signature email. Say plainly that these are internal documents and that nothing here is filed.",
+  "comms": {
+    "to": "Members A, B and C",
+    "cc": "{{clinicCc}}",
+    "subject": "[ACTION NEEDED] Acme, Corp.: Signature Documents and Next Steps",
+    "body": [
+      "Now that the filings are in and effective {EFF}, three more documents need your signatures. They are internal only and are dated {EFF} or later.",
+      "Stockholders' Agreement: Member A signs twice, once for the Company as President and once as a stockholder. Members B and C sign once. Leave the blank joinder page blank. Stock certificates: Member A signs each twice, as President and as Secretary. Organizational Consent: all three of you sign as directors.",
+      "Two reminders: Pennsylvania requires newspaper notices of the foreign registration, and the license should now be updated to name Acme, Corp. Details follow in my next email."
+    ]
+  },
+  "pack": [
+    {
+      "document": "Organizational board consent",
+      "status": "Completed and executed"
+    },
+    {
+      "document": "Stock certificates C-1 to C-3",
+      "status": "Issued"
+    },
+    {
+      "document": "Stock ledger",
+      "status": "Opened"
+    },
+    {
+      "document": "Stockholders' agreement",
+      "status": "Completed and executed"
+    },
+    {
+      "document": "Stamped state filings",
+      "status": "Filed, confirmed"
+    }
+  ],
+  "hazard": "A stock certificate dated before the effective date. The corporation did not exist yet. Date it {EFF} or later.",
+  "auth": "<span class=\"mono\">8 Del. C. §§ 158, 265(j), (l)</span>; <span class=\"mono\">15 Pa.C.S. § 356(a)(10)-(11)</span> {{badge:verified}} · <span class=\"mono\">8 Del. C. § 141(f)</span> {{badge:inferred}}",
+  "ask": [
+    {
+      "who": "client",
+      "question": "Are you signing these today or later? They must be dated on or after the effective date."
+    },
+    {
+      "who": "yourself",
+      "question": "Is every date on the returned documents on or after the effective date?"
+    },
+    {
+      "who": "attorney",
+      "question": "Anything else you want in the minute book before I assemble it?"
+    }
+  ]
+}

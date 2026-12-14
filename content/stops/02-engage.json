@@ -1,0 +1,71 @@
+{
+  "n": 2,
+  "label": "Engage",
+  "title": "Intro meeting and engagement letter",
+  "when": "Jan. 14 to 22 · week 1",
+  "lede": "Meet the client, write it up, get the scope approved, and get the engagement letter signed by every member. Nothing substantive starts before that.",
+  "client": [
+    "Attends the 30-minute intro meeting and explains the business, the members, and why they want a corporation.",
+    "Every member signs the engagement letter. Until they do, the company is not a clinic client.",
+    "Completes any program enrollment forms the clinic requires."
+  ],
+  "clinic": [
+    "After the meeting, leave a detailed {{caseSystem}} note: situation, pertinent facts, specific requests, legally relevant details.",
+    "Recommend the engagement letter type yourself (for Acme, the company template) and discuss it with your partner.",
+    "Meet your supervising attorney to discuss the facts and get approval on how to proceed.",
+    "Draft the letter from the approved template. Your partner reviews it for accuracy before it goes out.",
+    "No substantive advice or services until the letter is fully executed."
+  ],
+  "matter": [
+    "Scope the letter to the conversion and its organizational documents. State that tax and valuation advice are outside the engagement.",
+    "Ask for every signed company document now: operating agreement, amendments, consents, loans, leases, licenses."
+  ],
+  "commsLead": "Send the letter with plain signing instructions. Then confirm receipt and say what happens next.",
+  "comms": {
+    "to": "Members A, B and C",
+    "cc": "{{clinicCc}}",
+    "subject": "{{clinicShort}}: Engagement Letter, Acme, LLC",
+    "body": [
+      "Attached is the engagement letter outlining your relationship with the clinic and the services we will provide. Please read it and check that everything is correct. Each of you signs. Return the signed copy to me at this address.",
+      "So we can begin as soon as it is signed, please also send the operating agreement, any amendments, and any contract or license the company has signed."
+    ]
+  },
+  "pack": [
+    {
+      "document": "{{caseSystem}} intake note",
+      "status": "Done"
+    },
+    {
+      "document": "Engagement letter (company template)",
+      "status": "Completed and executed"
+    },
+    {
+      "document": "Operating agreement and signed documents",
+      "status": "Requested"
+    }
+  ],
+  "hazard": "One member signs for all. The letter needs every member. A matter with a silent co-founder stalled here and again at signing.",
+  "auth": "Engagement letter rules and the post-meeting note: clinic syllabus {{badge:clinic}}",
+  "ask": [
+    {
+      "who": "client",
+      "question": "Why a corporation, and why now? Is an investor or a licensor asking for it?"
+    },
+    {
+      "who": "client",
+      "question": "Who owns what today, and where is that written down?"
+    },
+    {
+      "who": "client",
+      "question": "Is anything about to be signed in the company's name, such as a license, loan or lease?"
+    },
+    {
+      "who": "partner",
+      "question": "I recommend the company engagement letter for Acme, with this scope. What do you think?"
+    },
+    {
+      "who": "partner",
+      "question": "Will you check the letter for names, scope and signature blocks before it goes out?"
+    }
+  ]
+}

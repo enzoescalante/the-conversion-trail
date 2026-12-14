@@ -1,0 +1,63 @@
+{
+  "n": 7,
+  "label": "Review",
+  "title": "Partner review, then attorney review",
+  "when": "Late February to early March · weeks 7 to 9",
+  "lede": "This stop is pure clinic procedure and it is where most of the calendar time goes. Nothing reaches the client until both reviews are done.",
+  "client": [
+    "Waits. Receives weekly updates saying the packet is in review."
+  ],
+  "clinic": [
+    "<strong>Partner first.</strong> Your partner reviews every substantive draft as another associate would: accuracy, internal consistency, fit with the client's goals. Not a rewrite, but they raise anything that looks wrong.",
+    "<strong>Then the attorney.</strong> Send the whole packet with a cover email that lists each document, explains your drafting choices, and flags the points where you most want a second view.",
+    "Be ready to explain your reasoning. Bring a recommendation, not \"what should we do?\"",
+    "Each kick-back becomes the next DRAFT V[n]. When approved, rename to COMPLETED ATTY APPROVED.",
+    "Update the weekly {{caseSystem}} comment: \"draft pending attorney review.\""
+  ],
+  "matter": [
+    "Cross-check the packet against itself: names, share numbers, officer titles, effective date and registered agent must match in every document.",
+    "Confirm the Certificate of Conversion includes the statement that all provisions of the plan will be approved before it takes effect. The clinic's notes say Delaware's fill-in form leaves it out. {{badge:verified}} {{badge:clinic}}",
+    "Recheck filing fees against the live schedules and tell the attorney the total."
+  ],
+  "commsLead": "The internal cover email matters as much as any client email. Model: list, explain, flag.",
+  "comms": {
+    "to": "Supervising attorney",
+    "cc": "Partner",
+    "subject": "Acme: Conversion Packet for Your Review and Approval",
+    "body": [
+      "Attached: Plan of Conversion with exhibits, Certificate of Incorporation, Certificate of Conversion, Bylaws, Stockholders' Agreement, Organizational Consent, stock certificates, and the Pennsylvania field maps. My partner has reviewed each.",
+      "Summary: 1,000 units convert into 1,000,000 shares at 500,000 / 300,000 / 200,000. 10,000,000 authorized. Three directors, Member A in all officer roles. State filing fees come to about $631.",
+      "How I handled open items: [exhibits, the § 265(c)(4) statement, exculpation, who signs certificates, EIN timing, franchise tax]. The point I would most value your view on: [one issue]."
+    ]
+  },
+  "pack": [
+    {
+      "document": "Entire packet",
+      "status": "Pending attorney approval, then attorney approved"
+    },
+    {
+      "document": "Internal executive summary",
+      "status": "Updated"
+    },
+    {
+      "document": "Fee estimate",
+      "status": "Verified against live schedules"
+    }
+  ],
+  "hazard": "Sending the attorney a draft your partner has not read. The supervising attorney's role is final review, not catching what partner review should have caught.",
+  "auth": "Partner document review and question protocol: clinic syllabus. Status labels: matter file convention. {{badge:clinic}} · <span class=\"mono\">8 Del. C. § 265(c)(4)</span> {{badge:verified}}",
+  "ask": [
+    {
+      "who": "partner",
+      "question": "If you were the client, what in this packet would confuse you?"
+    },
+    {
+      "who": "yourself",
+      "question": "Do the names, share numbers, officer titles, effective date and agent match in every document?"
+    },
+    {
+      "who": "attorney",
+      "question": "Here are my open points and my recommendation on each. Where would you do it differently?"
+    }
+  ]
+}

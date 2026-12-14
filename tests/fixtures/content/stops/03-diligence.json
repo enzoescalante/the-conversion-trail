@@ -1,0 +1,71 @@
+{
+  "n": 3,
+  "label": "Diligence",
+  "title": "Questionnaire, diligence and route",
+  "when": "Late January · weeks 2 to 3",
+  "lede": "Start with a short questionnaire, not a draft. Then read every signed document. Every liability the LLC has follows it into the corporation, and the operating agreement controls the vote.",
+  "client": [
+    "Answers seven short questions: name and backup, directors, officers, authorized shares and how units convert, any third party owed equity, registered office and agent, purpose.",
+    "Joins a call for the harder items: par value, incorporator, fiscal year, vesting, tax."
+  ],
+  "clinic": [
+    "Follow the question protocol: research, analyze, form a recommendation, talk to your partner, then bring your analysis to the supervising attorney.",
+    "Send the supervising attorney the draft questionnaire with an internal executive summary: what you have, what is outstanding, filings and fees, open items for the call.",
+    "Partner reviews the questionnaire before the attorney sees it. Send to the client only after attorney approval.",
+    "Raise the matter at the weekly case review and at grand rounds."
+  ],
+  "matter": [
+    "<strong>Vote.</strong> Acme's operating agreement requires unanimous consent for a conversion. The statutory default is a majority of votes cast by members entitled to vote, unless the agreement says otherwise. {{badge:verified}}",
+    "<strong>Ownership.</strong> Units are current at 500 / 300 / 200. If they were stale, fix them first with a separate member consent, then convert pro rata. {{badge:clinic}}",
+    "<strong>Third parties.</strong> Read assignment, consent and equity clauses in loans, leases and the draft license. By statute a conversion is not a transfer, but a contract can say otherwise. {{badge:inferred}}",
+    "<strong>Route.</strong> A conversion keeps one entity and turns units into stock. A domestication only changes the state. Merger and asset contribution are for states without a conversion statute. Pennsylvania and Delaware both allow conversion. {{badge:verified}}"
+  ],
+  "commsLead": "Keep the client email short and invite a call. Clients do not return long written Q and As.",
+  "comms": {
+    "to": "Members A, B and C",
+    "cc": "{{clinicCc}}",
+    "subject": "{{clinicShort}}: Acme, LLC, Delaware Formation Questions for Your Review",
+    "body": [
+      "Attached is a one-page list of seven questions about the new corporation. Short answers are fine. Once you return it, I would like to set up a call to work through a few items that are easier to discuss than to write out.",
+      "One note on timing: please hold off on signing the technology license. Our recommendation is to complete the conversion first and sign the license afterward in the corporation's name. I will explain why on the call."
+    ]
+  },
+  "pack": [
+    {
+      "document": "Formation questionnaire",
+      "status": "Completed, attorney approved"
+    },
+    {
+      "document": "Internal executive summary",
+      "status": "Living document"
+    },
+    {
+      "document": "Open items tracker",
+      "status": "Living document"
+    }
+  ],
+  "hazard": "Promising a timeline before reading the license. Its assignment and equity terms can dictate the order of everything that follows.",
+  "auth": "<span class=\"mono\">15 Pa.C.S. §§ 325(c), 351(a)(3), 353(a)(1), 356(a)</span>; <span class=\"mono\">8 Del. C. § 265(a)-(b), (f)</span> {{badge:verified}}",
+  "ask": [
+    {
+      "who": "client",
+      "question": "What name do you want, and what is your backup?"
+    },
+    {
+      "who": "client",
+      "question": "Who will be the directors and officers?"
+    },
+    {
+      "who": "client",
+      "question": "Is anyone besides the three of you owed equity now or soon?"
+    },
+    {
+      "who": "yourself",
+      "question": "What vote does the operating agreement require, and can I point to the section?"
+    },
+    {
+      "who": "attorney",
+      "question": "Here is my read of the license's assignment and equity clauses. Do you agree we convert first and sign the license after?"
+    }
+  ]
+}

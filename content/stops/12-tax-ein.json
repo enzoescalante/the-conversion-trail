@@ -1,0 +1,64 @@
+{
+  "n": 12,
+  "label": "Tax & EIN",
+  "title": "Tax, EIN, bank, contracts and the license",
+  "when": "April · weeks after closing",
+  "lede": "The outside world learns the new name and form. The clinic does not give tax advice. Its job is to flag the questions, send the client to an accountant, and list who needs notice.",
+  "client": [
+    "Applies for a new EIN and takes the filed certificates and the EIN letter to the bank and the payment processor.",
+    "Sends the licensor the changes needed and starts its review early.",
+    "Notifies customers, vendors, landlord, lender and insurer of the new name."
+  ],
+  "clinic": [
+    "Answer client questions within 48 hours, even when the answer is \"ask your bank.\"",
+    "Stay inside the engagement letter. A license review may come back as a new request through the clinic.",
+    "Keep the weekly update going until the file is closed."
+  ],
+  "matter": [
+    "<strong>EIN.</strong> The IRS says a partnership that incorporates needs a new EIN. {{badge:verified}} A multi-member LLC is normally taxed as a partnership. {{badge:inferred}} The clinic's matter got a new EIN. {{badge:clinic}}",
+    "<strong>Income tax.</strong> Usually structured as tax free under section 351, but liabilities, basis and the closing tax year can change that. Section 83(b) matters only if founders add vesting. For the accountant. {{badge:inferred}}",
+    "<strong>Bank.</strong> Accounts under the LLC do not carry over on their own. Some banks update in place, others open new accounts. {{badge:clinic}}",
+    "<strong>License.</strong> Amend to name Acme, Corp., describe shares instead of units, and correct the ownership table. {{badge:clinic}}",
+    "<strong>Contracts.</strong> Stay in force because it is the same entity. A short notice is enough unless a contract says more. {{badge:verified}}"
+  ],
+  "commsLead": "Answer the practical question the client actually asked, and tell them what to bring.",
+  "comms": {
+    "to": "Member A",
+    "cc": "{{clinicCc}}",
+    "subject": "Re: Bank accounts after the conversion",
+    "body": [
+      "Good question. Because the corporation will have a new EIN, your bank and payment processor need the new entity name and EIN. The existing setup under the LLC will not carry over automatically.",
+      "I recommend calling the bank to ask about its process. Banks handle conversions differently. Have the certificate of conversion, the Certificate of Incorporation and the EIN confirmation letter ready."
+    ]
+  },
+  "pack": [
+    {
+      "document": "EIN confirmation letter",
+      "status": "Client obtains"
+    },
+    {
+      "document": "License redline",
+      "status": "Client sends to licensor"
+    },
+    {
+      "document": "Notice letters",
+      "status": "Client sends"
+    }
+  ],
+  "hazard": "Giving tax advice by accident. \"You will not owe tax on this\" is tax advice. Say what the issue is and who answers it.",
+  "auth": "IRS, \"When to get a new EIN\"; <span class=\"mono\">15 Pa.C.S. § 356(a)</span>; <span class=\"mono\">8 Del. C. § 265(f)</span> {{badge:verified}} · <span class=\"mono\">I.R.C. §§ 351, 83(b)</span> {{badge:inferred}}",
+  "ask": [
+    {
+      "who": "client",
+      "question": "Has your accountant confirmed the plan for the EIN and the tax filings?"
+    },
+    {
+      "who": "client",
+      "question": "Who needs to hear about the new name: bank, payment processor, landlord, insurer, licensor, customers?"
+    },
+    {
+      "who": "attorney",
+      "question": "The client asked a tax question. Is my proposed answer inside our scope?"
+    }
+  ]
+}

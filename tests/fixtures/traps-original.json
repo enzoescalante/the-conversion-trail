@@ -1,0 +1,128 @@
+{
+ "1": {
+  "q": "Member A's first email asks, \"Should we be a C corp?\" The conflict check is still pending. What do you send back?",
+  "o": [
+   "A short answer: yes, investors usually want a C corporation.",
+   "Scheduling only. No advice until the conflict check clears and the engagement letter is signed.",
+   "Forward the question to your partner and let them answer it."
+  ],
+  "a": 1
+ },
+ "2": {
+  "q": "Member A offers to sign the engagement letter for all three members to save time. What do you do?",
+  "o": [
+   "Get every member's signature before any advice.",
+   "Accept it. Member A is the primary contact.",
+   "Start drafting while the other two catch up."
+  ],
+  "a": 0
+ },
+ "3": {
+  "q": "On the intro call the client asks how long this will take. You have not read the license yet. What do you say?",
+  "o": [
+   "Promise six weeks from today.",
+   "Say the timing depends only on how fast the two states process filings.",
+   "Hold off on a timeline until you have read the license's assignment and equity terms."
+  ],
+  "a": 2
+ },
+ "4": {
+  "q": "The client is signing up the Delaware registered agent. Under which name?",
+  "o": [
+   "Acme, LLC, because that is the entity that exists today.",
+   "Member A personally, to be switched later.",
+   "Acme, Corp., because the agent will serve the corporation."
+  ],
+  "a": 2
+ },
+ "5": {
+  "q": "The units do not divide evenly into the share count. How do you handle it?",
+  "o": [
+   "Leave fractional shares in the plan and sort it out later.",
+   "Agree the rounding with every member and write final whole numbers into the plan.",
+   "Round quietly in the cap table."
+  ],
+  "a": 1
+ },
+ "6": {
+  "q": "Your first charter draft exculpates officers for every kind of claim. What is the fix?",
+  "o": [
+   "Nothing. Broader protection is better for the client.",
+   "Carve out claims by or in the right of the corporation from officer exculpation.",
+   "Delete exculpation for directors as well."
+  ],
+  "a": 1
+ },
+ "7": {
+  "q": "Your draft set is finished Friday night and the supervising attorney is free Monday. Where does it go first?",
+  "o": [
+   "To your partner for review, then to the attorney.",
+   "Straight to the attorney, since Monday is open.",
+   "To the client for a first look."
+  ],
+  "a": 0
+ },
+ "8": {
+  "q": "At signing, a member wants to write today's date over the printed effective date. What do you tell them?",
+  "o": [
+   "Fine. It is the day they actually signed.",
+   "Have them cross it out and initial the change.",
+   "Leave the printed effective date alone, and sign only the signature pages, not the exhibits."
+  ],
+  "a": 2
+ },
+ "9": {
+  "q": "At the Delaware filing meeting, which approach is right?",
+  "o": [
+   "File the Certificate of Conversion today and the Certificate of Incorporation once it is accepted.",
+   "File only the Certificate of Incorporation.",
+   "File both certificates together, with the corporation's name identical on each."
+  ],
+  "a": 2
+ },
+ "10": {
+  "q": "In the Pennsylvania online filing, the client wants to skip the $250 foreign registration to save money. What do you say?",
+  "o": [
+   "Skip it now and register later.",
+   "Keep it. Without the simultaneous foreign registration, Pennsylvania wants tax clearance certificates.",
+   "Switch to the Statement of Conversion (Out) form instead."
+  ],
+  "a": 1
+ },
+ "11": {
+  "q": "The members signed on {SIGN} and the effective date is {EFF}. What date goes on the stock certificates?",
+  "o": [
+   "{SIGN}, the signing date.",
+   "The date the LLC was formed.",
+   "{EFF} or later."
+  ],
+  "a": 2
+ },
+ "12": {
+  "q": "The client asks, \"Will we owe tax on the conversion?\" What is your answer?",
+  "o": [
+   "Name the issue and tell them who answers it: a tax advisor.",
+   "\"No, you will not owe tax on this.\"",
+   "Say nothing and move to the next agenda item."
+  ],
+  "a": 0
+ },
+ "13": {
+  "q": "The first Delaware franchise tax notice arrives with a very large number on it. What do you tell the client?",
+  "o": [
+   "Pay it as billed before March 1.",
+   "New corporations owe nothing in their first year.",
+   "Remind them of the alternative calculation method before they pay."
+  ],
+  "a": 2
+ },
+ "14": {
+  "q": "The filings are confirmed and the documents are delivered. How does the matter end?",
+  "o": [
+   "It ends on its own when the semester does.",
+   "Send the close-out email so the client knows the clinic is no longer watching the deadlines, then close the matter in Case System.",
+   "Keep it open until the first annual report is filed."
+  ],
+  "a": 1
+ }
+}

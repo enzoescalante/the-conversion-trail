@@ -1,0 +1,12 @@
+/* The tour card wears the notice board's colors. */
+.driver-popover.trail-tour{background:#fffdf5;color:#2b2317;border:1px solid rgba(74,52,24,.34);border-radius:14px;box-shadow:0 14px 36px rgba(60,40,10,.3);font-family:"Source Sans 3","Segoe UI",system-ui,sans-serif;max-width:340px}
+.driver-popover.trail-tour .driver-popover-title{font-family:Fredoka,"Trebuchet MS","Segoe UI",sans-serif;font-weight:600;font-size:1.15rem;color:#2a6837}
+.driver-popover.trail-tour .driver-popover-description{font-size:.98rem;line-height:1.45;color:#5a4f3d}
+.driver-popover.trail-tour .driver-popover-progress-text{color:#6a5d46}
+.driver-popover.trail-tour .driver-popover-footer button{font:inherit;font-weight:700;text-shadow:none;border-radius:99px;padding:.35em 1em;border:1px solid rgba(74,52,24,.34);background:#fffdf5;color:#2b2317}
+.driver-popover.trail-tour .driver-popover-next-btn{background:#2a6837;border-color:#2a6837;color:#fff}
+.driver-popover.trail-tour .driver-popover-footer button:focus-visible{outline:3px solid #c98412;outline-offset:2px}
+.driver-popover.trail-tour .driver-popover-arrow-side-top.driver-popover-arrow{border-top-color:#fffdf5}
+.driver-popover.trail-tour .driver-popover-arrow-side-bottom.driver-popover-arrow{border-bottom-color:#fffdf5}
+.driver-popover.trail-tour .driver-popover-arrow-side-left.driver-popover-arrow{border-left-color:#fffdf5}
+.driver-popover.trail-tour .driver-popover-arrow-side-right.driver-popover-arrow{border-right-color:#fffdf5}

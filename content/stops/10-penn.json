@@ -1,0 +1,74 @@
+{
+  "n": 10,
+  "label": "Penn.",
+  "title": "The filing meeting: Pennsylvania",
+  "when": "Mar. 18 · filing meeting, part 2",
+  "lede": "Pennsylvania needs the conversion filing and the foreign registration in the same sitting. Newspaper notices follow later. After this stop the trail crosses the state line on the effective date.",
+  "client": [
+    "In the same meeting, enters the Pennsylvania filing in the state's online portal using the filled forms as a worksheet, and pays $320.",
+    "Enters their own contact email and phone for the state's return copy."
+  ],
+  "clinic": [
+    "Prepare field maps ahead of time: a worksheet showing exactly what to type for each form.",
+    "Call the Department of State beforehand if the online path is unclear. The clinic found the guided online filing that way, the day before filing.",
+    "After filing, send the bucket 2 email (next stop) and calendar the effective date."
+  ],
+  "matter": [
+    "<strong>Statement of Conversion</strong> (DSCB:15-355, $70) with docketing statement 15-134B. States both entities' names, types, jurisdictions and addresses, any delayed effective date, and that the plan was approved. {{badge:verified}} The fee page lists the $70 under \"Articles of Conversion.\" {{badge:clinic}}",
+    "<strong>Foreign Registration Statement</strong> (DSCB:15-412, $250) with docketing statement 15-134A, which asks for tax details such as the EIN and fiscal year end. {{badge:verified}}",
+    "<strong>Tax clearance.</strong> Converting into an unregistered foreign entity requires clearance certificates from two state departments. They are not required when the new entity registers to do business at the same time. That is why these go in together. {{badge:verified}}",
+    "Online, the portal asks for the same information screen by screen and the docketing statements become clicks. {{badge:clinic}}"
+  ],
+  "commsLead": "Confirm what was filed, the same day, and tell them what comes next and when.",
+  "comms": {
+    "to": "Members A, B and C",
+    "cc": "{{clinicCc}}",
+    "subject": "{{clinicShort}}: Acme, Filings Submitted in Delaware and Pennsylvania",
+    "body": [
+      "Today we filed the Certificate of Conversion and Certificate of Incorporation in Delaware and the Statement of Conversion and Foreign Registration Statement in Pennsylvania, each effective {EFF}. I will let you know when the states confirm.",
+      "Please do not sign anything in the name of Acme, Corp. before {EFF}, including the technology license. The corporation does not exist until then."
+    ]
+  },
+  "pack": [
+    {
+      "document": "Statement of Conversion, 15-355",
+      "status": "Filed, submitted"
+    },
+    {
+      "document": "Docketing statement, 15-134B",
+      "status": "With 15-355"
+    },
+    {
+      "document": "Foreign Registration Statement, 15-412",
+      "status": "Filed, submitted"
+    },
+    {
+      "document": "Docketing statement, 15-134A",
+      "status": "With 15-412"
+    }
+  ],
+  "hazard": "Filing the Statement of Conversion alone. Without the simultaneous foreign registration, Pennsylvania wants tax clearance certificates, which can take a long time to get.",
+  "auth": "<span class=\"mono\">15 Pa.C.S. §§ 355, 139(a)(2), 139(d)(1), 411, 412</span>; Pennsylvania fee page {{badge:verified}}",
+  "ask": [
+    {
+      "who": "client",
+      "question": "Do you have a login for Pennsylvania's business filing system, or should we create one together at the start?"
+    },
+    {
+      "who": "client",
+      "question": "What email should the state use for notices about required filings?"
+    },
+    {
+      "who": "client",
+      "question": "In one specific sentence, what does the business do?"
+    },
+    {
+      "who": "yourself",
+      "question": "Did we pick Foreign Business Corporation, Delaware, and the same future effective date used in Delaware?"
+    },
+    {
+      "who": "yourself",
+      "question": "Does the Confirm screen show the new name exactly, with its comma and period?"
+    }
+  ]
+}

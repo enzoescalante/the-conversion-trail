@@ -1,0 +1,75 @@
+{
+  "n": 6,
+  "label": "Charter",
+  "title": "Draft the charter and bylaws",
+  "when": "February · weeks 6 to 7",
+  "lede": "The operating agreement is replaced by two documents. The Certificate of Incorporation is public and filed in Delaware. The bylaws are private, attached to the plan, and never filed.",
+  "client": [
+    "Decides how much room to leave for investors. Acme chooses 10,000,000 authorized shares.",
+    "Confirms the incorporator (Member A) and a calendar fiscal year."
+  ],
+  "tool": [
+    "stock"
+  ],
+  "clinic": [
+    "Draft the stockholders' agreement and the organizational board consent now, even though they are signed later. The attorney reviews the whole packet together.",
+    "Keep the internal tracker current: what is drafted, what is waiting, who owes what."
+  ],
+  "matter": [
+    "<strong>Charter.</strong> Name, Delaware registered agent, general purpose, authorized shares by class and par value, blank-check preferred, exculpation no wider than § 102(b)(7) allows, incorporator. {{badge:clinic}}",
+    "<strong>Acme's stock.</strong> 10,000,000 shares at $0.0001 par: 7,000,000 common and 3,000,000 blank-check preferred. Only 1,000,000 common are issued at conversion. Authorized is the ceiling. Issued is what people own.",
+    "<strong>Bylaws.</strong> Meetings, board, officers, certificates, indemnification. Say who may sign stock certificates, because Delaware requires two authorized officers. {{badge:verified}}",
+    "<strong>Stockholders' agreement.</strong> Short form: board consent to transfers, drag-along, tag-along, blank joinder. {{badge:clinic}}"
+  ],
+  "commsLead": "Warn the client early about the Delaware franchise tax notice so it does not alarm them later.",
+  "comms": {
+    "to": "Member A",
+    "cc": "{{clinicCc}}",
+    "subject": "{{clinicShort}}: Acme, LLC, A Note on Authorized Shares and Delaware Franchise Tax",
+    "body": [
+      "With 10,000,000 authorized shares, Delaware's default calculation will show a very large franchise tax on the first notice. A second method, based on assets and issued shares, usually brings a small company to the $400 minimum. This is a known quirk. Please do not pay the default figure without checking the alternative with your accountant."
+    ]
+  },
+  "pack": [
+    {
+      "document": "Certificate of Incorporation",
+      "status": "Draft V1"
+    },
+    {
+      "document": "Bylaws",
+      "status": "Draft V1"
+    },
+    {
+      "document": "Stockholders' agreement",
+      "status": "Draft V1"
+    },
+    {
+      "document": "Organizational board consent",
+      "status": "Draft V1"
+    },
+    {
+      "document": "Stock certificates (3)",
+      "status": "Draft V1"
+    }
+  ],
+  "hazard": "Exculpation written too broadly. Officer exculpation cannot cover claims by or in the right of the corporation. The matter's first draft needed the carve-out added. {{badge:clinic}}",
+  "auth": "<span class=\"mono\">8 Del. C. § 158</span> and franchise tax methods {{badge:verified}} · <span class=\"mono\">8 Del. C. § 102(b)(7)</span> {{badge:inferred}}",
+  "ask": [
+    {
+      "who": "client",
+      "question": "How many shares do you want authorized, and do you expect investors soon?"
+    },
+    {
+      "who": "client",
+      "question": "Who should sign as incorporator, and is a calendar fiscal year right?"
+    },
+    {
+      "who": "attorney",
+      "question": "Par value and blank-check preferred follow the template. Is the default right for this client?"
+    },
+    {
+      "who": "yourself",
+      "question": "Does the exculpation clause stay inside what the statute allows?"
+    }
+  ]
+}

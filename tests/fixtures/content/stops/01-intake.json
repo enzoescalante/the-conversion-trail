@@ -1,0 +1,62 @@
+{
+  "n": 1,
+  "label": "Intake",
+  "title": "Intake, duplicate check and conflict check",
+  "when": "Jan. 11 · day 0",
+  "lede": "Acme, LLC applies to the clinic. Until three gates are passed you may gather facts and schedule, but you may not give legal advice.",
+  "client": [
+    "Member A submits the clinic intake form: a three-member Pennsylvania LLC that wants to become a Delaware corporation because investors and a licensor want stock.",
+    "Lists all three members and their emails on the form."
+  ],
+  "clinic": [
+    "The {{approver}} confirms the clinic can accept the client.",
+    "Run the duplicate contact check in {{caseSystem}} before assignment: search name, email and phone. Merge if it is a repeat client.",
+    "Send the conflict check request listing the business and each owner on their own line. Wait for clearance.",
+    "Once assigned, contact the client within 24 hours.",
+    "Open the matter in {{caseSystem}} and start logging time today."
+  ],
+  "matter": [
+    "No legal work yet. Note the request: PA LLC to DE corporation, three owners, a license with an equity term on the horizon.",
+    "Because every member must sign the engagement letter and later the plan, get all three members' names and emails now."
+  ],
+  "commsLead": "First contact. Use the clinic's intro template and offer 30-minute windows.",
+  "comms": {
+    "to": "Member A (primary contact)",
+    "cc": "{{clinicCc}}",
+    "subject": "{{clinicName}}: Acme, LLC",
+    "body": [
+      "My name is [Student]. I am a student with the clinic and I will be your point of contact. I would like to schedule a 30-minute introductory meeting by Zoom to discuss your plans and how the clinic can help. My availability next week is below.",
+      "If you cannot attend, please give at least three hours' notice by email. Missed meetings without notice can move a project back to the unassigned list."
+    ]
+  },
+  "pack": [
+    {
+      "document": "Clinic intake form",
+      "status": "Received"
+    },
+    {
+      "document": "Conflict check request",
+      "status": "Sent"
+    },
+    {
+      "document": "{{caseSystem}} matter",
+      "status": "Opened"
+    }
+  ],
+  "hazard": "Advice before clearance. A founder will ask \"should we be a C corp?\" in the first email. Answer with scheduling only until the conflict check clears and the engagement letter is signed.",
+  "auth": "Intake gates and the 24-hour rule: clinic syllabus and duplicate-contact procedure {{badge:clinic}}",
+  "ask": [
+    {
+      "who": "yourself",
+      "question": "Is this a repeat contact in {{caseSystem}} under another name, email or phone?"
+    },
+    {
+      "who": "attorney",
+      "question": "Has the {{approver}} accepted the client, and has the conflict check come back clear?"
+    },
+    {
+      "who": "client",
+      "question": "Who are all the owners, and what is the best email for each of you?"
+    }
+  ]
+}

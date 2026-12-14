@@ -1,0 +1,61 @@
+{
+  "n": 5,
+  "label": "Plan",
+  "title": "Draft the plan of conversion",
+  "when": "February · weeks 5 to 6",
+  "lede": "The plan is one signed document with a packet of exhibits behind it. Pennsylvania requires it. Delaware makes it optional but gives it real power. It is never filed. It stays in the company's records as proof of what the members approved.",
+  "client": [
+    "Confirms the conversion table: who gets how many shares.",
+    "Confirms directors and officers. Member A will hold every office, at the members' request."
+  ],
+  "clinic": [
+    "Start from the clinic's conversion template, not a blank page.",
+    "Name the file by status: DRAFT V1, then PENDING ATTY APPROVAL once partner review is done.",
+    "Record drafting time in {{caseSystem}} the day you do it."
+  ],
+  "matter": [
+    "<strong>Required contents.</strong> Converting and converted entity names and types, how interests convert, the proposed charter, the full text of the bylaws, any special treatment of holders, other terms. {{badge:verified}}",
+    "<strong>Use § 265(k) and (l).</strong> Name the initial directors and officers and state the share issuance in the plan. Corporate actions in an approved plan are deemed approved without further board or stockholder action. {{badge:verified}}",
+    "<strong>Rights carry over.</strong> Owners' rights stay substantially the same unless the plan or new documents say otherwise. {{badge:verified}}",
+    "<strong>Exhibits.</strong> Certificate of Incorporation, bylaws, form of stock certificate, Certificate of Conversion."
+  ],
+  "commsLead": "No client email yet beyond the weekly update. The plan goes to the client only after the review chain at stop 7.",
+  "comms": {
+    "to": "Members A, B and C",
+    "cc": "{{clinicCc}}",
+    "subject": "{{clinicShort}}: Acme, LLC, Weekly Status Update",
+    "body": [
+      "This week we are drafting the Plan of Conversion and the corporation's charter and bylaws. Nothing is needed from you right now. Once the drafts clear internal review, we will send them to you with signing instructions."
+    ]
+  },
+  "tool": [
+    "units",
+    "vest"
+  ],
+  "pack": [
+    {
+      "document": "Plan of Conversion",
+      "status": "Draft V1"
+    },
+    {
+      "document": "Conversion table",
+      "status": "Confirmed by client"
+    }
+  ],
+  "hazard": "Fractions. If units do not divide evenly into the share count, agree the rounding with every member and write final whole numbers into the plan.",
+  "auth": "<span class=\"mono\">15 Pa.C.S. § 352(a), (c)</span>; <span class=\"mono\">8 Del. C. § 265(j), (k), (l)</span> {{badge:verified}}",
+  "ask": [
+    {
+      "who": "client",
+      "question": "Do these share numbers match what each of you expects to own?"
+    },
+    {
+      "who": "partner",
+      "question": "Does the conversion table add up and match the operating agreement?"
+    },
+    {
+      "who": "attorney",
+      "question": "I plan to name the directors and officers in the plan so section 265(l) covers them. Any objection?"
+    }
+  ]
+}

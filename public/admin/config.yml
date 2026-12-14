@@ -1,0 +1,136 @@
+# Settings for the Conversion Trail editor at /admin.
+# Online (on Netlify), editors sign in with an email and password through Netlify
+# Identity, and each Publish is saved to the GitHub repo through Git Gateway. No
+# GitHub account is needed. Changes go live with the nightly publish (see README).
+# On your own computer, run "npm run edit" and edits are saved straight into the
+# content folder.
+backend:
+  name: git-gateway
+  branch: main
+  commit_messages:
+    create: 'Add {{collection}} "{{slug}}" (editor: {{author-name}})'
+    update: 'Edit {{collection}} "{{slug}}" (editor: {{author-name}})'
+    delete: 'Remove {{collection}} "{{slug}}" (editor: {{author-name}})'
+    uploadMedia: 'Add picture "{{path}}" (editor: {{author-name}})'
+    deleteMedia: 'Remove picture "{{path}}" (editor: {{author-name}})'
+local_backend: true
+
+site_url: ../
+media_folder: public/img
+public_folder: img
+
+collections:
+  - name: stops
+    label: Stops
+    label_singular: Stop
+    description: >-
+      The 14 stops on the trail. Write {{clinicName}}, {{clinicShort}}, {{caseSystem}},
+      {{approver}} or {{clinicCc}} to use the clinic settings, and {{badge:verified}},
+      {{badge:clinic}} or {{badge:inferred}} for the small source tags.
+    folder: content/stops
+    extension: json
+    format: json
+    create: false
+    delete: false
+    identifier_field: title
+    summary: "{{n}}. {{label}}: {{title}}"
+    sortable_fields: [n]
+    fields:
+      - { name: n, label: Stop number, widget: hidden }
+      - { name: label, label: Short name on the map, widget: string }
+      - { name: title, label: Title, widget: string }
+      - { name: when, label: When, widget: string }
+      - { name: lede, label: Opening paragraph, widget: text }
+      - name: client
+        label: What the client does
+        widget: list
+        field: { name: line, label: Line, widget: text }
+      - { name: tool, label: Built-in tool, widget: hidden, required: false }
+      - name: clinic
+        label: What the clinic does
+        widget: list
+        field: { name: line, label: Line, widget: text }
+      - name: matter
+        label: The legal work
+        widget: list
+        field: { name: line, label: Line, widget: text }
+      - { name: commsLead, label: Note above the email, widget: text }
+      - name: comms
+        label: Email
+        widget: object
+        collapsed: true
+        fields:
+          - { name: to, label: To, widget: string }
+          - { name: cc, label: Cc, widget: string }
+          - { name: subject, label: Subject, widget: string }
+          - name: body
+            label: Body paragraphs
+            widget: list
+            field: { name: paragraph, label: Paragraph, widget: text }
+      - name: pack
+        label: Documents collected at this stop
+        widget: list
+        summary: "{{fields.document}} ({{fields.status}})"
+        fields:
+          - { name: document, label: Document, widget: string }
+          - { name: status, label: Status, widget: string }
+      - { name: hazard, label: Common mistake, widget: text }
+      - { name: auth, label: Legal source, widget: text }
+      - name: ask
+        label: What to ask
+        widget: list
+        summary: "{{fields.who}}: {{fields.question}}"
+        fields:
+          - name: who
+            label: Ask whom
+            widget: select
+            options:
+              - { label: The client, value: client }
+              - { label: The supervising attorney, value: attorney }
+              - { label: Your partner, value: partner }
+              - { label: Yourself, value: yourself }
+          - { name: question, label: Question, widget: text }
+
+  - name: puddles
+    label: Puddle questions
+    label_singular: Puddle question
+    description: >-
+      One question per stop. Write the question first. Then put each answer on its
+      own line starting with "* ", and add " #correct" after the right one. Write
+      {caseSystem} or {clinicName} for the clinic settings, and {SIGN} or {EFF} for
+      the signing and effective dates the trail fills in.
+    folder: content/puddles
+    extension: ink
+    format: frontmatter
+    create: false
+    delete: false
+    identifier_field: label
+    summary: "Stop {{stop}}: {{label}}"
+    sortable_fields: [stop]
+    fields:
+      - { name: stop, label: Stop number, widget: hidden }
+      - { name: label, label: Stop name, widget: hidden }
+      - { name: body, label: Question and answers, widget: text }
+
+  - name: settings
+    label: Settings
+    description: "Two pages: Clinic settings (the clinic's names, used all over the trail) and Site settings (usage counts)."
+    files:
+      - name: clinic
+        label: Clinic settings
+        file: content/clinic.json
+        format: json
+        fields:
+          - { name: clinicName, label: Clinic name, widget: string }
+          - { name: clinicShort, label: Short name, widget: string }
+          - { name: caseSystem, label: Case management system, widget: string, hint: "The name of the case software. Used wherever the trail says {{caseSystem}}." }
+          - { name: approver, label: Who approves new clients, widget: string, hint: "For example Director." }
+          - { name: clinicCc, label: Clinic copy line on emails, widget: string }
+          - { name: homeState, label: Home state, widget: string, hint: "Not used on the trail yet." }
+          - { name: targetState, label: State of the new corporation, widget: string, hint: "Not used on the trail yet." }
+      - name: site
+        label: Site settings
+        file: content/site.json
+        format: json
+        fields:
+          - { name: umamiWebsiteId, label: Umami website ID (usage counts), widget: string, required: false, hint: "From Umami Cloud, under Settings, Websites. Leave empty to turn usage counts off." }

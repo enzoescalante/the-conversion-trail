@@ -1,0 +1,234 @@
+{
+ "1": [
+  [
+   "s",
+   "Is this a repeat contact in Case System under another name, email or phone?"
+  ],
+  [
+   "a",
+   "Has the Director accepted the client, and has the conflict check come back clear?"
+  ],
+  [
+   "c",
+   "Who are all the owners, and what is the best email for each of you?"
+  ]
+ ],
+ "2": [
+  [
+   "c",
+   "Why a corporation, and why now? Is an investor or a licensor asking for it?"
+  ],
+  [
+   "c",
+   "Who owns what today, and where is that written down?"
+  ],
+  [
+   "c",
+   "Is anything about to be signed in the company's name, such as a license, loan or lease?"
+  ],
+  [
+   "p",
+   "I recommend the company engagement letter for Acme, with this scope. What do you think?"
+  ],
+  [
+   "p",
+   "Will you check the letter for names, scope and signature blocks before it goes out?"
+  ]
+ ],
+ "3": [
+  [
+   "c",
+   "What name do you want, and what is your backup?"
+  ],
+  [
+   "c",
+   "Who will be the directors and officers?"
+  ],
+  [
+   "c",
+   "Is anyone besides the three of you owed equity now or soon?"
+  ],
+  [
+   "s",
+   "What vote does the operating agreement require, and can I point to the section?"
+  ],
+  [
+   "a",
+   "Here is my read of the license's assignment and equity clauses. Do you agree we convert first and sign the license after?"
+  ]
+ ],
+ "4": [
+  [
+   "c",
+   "Which Delaware registered agent did you choose? What is its exact legal name and street address?"
+  ],
+  [
+   "c",
+   "Do you have an accountant, and have you talked with them about becoming a C corporation?"
+  ],
+  [
+   "s",
+   "Is the LLC active and current on its Pennsylvania annual report? Does the state record match the operating agreement?"
+  ],
+  [
+   "s",
+   "Is \"Acme, Corp.\" available in both states?"
+  ]
+ ],
+ "5": [
+  [
+   "c",
+   "Do these share numbers match what each of you expects to own?"
+  ],
+  [
+   "p",
+   "Does the conversion table add up and match the operating agreement?"
+  ],
+  [
+   "a",
+   "I plan to name the directors and officers in the plan so section 265(l) covers them. Any objection?"
+  ]
+ ],
+ "6": [
+  [
+   "c",
+   "How many shares do you want authorized, and do you expect investors soon?"
+  ],
+  [
+   "c",
+   "Who should sign as incorporator, and is a calendar fiscal year right?"
+  ],
+  [
+   "a",
+   "Par value and blank-check preferred follow the template. Is the default right for this client?"
+  ],
+  [
+   "s",
+   "Does the exculpation clause stay inside what the statute allows?"
+  ]
+ ],
+ "7": [
+  [
+   "p",
+   "If you were the client, what in this packet would confuse you?"
+  ],
+  [
+   "s",
+   "Do the names, share numbers, officer titles, effective date and agent match in every document?"
+  ],
+  [
+   "a",
+   "Here are my open points and my recommendation on each. Where would you do it differently?"
+  ]
+ ],
+ "8": [
+  [
+   "c",
+   "Which day will the three of you sign?"
+  ],
+  [
+   "c",
+   "Is it clear which pages each of you signs, and which you only read?"
+  ],
+  [
+   "a",
+   "Is this effective date far enough out for both states to review?"
+  ],
+  [
+   "s",
+   "Did every signature page come back complete, with a date before the effective date?"
+  ]
+ ],
+ "9": [
+  [
+   "c",
+   "Do you have the signed PDFs and a payment card ready for the meeting?"
+  ],
+  [
+   "c",
+   "Before you submit, will you read the corporation's name back to me exactly as it appears?"
+  ],
+  [
+   "a",
+   "Do you want to join the filing meeting or review the confirmation after?"
+  ]
+ ],
+ "10": [
+  [
+   "c",
+   "Do you have a login for Pennsylvania's business filing system, or should we create one together at the start?"
+  ],
+  [
+   "c",
+   "What email should the state use for notices about required filings?"
+  ],
+  [
+   "c",
+   "In one specific sentence, what does the business do?"
+  ],
+  [
+   "s",
+   "Did we pick Foreign Business Corporation, Delaware, and the same future effective date used in Delaware?"
+  ],
+  [
+   "s",
+   "Does the Confirm screen show the new name exactly, with its comma and period?"
+  ]
+ ],
+ "11": [
+  [
+   "c",
+   "Are you signing these today or later? They must be dated on or after the effective date."
+  ],
+  [
+   "s",
+   "Is every date on the returned documents on or after the effective date?"
+  ],
+  [
+   "a",
+   "Anything else you want in the minute book before I assemble it?"
+  ]
+ ],
+ "12": [
+  [
+   "c",
+   "Has your accountant confirmed the plan for the EIN and the tax filings?"
+  ],
+  [
+   "c",
+   "Who needs to hear about the new name: bank, payment processor, landlord, insurer, licensor, customers?"
+  ],
+  [
+   "a",
+   "The client asked a tax question. Is my proposed answer inside our scope?"
+  ]
+ ],
+ "13": [
+  [
+   "c",
+   "Have you placed both notices and asked each paper for a proof of publication?"
+  ],
+  [
+   "c",
+   "Who at the company owns the March 1 and June 30 deadlines?"
+  ],
+  [
+   "s",
+   "Did I put each obligation in writing, with its deadline?"
+  ]
+ ],
+ "14": [
+  [
+   "s",
+   "Is everything in Case System: every email, the final documents, all my time?"
+  ],
+  [
+   "s",
+   "Is anything outstanding before I send the close-out?"
+  ],
+  [
+   "c",
+   "Would you take two minutes for the satisfaction survey?"
+  ]
+ ]
+}

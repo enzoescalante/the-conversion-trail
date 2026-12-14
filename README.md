@@ -1,0 +1,142 @@
+# The Conversion Trail
+
+An interactive teaching walk for transactional law clinicians: a new clinician walks Acme, LLC (a Pennsylvania LLC) down a park trail with Wilma the black Lab and brings it out as Acme, Corp. (a Delaware corporation). Fourteen stops, each with a brief, moves, who to ask, an email to copy, a question and sample documents.
+
+Acme and its members are invented. This is a teaching sample, not legal advice.
+
+## See it in 43 seconds
+
+[![A short preview of the walk: Wilma on the start page, a mud puddle question, the built-in tools, the trail map and the trail on three screens](.github/media/conversion-trail-preview.webp)](.github/media/conversion-trail-demo.mp4)
+
+[Watch the full demo with sound](.github/media/conversion-trail-demo.mp4) (43 seconds), or walk the trail yourself at [conversion-trail.netlify.app](https://conversion-trail.netlify.app). It is free and needs no sign-in.
+
+## Run it
+
+```
+npm install
+npm run dev      # local page at http://localhost:5173, reloads when content changes
+npm run build    # finished site in dist/
+npm run edit     # the trail plus the content editor at http://localhost:5173/admin/
+npm run check    # confirms the code still builds the stops, puddle questions and ask lists the same way, and that the content is sound
+```
+
+## Edit the content without code
+
+Editors never need GitHub, a terminal or any code. Once the site is on Netlify (see Publishing below), an editor opens the trail's web address with `/admin/` on the end, signs in with the email and password they set up from their invitation, picks a stop, a puddle question or the clinic settings, changes the text and presses Publish. The trail shows the change the next morning.
+
+On your own computer, `npm run edit` opens the same editor at http://localhost:5173/admin/ and saves straight into `content/`; commit the changed files to keep them.
+
+## Where things live
+
+| Path | What it is |
+|---|---|
+| `content/stops/01-intake.json` ... `14-close-out.json` | One file per trail stop: title, timing, what the client, clinic and matter do, the email, the document pack, the hazard, the authority line and the "what to ask" list |
+| `content/puddles/01-intake.ink` ... `14-close-out.ink` | The puddle question at each stop, written in Ink |
+| `content/clinic.json` | The clinic's own names: clinic name and short name, case system, who approves intake, the cc line, home and target states |
+| `content/site.json` | Site settings: the Umami website ID for usage counts (empty turns them off) |
+| `index.html` | The page and its game code |
+| `src/phase2.js`, `src/phase2.css` | The tour, puddle review and Word copies |
+| `public/templates/` | Word templates for the downloadable copies |
+| `admin/index.html`, `public/admin/config.yml` | The content editor (Decap CMS) and its forms |
+| `public/` | Images, fonts, the bundled libraries and their licenses, copied to the site unchanged |
+| `public/img/2x/` | Sharp copies of the park backdrops, ground, lawn, creek, start screen, finale and map for big screens (see Sharp art below) |
+| `trail-content.js` | Reads `content/` at build time and hands it to the page |
+| `tests/e2e/`, `playwright.config.js` | The walk of all 14 stops with accessibility checks, and the install and invitation checks (see Quality checks below) |
+| `netlify.toml`, `.github/workflows/publish.yml`, `scripts/publish-plan.mjs` | Publishing to Netlify once a night (see Publishing below) |
+| `public/icons/` | The app icon (Wilma), for installing the trail on a phone or computer |
+| `tests/fixtures/content`, `tests/fixtures/*-original.json` | A frozen copy of the content and snapshots of the stops, puddles and ask lists it builds, used by `npm run check` to catch code changes. Text saved in the editor needs no snapshot refresh |
+
+### Placeholders in the stop files
+
+- `{{clinicName}}`, `{{clinicShort}}`, `{{caseSystem}}`, `{{approver}}`, `{{clinicCc}}` are filled from `content/clinic.json`. A clinic that uses a different case system changes one line there.
+- `{{badge:verified}}`, `{{badge:clinic}}`, `{{badge:inferred}}` become the Verified, Clinic file and Inferred labels.
+- `homeState` and `targetState` are recorded in `clinic.json` but not yet used, because the whole walk is written around a Pennsylvania to Delaware conversion.
+
+### Writing a puddle question
+
+```
+---
+stop: 11
+label: "Organize"
+---
+The members signed on {SIGN} and the effective date is {EFF}. What date goes on the stock certificates?
+* {SIGN}, the signing date.
+* The date the LLC was formed.
+* {EFF} or later. #correct
+```
+
+The question comes first. Each answer is a line starting with `* `, and `#correct` marks the right one (exactly one). Write `{caseSystem}` or another clinic setting in single braces, and `{SIGN}` or `{EFF}` for the dates the trail fills in. Square brackets in an answer show as typed. The build stops with a plain message if a puddle has no correct answer or fewer than two answers.
+
+Still in the page code: the rewritten stop 10 (Pennsylvania online filing) and the sample document pictures. Both now take the clinic's name and case system from `content/clinic.json`.
+
+## Sharp art for big screens
+
+The park's backdrops, ground, lawn and creek, the start screen, the finale and the map have twice-size copies in `public/img/2x/`.
+They were sharpened from the same pictures with Real-ESRGAN's general model (realesr-general-x4v3, BSD 3-Clause license, by Xintao Wang),
+run at 4x, scaled down to 2x and saved as WebP at quality 88. The look is the same; edges and brush strokes are crisper.
+
+The page loads them only on screens that draw the park at 1.4 times its art or more, and not when the browser asks to save data (`HI2X` in `index.html`).
+Phones and small windows keep the usual pictures. If a copy fails to load, the usual picture is used.
+If you replace one of these pictures in `public/img/`, replace or delete its copy in `public/img/2x/` too, or big screens will show the old art.
+
+## Guided learning
+
+`src/phase2.js` loads after the page and adds three things.
+
+- **First-visit tour (Driver.js).** Seven short steps over the stop name, trail clock, tasks, counters, map, menu and the walk-on arrow. It shows once per browser, the first time someone starts the walk. The menu's **Take the tour** shows it again.
+- **Puddle review (ts-fsrs).** A puddle question missed on the trail goes on a review list and comes back the next day. Each time it is answered right on the first try it waits longer; a miss brings it back sooner. The list is in the menu under **Puddle review** and is saved in the browser with the walk.
+- **Word copies (easy-template-x).** The engagement letter, the members' consent and the notice letter have a **Download a Word copy** button in their sample. The clinician can type the client's names first under **Names on the Word copy**; blanks keep the Acme names.
+
+### Word templates
+
+The templates are ordinary Word files in `public/templates/`. Open one in Word, change the wording, and keep the tags in curly braces:
+
+| Tag | Filled with |
+|---|---|
+| `{company}`, `{newCompany}` | The company's name before and after the conversion |
+| `{memberA}`, `{memberB}`, `{memberC}` | The three members |
+| `{clinician}` | The clinician's name |
+| `{clinicName}`, `{homeState}`, `{targetState}` | From `content/clinic.json` |
+| `{signDate}`, `{effDate}`, `{today}` | The signing and effective dates from the trail clock, and today |
+
+To give another sample a Word copy, add its template to `public/templates/` and its name to `TEMPLATES` in `src/phase2.js`. `scripts/make-templates.py` rebuilds the first three from scratch.
+
+## Quality checks
+
+`npm run test:e2e` walks the whole trail the way a clinician would: start the walk, read each brief, jump each puddle, fetch each stop's documents, walk on, and close the matter at stop 14. It does this three times, as a phone, a tablet and a desktop, using Playwright. On every screen it passes, axe-core checks accessibility against WCAG 2.2 AA.
+
+The walk fails if any stop is skipped, if the page throws an error, or if axe-core finds a serious or critical issue. Minor and moderate issues are listed in the report but don't fail it.
+
+The same checks run on GitHub before every publish, and whenever someone presses Run workflow under Quality checks (`.github/workflows/quality.yml`), each screen size on its own machine at the same time. They do not run on each push, which saves GitHub's free build minutes. Each run's reports are saved for 7 days under the run's artifacts as `quality-report-phone`, `quality-report-tablet` and `quality-report-desktop`. The first clean run, on December 13, 2026, walked 58 screens at each size with no accessibility issues found. To run them on your own computer, install the browser once with `npx playwright install chromium`.
+
+## Publishing
+
+The trail lives on Netlify's free plan. Clinicians only ever open its web address; on a phone or computer they can also install it like an app (Add to Home Screen, or the install button in the browser's address bar), and after the first visit it works without an internet connection.
+
+**Why publishing is nightly.** The free plan gives 300 credits a month. Each publish costs about 15, and visitors' downloads use the rest (20 credits per GB). If every save went live at once, 20 saves would use up the month and the site would stop. So Netlify skips the builds a save would start (`ignore = "exit 0"` in `netlify.toml`), and `.github/workflows/publish.yml` runs once a night: if anything clinicians would see changed since the last publish, it walks all 14 stops on phone, tablet and desktop, and only if that passes, presses Netlify's build hook so Netlify builds and publishes. It publishes at most 12 times a month (the `PUBLISH_CAP` repository variable changes this). To publish at once, open Nightly publish under Actions on GitHub and press Run workflow. Changes to tests, these notes or the GitHub workflows never need a publish.
+
+The nightly timer is switched off in this repository. To turn it on in your own copy, remove the `#` in front of the two `schedule` lines in `.github/workflows/publish.yml`.
+
+**One-time setup (the site owner, about 30 minutes):**
+
+1. Make a free Netlify account and import this repo from GitHub. Netlify builds it once by itself.
+2. In Netlify, open the site, then Manage, Users and sign-in. Turn sign-in on, choose "Only people I invite", and under Settings, Advanced, enable Git Gateway.
+3. Under People, invite each editor's email. They get an email, choose a password, and land in the editor.
+4. In Netlify, open the site's build settings, find Build hooks, add one named Nightly for the main branch, and copy the link it shows.
+5. In this GitHub repo, open Settings, Secrets and variables, Actions, press New repository secret, name it `NETLIFY_BUILD_HOOK` and paste the link. From the next night on, changes publish by themselves.
+6. When the trail is ready for clinicians, press Make public on the Netlify site, so anyone with the address can open it without signing in.
+
+The build hook link can only start a build; it can't change or read anything in the Netlify account. If it ever leaks, delete it in Netlify and make a new one. Netlify marks Git Gateway as kept for security fixes only. It still works; if it ever stops, DecapBridge offers the same email sign-in for the editor.
+
+## Usage counts
+
+Umami Cloud's free Hobby plan counts visits and four trail events: walk started, stop cleared (with the stop number), puddle missed (the stop number, first miss only) and trail finished. It sends no names, answers or cookies, and skips browsers that ask not to be tracked. To turn it on, make a free Umami Cloud account, add the site, and paste its website ID into Site settings in the editor. Counts start after the next nightly publish.
+
+## Good to know before you reuse it
+
+- GSAP (inside `public/js/vendor.js`) uses its maker's own license, not an open-source one.
+- The illustrations were generated with Higgsfield; under the plan held by The Conversion Trail authors, the authors own them and may use them commercially.
+
+## License
+
+Code is under the Apache License 2.0 ([LICENSE.md](LICENSE.md)). The trail's text and art are under CC BY-NC-SA 4.0 ([LICENSE-CONTENT.md](LICENSE-CONTENT.md)). Parts made by others keep their own licenses, listed in [NOTICE.md](NOTICE.md). Credit as: The Conversion Trail authors.
