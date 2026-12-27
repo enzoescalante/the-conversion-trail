@@ -58,9 +58,16 @@ window.TOUR = {
     tour.drive();
   },
   /* called by the page when a walk begins: shows the tour once per browser */
+  /* It waits for the stop's title card to leave first, so the two never share the screen. */
   maybe(delay = 900) {
     if (this.seen()) return;
-    setTimeout(() => { if (!this.active()) this.start(); }, delay);
+    const card = document.getElementById('tcard');
+    let left = 40;
+    const go = () => {
+      if (card && card.className !== 'tcard' && left-- > 0) { setTimeout(go, 150); return; }
+      if (!this.active() && !document.querySelector('#mapbox').getAttribute('data-scr')) this.start();
+    };
+    setTimeout(go, delay);
   }
 };
 

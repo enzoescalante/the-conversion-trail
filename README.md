@@ -43,6 +43,8 @@ On your own computer, `npm run edit` opens the same editor at http://localhost:5
 | `trail-content.js` | Reads `content/` at build time and hands it to the page |
 | `tests/e2e/`, `playwright.config.js` | The walk of all 14 stops with accessibility checks, and the install and invitation checks (see Quality checks below) |
 | `netlify.toml`, `.github/workflows/publish.yml`, `scripts/publish-plan.mjs` | Publishing to Netlify once a night (see Publishing below) |
+| `public/share.jpg` | The picture a chat or an email shows when someone shares the link |
+| `tools/landmarks/` | How the landmarks and Wilma's newer strips were made; nothing in it ships with the trail |
 | `public/icons/` | The app icon (Wilma), for installing the trail on a phone or computer |
 | `tests/fixtures/content`, `tests/fixtures/*-original.json` | A frozen copy of the content and snapshots of the stops, puddles and ask lists it builds, used by `npm run check` to catch code changes. Text saved in the editor needs no snapshot refresh |
 
@@ -79,13 +81,21 @@ The page loads them only on screens that draw the park at 1.4 times its art or m
 Phones and small windows keep the usual pictures. If a copy fails to load, the usual picture is used.
 If you replace one of these pictures in `public/img/`, replace or delete its copy in `public/img/2x/` too, or big screens will show the old art.
 
+## Landmarks and Wilma's walk
+
+Every gap between two stops has its own landmark: a book box, a well, a park viewer, a painter's easel, beehives, a park clock, a flower cart and a newsstand, beside the hut, picnic table, post box and fountain that were there before. The eight newer ones were modeled in [Blender](https://www.blender.org/) and painted over to match; the scripts are in `tools/landmarks/`. `LM` in `index.html` says which landmark stands after which stop, how tall it is and how far back.
+
+Wilma's walking and sitting-down strips (`wilma7-walk.webp`, `wilma7-sitdown.webp`) are painted at twice the size they are drawn, with the same face, collar and coat as her still pictures, so she looks the same when she sets off and when she stops.
+
+The start page asks only for the pictures the first steps need, about 1.6 MB, and fetches the rest while the clinician reads. A walk that is picked up further along asks for its own part of the trail first.
+
 ## Guided learning
 
 `src/phase2.js` loads after the page and adds three things.
 
 - **First-visit tour (Driver.js).** Seven short steps over the stop name, trail clock, tasks, counters, map, menu and the walk-on arrow. It shows once per browser, the first time someone starts the walk. The menu's **Take the tour** shows it again.
 - **Puddle review (ts-fsrs).** A puddle question missed on the trail goes on a review list and comes back the next day. Each time it is answered right on the first try it waits longer; a miss brings it back sooner. The list is in the menu under **Puddle review** and is saved in the browser with the walk.
-- **Word copies (easy-template-x).** The engagement letter, the members' consent and the notice letter have a **Download a Word copy** button in their sample. The clinician can type the client's names first under **Names on the Word copy**; blanks keep the Acme names.
+- **Word copies (easy-template-x).** The engagement letter, the members' consent and the notice letter have a **Download a Word copy** button in their sample. The clinician can type the client's names and the clinic's own name first under **Names on the Word copy**; blanks keep the Acme names and the clinic name from the settings.
 
 ### Word templates
 
@@ -96,7 +106,8 @@ The templates are ordinary Word files in `public/templates/`. Open one in Word, 
 | `{company}`, `{newCompany}` | The company's name before and after the conversion |
 | `{memberA}`, `{memberB}`, `{memberC}` | The three members |
 | `{clinician}` | The clinician's name |
-| `{clinicName}`, `{homeState}`, `{targetState}` | From `content/clinic.json` |
+| `{clinicName}` | The clinic's name as typed, or the one in `content/clinic.json` |
+| `{homeState}`, `{targetState}` | From `content/clinic.json` |
 | `{signDate}`, `{effDate}`, `{today}` | The signing and effective dates from the trail clock, and today |
 
 To give another sample a Word copy, add its template to `public/templates/` and its name to `TEMPLATES` in `src/phase2.js`. `scripts/make-templates.py` rebuilds the first three from scratch.
@@ -113,7 +124,7 @@ The same checks run on GitHub before every publish, and whenever someone presses
 
 The trail lives on Netlify's free plan. Clinicians only ever open its web address; on a phone or computer they can also install it like an app (Add to Home Screen, or the install button in the browser's address bar), and after the first visit it works without an internet connection.
 
-**Why publishing is nightly.** The free plan gives 300 credits a month. Each publish costs about 15, and visitors' downloads use the rest (20 credits per GB). If every save went live at once, 20 saves would use up the month and the site would stop. So Netlify skips the builds a save would start (`ignore = "exit 0"` in `netlify.toml`), and `.github/workflows/publish.yml` runs once a night: if anything clinicians would see changed since the last publish, it walks all 14 stops on phone, tablet and desktop, and only if that passes, presses Netlify's build hook so Netlify builds and publishes. It publishes at most 12 times a month (the `PUBLISH_CAP` repository variable changes this). To publish at once, open Nightly publish under Actions on GitHub and press Run workflow. Changes to tests, these notes or the GitHub workflows never need a publish.
+**Why publishing is nightly.** The free plan gives 300 credits a month. Each publish costs about 15, and visitors' downloads use the rest (20 credits per GB). If every save went live at once, 20 saves would use up the month and the site would stop. So Netlify skips the builds a save would start (the `ignore` line in `netlify.toml`; only a pull request gets a build, a free test copy at its own address), and `.github/workflows/publish.yml` runs once a night: if anything clinicians would see changed since the last publish, it walks all 14 stops on phone, tablet and desktop, and only if that passes, presses Netlify's build hook so Netlify builds and publishes. It publishes at most 12 times a month (the `PUBLISH_CAP` repository variable changes this). To publish at once, open Nightly publish under Actions on GitHub and press Run workflow. Changes to tests, these notes or the GitHub workflows never need a publish.
 
 The nightly timer is switched off in this repository. To turn it on in your own copy, remove the `#` in front of the two `schedule` lines in `.github/workflows/publish.yml`.
 

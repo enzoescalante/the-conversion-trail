@@ -34,8 +34,16 @@ test('every visit opens on the start page; a saved walk continues or starts over
   const g = page.locator('#mapbox');
   await expect(g).toHaveClass(/prestart/);
   await expect(page.locator('#startLbl')).toHaveText('Continue my walk at stop 3');
+  await page.keyboard.press('ArrowRight');
+  await expect(page, 'the arrow keys rest while the start page shows').toHaveURL(/#stop-3$/);
   await page.locator('#newBtn').click();
-  await expect(page.locator('#newLbl')).toHaveText('Press again to erase the last walk');
+  // starting over is a choice between two plain buttons, and keeping the walk is one of them
+  await expect(page.locator('#newLbl')).toHaveText('Erase it and start over');
+  await expect(page.locator('#startLbl')).toHaveText('Keep my walk');
+  await expect(page.locator('#startBtn'), 'a second Enter keeps the walk').toBeFocused();
+  await page.locator('#startBtn').click();
+  await expect(page.locator('#startLbl')).toHaveText('Continue my walk at stop 3');
+  await page.locator('#newBtn').click();
   await page.locator('#newBtn').click();
   await expect(page.locator('#startLbl')).toHaveText('Start the walk');
   await expect(page.locator('#newBtn')).toBeHidden();

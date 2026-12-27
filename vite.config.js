@@ -32,6 +32,10 @@ export default defineConfig({
         ],
       },
       workbox: {
+        // Without these two, a new version waits until every open trail tab is closed, so a reload
+        // keeps showing the old one. With them, the next load shows the new version.
+        skipWaiting: true,
+        clientsClaim: true,
         // Everything the walk needs, saved on the first visit. The sharper big-screen art, the sample
         // document pictures and the Word templates are saved the first time they are used.
         globPatterns: ['index.html', 'assets/**/*.{js,css}', 'js/**/*.js', 'fonts/**/*', 'img/*.webp', 'icons/icon-192.png'],

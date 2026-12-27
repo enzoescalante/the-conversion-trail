@@ -3,12 +3,13 @@
 # Netlify does not build the site on each commit. Each Publish from the /admin editor is a
 # commit, and a Netlify build costs about 15 of the free plan's 300 monthly credits, so the
 # nightly publish on GitHub (.github/workflows/publish.yml) walks the trail and, only when
-# something changed and the walk passed, presses this site's build hook. "exit 0" below tells
-# Netlify to skip the builds that commits would start; a build hook is never skipped by it.
+# something changed and the walk passed, presses this site's build hook. "ignore" below
+# tells Netlify to skip the builds that commits would start (0 means skip); a build hook is never skipped
+# by it. The one exception is a pull request, which gets its own test copy: those cost no credits to build.
 [build]
   command = "npm run build"
   publish = "dist"
-  ignore = "exit 0"
+  ignore = 'test "$CONTEXT" != "deploy-preview"'
 
 # The offline helper must always be fresh, so new versions reach installed copies.
 [[headers]]
