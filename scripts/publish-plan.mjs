@@ -17,7 +17,7 @@ const force = process.env.FORCE === 'true';
 const FIRST_PUBLISH = '8c058883cb366539d5a7d7d5be680caf31e75808';
 
 // Files that never change what clinicians see; a change to only these does not need a publish.
-const BACKSTAGE = [/^\.github\//, /^tests\//, /^scripts\/(publish-plan|check-stops)\.mjs$/, /\.md$/, /^playwright\.config\.js$/];
+const BACKSTAGE = [/^\.github\//, /^tests\//, /^tools\//, /^scripts\/(publish-plan|check-stops)\.mjs$/, /\.md$/, /^playwright\.config\.js$/];
 
 function done(go, reason, extra = {}) {
   console.log(`${go ? 'Publishing' : 'Not publishing'}: ${reason}`);

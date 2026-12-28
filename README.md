@@ -8,7 +8,7 @@ Acme and its members are invented. This is a teaching sample, not legal advice.
 
 [![A short preview of the walk: Wilma on the start page, a mud puddle question, the built-in tools, the trail map and the trail on three screens](.github/media/conversion-trail-preview.webp)](.github/media/conversion-trail-demo.mp4)
 
-[Watch the full demo with sound](.github/media/conversion-trail-demo.mp4) (43 seconds), or walk the trail yourself at [conversion-trail.netlify.app](https://conversion-trail.netlify.app). It is free and needs no sign-in.
+[Watch the full demo with sound](.github/media/conversion-trail-demo.mp4) (43 seconds), or walk the trail yourself at [conversion-trail.netlify.app](https://conversion-trail.netlify.app). It is free and needs no sign-in. The video was filmed in mid-December, so the park looks fuller now than it does there.
 
 ## Run it
 
@@ -44,7 +44,7 @@ On your own computer, `npm run edit` opens the same editor at http://localhost:5
 | `tests/e2e/`, `playwright.config.js` | The walk of all 14 stops with accessibility checks, and the install and invitation checks (see Quality checks below) |
 | `netlify.toml`, `.github/workflows/publish.yml`, `scripts/publish-plan.mjs` | Publishing to Netlify once a night (see Publishing below) |
 | `public/share.jpg` | The picture a chat or an email shows when someone shares the link |
-| `tools/landmarks/` | How the landmarks and Wilma's newer strips were made; nothing in it ships with the trail |
+| `tools/landmarks/` | How the landmarks, skies, trees, the gateway on the footbridge and Wilma's newer strips were made; nothing in it ships with the trail |
 | `public/icons/` | The app icon (Wilma), for installing the trail on a phone or computer |
 | `tests/fixtures/content`, `tests/fixtures/*-original.json` | A frozen copy of the content and snapshots of the stops, puddles and ask lists it builds, used by `npm run check` to catch code changes. Text saved in the editor needs no snapshot refresh |
 
@@ -127,7 +127,7 @@ The same checks run on GitHub before every publish, and whenever someone presses
 
 The trail lives on Netlify's free plan. Clinicians only ever open its web address; on a phone or computer they can also install it like an app (Add to Home Screen, or the install button in the browser's address bar), and after the first visit it works without an internet connection.
 
-**Why publishing is nightly.** The free plan gives 300 credits a month. Each publish costs about 15, and visitors' downloads use the rest (20 credits per GB). If every save went live at once, 20 saves would use up the month and the site would stop. So Netlify skips the builds a save would start (the `ignore` line in `netlify.toml`; only a pull request gets a build, a free test copy at its own address), and `.github/workflows/publish.yml` runs once a night: if anything clinicians would see changed since the last publish, it walks all 14 stops on phone, tablet and desktop, and only if that passes, presses Netlify's build hook so Netlify builds and publishes. It publishes at most 12 times a month (the `PUBLISH_CAP` repository variable changes this). To publish at once, open Nightly publish under Actions on GitHub and press Run workflow. Changes to tests, these notes or the GitHub workflows never need a publish.
+**Why publishing is nightly.** The free plan gives 300 credits a month. Each publish costs about 15, and visitors' downloads use the rest (20 credits per GB). If every save went live at once, 20 saves would use up the month and the site would stop. So Netlify skips the builds a save would start (the `ignore` line in `netlify.toml`; only a pull request gets a build, a free test copy at its own address), and `.github/workflows/publish.yml` runs once a night: if anything clinicians would see changed since the last publish, it walks all 14 stops on phone, tablet and desktop, and only if that passes, presses Netlify's build hook so Netlify builds and publishes. It publishes at most 12 times a month (the `PUBLISH_CAP` repository variable changes this). To publish at once, open Nightly publish under Actions on GitHub and press Run workflow. Changes to tests, these notes, `tools/` or the GitHub workflows never need a publish. GitHub often starts the nightly run hours after its set time, so a change can show around midday instead of first thing in the morning.
 
 The nightly timer is switched off in this repository. To turn it on in your own copy, remove the `#` in front of the two `schedule` lines in `.github/workflows/publish.yml`.
 
