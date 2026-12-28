@@ -39,7 +39,7 @@ On your own computer, `npm run edit` opens the same editor at http://localhost:5
 | `public/templates/` | Word templates for the downloadable copies |
 | `admin/index.html`, `public/admin/config.yml` | The content editor (Decap CMS) and its forms |
 | `public/` | Images, fonts, the bundled libraries and their licenses, copied to the site unchanged |
-| `public/img/2x/` | Sharp copies of the park backdrops, ground, lawn, creek, start screen, finale and map for big screens (see Sharp art below) |
+| `public/img/2x/` | Sharp copies of the skies, trees, ground, lawn, creek, start screen, finale and map for big screens (see Sharp art below) |
 | `trail-content.js` | Reads `content/` at build time and hands it to the page |
 | `tests/e2e/`, `playwright.config.js` | The walk of all 14 stops with accessibility checks, and the install and invitation checks (see Quality checks below) |
 | `netlify.toml`, `.github/workflows/publish.yml`, `scripts/publish-plan.mjs` | Publishing to Netlify once a night (see Publishing below) |
@@ -73,13 +73,16 @@ Still in the page code: the rewritten stop 10 (Pennsylvania online filing) and t
 
 ## Sharp art for big screens
 
-The park's backdrops, ground, lawn and creek, the start screen, the finale and the map have twice-size copies in `public/img/2x/`.
+The two skies, the ten trees, the ground, lawn and creek, the start screen, the finale and the map have twice-size copies in `public/img/2x/`.
 They were sharpened from the same pictures with Real-ESRGAN's general model (realesr-general-x4v3, BSD 3-Clause license, by Xintao Wang),
 run at 4x, scaled down to 2x and saved as WebP at quality 88. The look is the same; edges and brush strokes are crisper.
 
 The page loads them only on screens that draw the park at 1.4 times its art or more, and not when the browser asks to save data (`HI2X` in `index.html`).
 Phones and small windows keep the usual pictures. If a copy fails to load, the usual picture is used.
 If you replace one of these pictures in `public/img/`, replace or delete its copy in `public/img/2x/` too, or big screens will show the old art.
+Give the new sharp copy a new file name: a visitor's browser keeps the old one under the old name.
+
+Each sky is two pictures (`sky-am1` and `sky-am2` for the morning, `sky-pm1` and `sky-pm2` for the evening) that carry on into each other: the right edge of one is the left edge of the other. Change them as a pair, or a line shows in the sky.
 
 ## Landmarks and Wilma's walk
 

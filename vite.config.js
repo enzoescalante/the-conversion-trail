@@ -46,7 +46,7 @@ export default defineConfig({
         navigateFallbackDenylist: [/\/admin(\/|$)/],
         cleanupOutdatedCaches: true,
         runtimeCaching: [
-          { urlPattern: /\/img\/2x\/.*\.webp$/, handler: 'CacheFirst', options: { cacheName: 'trail-art-2x', expiration: { maxEntries: 20 } } },
+          { urlPattern: /\/img\/2x\/.*\.webp$/, handler: 'CacheFirst', options: { cacheName: 'trail-art-2x', expiration: { maxEntries: 40 } } },
           { urlPattern: /\/img\/dos-\d+\.webp(\?.*)?$/, handler: 'CacheFirst', options: { cacheName: 'trail-doc-pictures', expiration: { maxEntries: 40 } } },
           { urlPattern: /\/templates\/.*$/, handler: 'StaleWhileRevalidate', options: { cacheName: 'trail-templates', expiration: { maxEntries: 40 } } },
         ],
