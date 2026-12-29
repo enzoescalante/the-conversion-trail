@@ -4,11 +4,11 @@ An interactive teaching walk for transactional law clinicians: a new clinician w
 
 Acme and its members are invented. This is a teaching sample, not legal advice.
 
-## See it in 43 seconds
+## See it in 45 seconds
 
-[![A short preview of the walk: Wilma on the start page, a mud puddle question, the built-in tools, the trail map and the trail on three screens](.github/media/conversion-trail-preview.webp)](.github/media/conversion-trail-demo.mp4)
+[![A short preview of the walk: Wilma on the start page, trotting past the first signs and fetching the documents, a question that marks up the paper, what the wrong answer did six months later, and the creek where Acme, LLC becomes Acme, Corp.](.github/media/conversion-trail-preview.webp)](.github/media/conversion-trail-demo.mp4)
 
-[Watch the full demo with sound](.github/media/conversion-trail-demo.mp4) (43 seconds), or walk the trail yourself at [conversion-trail.netlify.app](https://conversion-trail.netlify.app). It is free and needs no sign-in. The video was filmed in mid-December, so the park looks fuller now, and Wilma moves more smoothly, than it does there.
+[Watch the full demo with sound](.github/media/conversion-trail-demo.mp4) (45 seconds), or walk the trail yourself at [conversion-trail.netlify.app](https://conversion-trail.netlify.app). It is free and needs no sign-in.
 
 ## Run it
 
