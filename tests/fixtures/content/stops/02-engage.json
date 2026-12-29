@@ -11,9 +11,9 @@
   ],
   "clinic": [
     "After the meeting, leave a detailed {{caseSystem}} note: situation, pertinent facts, specific requests, legally relevant details.",
-    "Recommend the engagement letter type yourself (for Acme, the company template) and discuss it with your partner.",
+    "Recommend the engagement letter type yourself (for Acme, the company template) and discuss it with your clinic partner.",
     "Meet your supervising attorney to discuss the facts and get approval on how to proceed.",
-    "Draft the letter from the approved template. Your partner reviews it for accuracy before it goes out.",
+    "Draft the letter from the approved template. Your clinic partner reviews it for accuracy before it goes out.",
     "No substantive advice or services until the letter is fully executed."
   ],
   "matter": [
@@ -67,5 +67,15 @@
       "who": "partner",
       "question": "Will you check the letter for names, scope and signature blocks before it goes out?"
     }
-  ]
+  ],
+  "slip": {
+    "line": "Each of you signs.",
+    "wrong": "Member A can sign for all three of you.",
+    "why": "Every member signs the engagement letter. Until they do, the company is not a clinic client."
+  },
+  "later": {
+    "at": 4,
+    "good": "Member B: You waited for my signature before you started. Nobody got skipped, and I like that.",
+    "miss": "Member B: I hear work almost started before all three of us had signed. Please keep me and Member C in the loop."
+  }
 }

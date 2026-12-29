@@ -61,5 +61,47 @@
       "who": "client",
       "question": "Would you take two minutes for the satisfaction survey?"
     }
-  ]
+  ],
+  "slip": {
+    "line": "I am writing to let you know that our representation has concluded and your file will be closed.",
+    "wrong": "I will keep your file open and remind you when the yearly filings are due.",
+    "why": "The close-out email ends the representation. The yearly deadlines belong to the company from here."
+  },
+  "ahead": {
+    "label": "One year later",
+    "from": "March",
+    "to": "March",
+    "scenes": [
+      {
+        "answer": 1,
+        "title": "Nobody was watching March 1",
+        "lines": [
+          "Member A: Delaware says our annual report was due March 1. We thought the clinic was tracking it.",
+          "Your clinic partner: Our work ended last spring. We never sent the email that said so.",
+          "Supervising attorney: They had no way to know. That is what the close-out email is for."
+        ],
+        "cost": "What it cost: a $200 penalty, interest of 1.5 percent a month on unpaid tax, and a client who was counting on us."
+      },
+      {
+        "answer": 2,
+        "title": "March 1 was on the calendar",
+        "lines": [
+          "Member A: We filed the Delaware report in February. Your email said that date was our job now.",
+          "Your clinic partner: The file shows the day our work ended.",
+          "Supervising attorney: If they need us again, they know how to come back."
+        ],
+        "cost": "What it saved: a $200 penalty, and any doubt about who was watching the dates."
+      },
+      {
+        "answer": 3,
+        "title": "The file is still open",
+        "lines": [
+          "Member A: You still have our file, so we thought you would send in the Delaware report.",
+          "Your clinic partner: The student who worked on this has graduated.",
+          "Supervising attorney: An open file told them we were watching. We were not."
+        ],
+        "cost": "What it cost: a $200 penalty, interest on unpaid tax, and an open file nobody was working on."
+      }
+    ]
+  }
 }

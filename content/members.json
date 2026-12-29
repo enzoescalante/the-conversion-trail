@@ -1,0 +1,972 @@
+{
+  "lines": [
+    {
+      "stop": 0,
+      "three": "Members A, B and C",
+      "more": "Members A to {{lastLetter}}",
+      "two": "Members A and B",
+      "one": "Member A"
+    },
+    {
+      "stop": 1,
+      "three": "a three-member Pennsylvania LLC",
+      "more": "{{a count}}-member Pennsylvania LLC",
+      "two": "a two-member Pennsylvania LLC",
+      "one": "a one-member Pennsylvania LLC"
+    },
+    {
+      "stop": 1,
+      "three": "Lists all three members and their emails on the form.",
+      "more": "Lists all {{count}} members and their emails on the form.",
+      "two": "Lists both members and their emails on the form.",
+      "one": "Confirms on the form that there are no other members, and gives an email."
+    },
+    {
+      "stop": 1,
+      "three": "listing the business and each owner on their own line",
+      "one": "listing the business and its owner on separate lines"
+    },
+    {
+      "stop": 1,
+      "three": "three owners, a license",
+      "more": "{{count}} owners, a license",
+      "two": "two owners, a license",
+      "one": "one owner, a license"
+    },
+    {
+      "stop": 1,
+      "three": "Because every member must sign the engagement letter and later the plan, get all three members' names and emails now.",
+      "more": "Because every member must sign the engagement letter and later the plan, get all {{count}} members' names and emails now.",
+      "two": "Because every member must sign the engagement letter and later the plan, get both members' names and emails now.",
+      "one": "Because Member A signs the engagement letter and later the plan, confirm now that nobody else owns any part of the company."
+    },
+    {
+      "stop": 1,
+      "three": "Who are all the owners, and what is the best email for each of you?",
+      "one": "Are you the only owner, and what is the best email for you?"
+    },
+    {
+      "stop": 1,
+      "three": "Here are the emails for all three of us.",
+      "more": "Here are the emails for all {{count}} of us.",
+      "two": "Here are the emails for both of us.",
+      "one": "I am the only owner, so this email is all you need."
+    },
+    {
+      "stop": 1,
+      "three": "I noticed, and so did the others.",
+      "two": "I noticed, and so did Member B.",
+      "one": "I noticed."
+    },
+    {
+      "stop": 1,
+      "three": "a PA LLC with three members",
+      "more": "a PA LLC with {{count}} members",
+      "two": "a PA LLC with two members",
+      "one": "a PA LLC with one member"
+    },
+    {
+      "stop": 2,
+      "three": "get the engagement letter signed by every member.",
+      "one": "get the engagement letter signed by Member A, the only member."
+    },
+    {
+      "stop": 2,
+      "three": "explains the business, the members, and why they want a corporation.",
+      "one": "explains the business, who owns it, and why it should be a corporation."
+    },
+    {
+      "stop": 2,
+      "three": "Every member signs the engagement letter. Until they do, the company is not a clinic client.",
+      "one": "Member A signs the engagement letter. Until then, the company is not a clinic client."
+    },
+    {
+      "stop": 2,
+      "three": "Each of you signs.",
+      "one": "Sign it as the company's only member."
+    },
+    {
+      "stop": 2,
+      "three": "Member A can sign for all three of you.",
+      "more": "Member A can sign for all {{count}} of you.",
+      "two": "Member A can sign for both of you.",
+      "one": "You own all of it, so you do not need to sign."
+    },
+    {
+      "stop": 2,
+      "three": "One member signs for all. The letter needs every member. A matter with a silent co-founder stalled here and again at signing.",
+      "one": "Starting before the letter is signed. A single owner can say yes out loud, and that is still not a signed letter."
+    },
+    {
+      "stop": 2,
+      "three": "Who owns what today, and where is that written down?",
+      "one": "Do you own every unit, and where is that written down?"
+    },
+    {
+      "stop": 2,
+      "three": "Member A offers to sign the engagement letter for all three members to save time. What do you do?",
+      "more": "Member A offers to sign the engagement letter for all {{count}} members to save time. What do you do?",
+      "two": "Member A offers to sign the engagement letter for both members to save time. What do you do?",
+      "one": "Member A owns the whole company, says yes to the engagement letter on the call, and wants work to start today. What do you do?"
+    },
+    {
+      "stop": 2,
+      "three": "Get every member's signature before any advice.",
+      "one": "Get Member A's signature on the letter before any advice."
+    },
+    {
+      "stop": 2,
+      "three": "Accept it. Member A is the primary contact.",
+      "one": "Start today. The only owner has agreed, so nobody is missing."
+    },
+    {
+      "stop": 2,
+      "three": "Start drafting while the other two catch up.",
+      "more": "Start drafting while the others catch up.",
+      "two": "Start drafting while Member B catches up.",
+      "one": "Start drafting while the letter is on its way back."
+    },
+    {
+      "stop": 2,
+      "three": "Got it. I will have Member B and Member C sign tonight.",
+      "more": "Got it. I will get everyone else to sign tonight.",
+      "two": "Got it. I will have Member B sign tonight.",
+      "one": "Got it. I will sign it tonight."
+    },
+    {
+      "stop": 2,
+      "three": "The letter needs every member, and two of them never signed. The company is not our client yet, so stop work until they do.",
+      "more": "The letter needs every member, and only Member A signed. The company is not our client yet, so stop work until the others do.",
+      "two": "The letter needs every member, and Member B never signed. The company is not our client yet, so stop work until that is done.",
+      "one": "A yes on a call is not a signed letter. The company is not our client yet, so stop work until the letter comes back."
+    },
+    {
+      "stop": 2,
+      "three": "If one of them never signs, we have done legal work with no engagement behind it.",
+      "two": "If Member B never signs, we have done legal work with no engagement behind it.",
+      "one": "If it never comes back, we have done legal work with no engagement behind it."
+    },
+    {
+      "stop": 2,
+      "three": "Member B: You waited for my signature before you started. Nobody got skipped, and I like that.",
+      "one": "Member A: You waited for my signature before you started. I like knowing where the line is."
+    },
+    {
+      "stop": 2,
+      "three": "Member B: I hear work almost started before all three of us had signed. Please keep me and Member C in the loop.",
+      "more": "Member B: I hear work almost started before all {{count}} of us had signed. Please keep the rest of us in the loop.",
+      "two": "Member B: I hear work almost started before both of us had signed. Please keep me in the loop.",
+      "one": "Member A: Work almost started before I had signed the letter. I would rather we do things in order."
+    },
+    {
+      "stop": 2,
+      "three": "every member signs the engagement letter",
+      "one": "Member A signs the engagement letter"
+    },
+    {
+      "stop": 3,
+      "three": "and the operating agreement controls the vote.",
+      "one": "and the operating agreement says how a conversion is approved."
+    },
+    {
+      "stop": 3,
+      "three": "<strong>Vote.</strong> Acme's operating agreement requires unanimous consent for a conversion. The statutory default is a majority of votes cast by members entitled to vote, unless the agreement says otherwise. {{badge:verified}}",
+      "one": "<strong>Approval.</strong> Member A is the only vote, so the conversion needs Member A's approval in writing. Read the operating agreement anyway, in case it asks for anything more. {{badge:inferred}}"
+    },
+    {
+      "stop": 3,
+      "three": "Units are current at 500 / 300 / 200. If they were stale, fix them first with a separate member consent, then convert pro rata.",
+      "more": "Units are current at {{units}}. If they were stale, fix them first with a separate member consent, then convert pro rata.",
+      "two": "Units are current at 600 / 400. If they were stale, fix them first with a separate member consent, then convert pro rata.",
+      "one": "Member A holds all 1,000 units. If the records showed anyone else, that would have to be fixed first."
+    },
+    {
+      "stop": 3,
+      "three": "Is anyone besides the three of you owed equity now or soon?",
+      "more": "Is anyone besides the {{count}} of you owed equity now or soon?",
+      "two": "Is anyone besides the two of you owed equity now or soon?",
+      "one": "Is anyone besides you owed equity now or soon?"
+    },
+    {
+      "stop": 3,
+      "three": "What vote does the operating agreement require, and can I point to the section?",
+      "one": "How does the operating agreement say a conversion is approved, and can I point to the section?"
+    },
+    {
+      "stop": 3,
+      "three": "All three of us signed the engagement letter. What do you need from us first?",
+      "more": "All {{count}} of us signed the engagement letter. What do you need from us first?",
+      "two": "Both of us signed the engagement letter. What do you need from us first?",
+      "one": "I signed the engagement letter. What do you need from me first?"
+    },
+    {
+      "stop": 3,
+      "three": "Question 2 needs a talk among yourselves first: who should the directors be? You keep your shares either way. The board makes the big decisions, and the owners vote on who the directors are. Do you want every owner on it, or a smaller group you choose? More directors mean more voices but slower decisions, and an even number can tie. This is your decision, and we can go over it on the call.",
+      "two": "Question 2 needs a talk between you first: who should the directors be? You keep your shares either way. The board makes the big decisions, and the owners vote on who the directors are. Do you want both of you on it, or just one? Two directors mean two voices, but two votes can tie. This is your decision, and we can go over it on the call.",
+      "one": "Question 2 needs some thought first: who should the directors be? You keep all the shares either way. The board makes the big decisions, and you vote on who the directors are. Do you want to be the only director, or add someone you trust? A director does not have to own shares. One director decides alone. Two bring a second view, but two votes can tie. This is your decision, and we can go over it on the call."
+    },
+    {
+      "stop": 3,
+      "three": "Member A: Who are our directors supposed to be? You have done this before, so just put down whatever is normal.",
+      "one": "Member A: Who are my directors supposed to be? You have done this before, so just put down whatever is normal."
+    },
+    {
+      "stop": 3,
+      "three": "I'll put all of you on the board. Speak up if you disagree.",
+      "two": "I'll put you both on the board. Speak up if you disagree.",
+      "one": "I'll put you down as the only director. Speak up if that is wrong."
+    },
+    {
+      "stop": 3,
+      "three": "That one is yours to decide. Owners hold the shares, and directors oversee the company. More directors mean more voices but slower decisions, and an even number can tie. Who do you want?",
+      "two": "That one is yours to decide. Owners hold the shares, and directors oversee the company. One director decides faster. With two, you both have a vote, but two votes can tie. Who do you want?",
+      "one": "That one is yours to decide. Owners hold the shares, and directors oversee the company. On your own you decide faster. A second director brings another view, but two votes can tie. Who do you want?"
+    },
+    {
+      "stop": 3,
+      "three": "Supervising attorney: Silence is not a decision. Who runs the company is the client's choice, and they can't make it until you explain it.",
+      "one": "Supervising attorney: Silence is not a decision. Who runs the company is Member A's choice, and it can't be made until you explain it."
+    },
+    {
+      "stop": 3,
+      "three": "Go with a small board. It decides faster.",
+      "two": "Go with one director. One person decides faster.",
+      "one": "Add a second director. Two heads are better than one."
+    },
+    {
+      "stop": 3,
+      "three": "Your clinic partner: Speed is one side of it. They never heard the other side, so it is your choice and not theirs.",
+      "one": "Your clinic partner: That is one side of it. Member A never heard that two votes can tie, so it is your choice and not the client's."
+    },
+    {
+      "stop": 3,
+      "three": "Member B: If I am not a director, do I lose my say?",
+      "more": "Member D: If I am not a director, do I lose my say?",
+      "one": "Member A: If I add a director, do I give up part of the company?"
+    },
+    {
+      "stop": 3,
+      "three": "Yes. Only the directors decide anything.",
+      "one": "Yes. Every director owns a piece of it."
+    },
+    {
+      "stop": 3,
+      "three": "Supervising attorney: Owners elect the directors, and they vote on the biggest changes, such as most mergers. Member B needs to know that before choosing.",
+      "more": "Supervising attorney: Owners elect the directors, and they vote on the biggest changes, such as most mergers. Member D needs to know that before choosing.",
+      "one": "Supervising attorney: A board seat is a vote on the board, not a share of the company. A director does not have to own anything."
+    },
+    {
+      "stop": 3,
+      "three": "No. Nothing changes for you.",
+      "one": "No. Nothing changes for you."
+    },
+    {
+      "stop": 3,
+      "three": "Your clinic partner: Some things do change. The board usually picks the officers, and the owners can ask it to approve share sales too.",
+      "one": "Your clinic partner: Something does change. With two directors, Member A can't make a board decision alone."
+    },
+    {
+      "stop": 3,
+      "three": "You keep your shares and your vote on who the directors are. Between those votes, the directors oversee the company.",
+      "one": "No. You keep every share and the vote on who the directors are. Each director gets one vote on the board."
+    },
+    {
+      "stop": 3,
+      "three": "Member B: So it is a real choice. We will talk it over tonight.",
+      "more": "Member D: So it is a real choice. We will talk it over tonight.",
+      "one": "Member A: So it is a real choice. Let me think it over tonight."
+    },
+    {
+      "stop": 3,
+      "three": "Member A: We talked it over. All three of us want to be directors, and three votes won't split evenly.",
+      "more": "Member A: All {{count}} of us talked it over. We want three directors: Member A, Member B and Member C. Three votes won't split evenly, and the rest would rather own shares than run things.",
+      "two": "Member A: We talked it over. We both want to be directors. We know two votes can tie, and we want to decide together.",
+      "one": "Member A: I thought it over. I will be the only director for now. I can add someone later."
+    },
+    {
+      "stop": 3,
+      "three": "I'll write down your choice, note that we talked it through, and use the same names in every document.",
+      "one": "I'll write down your choice, note that we talked it through, and use the same name in every document."
+    },
+    {
+      "stop": 3,
+      "three": "Member A: Thank you for asking us first. We would have signed whatever you put there.",
+      "one": "Member A: Thank you for asking me first. I would have signed whatever you put there."
+    },
+    {
+      "stop": 3,
+      "three": "Are you sure? A smaller board might be safer.",
+      "more": "Shouldn't the other owners be on it too, to be fair?",
+      "two": "Are you sure? A single director might be safer.",
+      "one": "Are you sure? A second director might be safer."
+    },
+    {
+      "stop": 3,
+      "three": "Supervising attorney: You explained it, they understood it, and they decided. Put their choice in the documents.",
+      "one": "Supervising attorney: You explained it, Member A understood it and decided. Put that choice in the documents."
+    },
+    {
+      "stop": 3,
+      "three": "Your clinic partner: The plan names the directors at stop 5, and the members approve them when they sign. We need the names now.",
+      "one": "Your clinic partner: The plan names the director at stop 5, and Member A approves it by signing. We need the name now."
+    },
+    {
+      "stop": 5,
+      "three": "Confirms directors and officers.",
+      "more": "Confirms the three directors the members chose, and the officers."
+    },
+    {
+      "stop": 5,
+      "three": "as proof of what the members approved.",
+      "one": "as proof of what Member A approved."
+    },
+    {
+      "stop": 5,
+      "three": "Confirms the conversion table: who gets how many shares.",
+      "one": "Confirms the conversion table: all 1,000 units become 1,000,000 shares for Member A."
+    },
+    {
+      "stop": 5,
+      "three": "Member A will hold every office, at the members' request.",
+      "one": "Member A will be the only director and hold every office."
+    },
+    {
+      "stop": 5,
+      "three": "Fractions. If units do not divide evenly into the share count, agree the rounding with every member and write final whole numbers into the plan.",
+      "one": "Skipping the plan because there is only one owner. Pennsylvania requires it either way, and it is the record of what Member A approved."
+    },
+    {
+      "stop": 5,
+      "three": "Do these share numbers match what each of you expects to own?",
+      "one": "Does this share number match what you expect to own?"
+    },
+    {
+      "stop": 5,
+      "three": "The units do not divide evenly into the share count. How do you handle it?",
+      "one": "Member A asks, \"I own all of it, so can we skip the plan of conversion?\" What do you say?"
+    },
+    {
+      "stop": 5,
+      "three": "Leave fractional shares in the plan and sort it out later.",
+      "one": "Yes. With one owner there is nobody else to approve it."
+    },
+    {
+      "stop": 5,
+      "three": "Agree the rounding with every member and write final whole numbers into the plan.",
+      "one": "No. Write the plan and have Member A approve it in writing."
+    },
+    {
+      "stop": 5,
+      "three": "Round quietly in the cap table.",
+      "one": "Skip it for now and write one up after the filings."
+    },
+    {
+      "stop": 5,
+      "three": "Your clinic partner: The table doesn't come out in whole shares, so I can't tell what each member will own. This goes back to draft.",
+      "one": "Supervising attorney: Pennsylvania requires a plan of conversion, and having one owner does not change that. Send me a draft."
+    },
+    {
+      "stop": 5,
+      "three": "Member A: All three of us agreed on the rounding. Those are the numbers to put in the plan.",
+      "more": "Member A: All {{count}} of us agreed on the rounding. Those are the numbers to put in the plan.",
+      "two": "Member A: We both agreed on the rounding. Those are the numbers to put in the plan.",
+      "one": "Member A: Fine by me. A signed plan is easier to find later than a phone call."
+    },
+    {
+      "stop": 5,
+      "three": "Member B: My share number changed and nobody told me. Who decided that?",
+      "one": "Your clinic partner: The Pennsylvania filing says the plan was approved. We can't say that about a plan nobody has written."
+    },
+    {
+      "stop": 5,
+      "three": "Member B: My stock certificate shows the share number we all agreed on. No surprises.",
+      "two": "Member B: My stock certificate shows the share number we both agreed on. No surprises.",
+      "one": "Member A: My stock certificate shows the same number as the plan I signed. No surprises."
+    },
+    {
+      "stop": 5,
+      "three": "Member B: I checked my stock certificate against the plan twice. The rounding took a few tries, so I wanted to be sure.",
+      "one": "Member A: I nearly skipped the plan because I own all of it. I am glad there is a signed one in the file."
+    },
+    {
+      "stop": 5,
+      "three": "We engaged a Delaware registered agent",
+      "one": "I engaged a Delaware registered agent"
+    },
+    {
+      "stop": 5,
+      "three": "Paper, please. We each want something to hold.",
+      "one": "Paper, please. I want something to hold."
+    },
+    {
+      "stop": 6,
+      "three": "Draft the stockholders' agreement and the organizational board consent now, even though they are signed later.",
+      "one": "Draft the organizational board consent now, even though it is signed later."
+    },
+    {
+      "stop": 6,
+      "three": "<strong>Stockholders' agreement.</strong> Short form: board consent to transfers, drag-along, tag-along, blank joinder. {{badge:clinic}} These rules decide who can join the owners and how easily anyone can leave, so the owners choose them after you explain. {{badge:inferred}}",
+      "one": "<strong>Stockholders' agreement.</strong> Not in this packet. With one stockholder there is nobody to agree with yet. Raise it with your attorney before anyone else gets shares, such as the licensor. Explain the limits it can set, and let Member A choose which to ask for. {{badge:inferred}}"
+    },
+    {
+      "stop": 6,
+      "three": "Stockholders' agreement",
+      "one": "(leave out)"
+    },
+    {
+      "stop": 6,
+      "three": "Stock certificates (3)",
+      "more": "Stock certificates ({{number}})",
+      "two": "Stock certificates (2)",
+      "one": "Stock certificate (1)"
+    },
+    {
+      "stop": 6,
+      "three": "Chooses the rules on selling shares, after you explain what each one does.",
+      "one": "Decides what limits to ask for on selling shares, before the licensor gets any."
+    },
+    {
+      "stop": 6,
+      "three": "Leave the room. We may look for investors, and now we know what it means.",
+      "one": "Leave the room. I may look for investors, and now I know what it means."
+    },
+    {
+      "stop": 6,
+      "three": "without another vote of the owners.",
+      "one": "without another vote of the stockholders."
+    },
+    {
+      "stop": 6,
+      "three": "The stockholders' agreement will say when an owner can sell. You are on the call. Pick what you say.",
+      "one": "Member A owns every share today, but the licensor will get some later. You are on the call. Pick what you say."
+    },
+    {
+      "stop": 6,
+      "three": "Member A: What happens if one of us wants to sell our shares? Just put in the usual rule.",
+      "two": "Member A: What happens if one of us wants to sell? Just put in the usual rule.",
+      "one": "Member A: The licensor gets shares when we sign the license. Could they sell them to anyone?"
+    },
+    {
+      "stop": 6,
+      "three": "I'll use our template. The board has to approve every sale.",
+      "one": "Don't worry. We'll use our template when the time comes."
+    },
+    {
+      "stop": 6,
+      "three": "Supervising attorney: A template is a place to start, not the client's answer. They need to hear the other ways to do it before they pick one.",
+      "one": "Supervising attorney: A template is a place to start, not the client's answer. Member A needs to hear the ways to do it before picking one."
+    },
+    {
+      "stop": 6,
+      "three": "Leave it out. You all trust each other.",
+      "two": "Leave it out. You two trust each other.",
+      "one": "No. The law stops them from selling."
+    },
+    {
+      "stop": 6,
+      "three": "Your clinic partner: Then any of them could sell to a stranger, and the rest would have no say. They may want that, but they should hear it first.",
+      "two": "Your clinic partner: Then either of them could sell to a stranger, and the other would have no say. They may want that, but they should hear it first.",
+      "one": "Your clinic partner: Securities law has its own limits on resale, but it doesn't give Member A a say over who buys. An agreement can."
+    },
+    {
+      "stop": 6,
+      "three": "There are a few ways to do it. The board can approve each sale, the owners can approve it, or the other owners can get the first chance to buy. You can also set no limit. How much say do you want over who joins you?",
+      "two": "There are a few ways to do it. The board can approve each sale, or the other owner can get the first chance to buy. You can also set no limit. How much say do you want over who joins you?",
+      "one": "Nothing in the company's papers would stop them, unless you both agree on a limit first. You could approve each sale, get the first chance to buy, or set no limit. How much say do you want over who owns shares with you?"
+    },
+    {
+      "stop": 6,
+      "three": "Member A: I didn't know we had a choice. We want some say over who comes in.",
+      "one": "Member A: I didn't know I had a choice. I want some say over who comes in."
+    },
+    {
+      "stop": 6,
+      "three": "Member B: If the board approves each sale, could it stop me from selling?",
+      "more": "Member D: If the board approves each sale, three directors decide for all of us. Could they stop me from selling?",
+      "two": "Member B: If the board approves each sale, could Member A stop me from selling?",
+      "one": "Member A: Can I sort that out after they have their shares?"
+    },
+    {
+      "stop": 6,
+      "three": "Yes. The board is the directors you chose, and they could say no. That protects the group, and it makes it harder for any one of you to leave. Does that trade work for you?",
+      "two": "Yes. The board is the two of you, so a sale would need you both. That protects each of you, and it makes it harder for either one to leave. Does that trade work for you?",
+      "one": "It is easier before. Once they hold shares, a new limit binds those shares only if they agree to it or vote for it. Do you want to raise it before the license is signed?"
+    },
+    {
+      "stop": 6,
+      "three": "Member B: I can live with that. I would want the same say if someone else were selling.",
+      "more": "Member D: I can live with that. I will keep it in mind when we vote for directors.",
+      "two": "Member B: I can live with that. It works the same way for both of us.",
+      "one": "Member A: Yes. Let's raise it first."
+    },
+    {
+      "stop": 6,
+      "three": "No. It is only a formality.",
+      "one": "Yes. You can add a limit any time."
+    },
+    {
+      "stop": 6,
+      "three": "Supervising attorney: It is a real limit. If the board says no, the sale does not go ahead, and Member B needs to know that before agreeing to it.",
+      "more": "Supervising attorney: It is a real limit. If the board says no, the sale does not go ahead, and Member D needs to know that before agreeing to it.",
+      "one": "Supervising attorney: A limit added later doesn't bind shares that are already out, unless that owner agrees to it or votes for it. Member A needs to know that now."
+    },
+    {
+      "stop": 6,
+      "three": "Your clinic partner: We can't promise what the board will do. Explain how the rule works, and let Member B weigh it.",
+      "more": "Your clinic partner: We can't promise what the board will do. Explain how the rule works, and let Member D weigh it.",
+      "one": "Your clinic partner: We can't promise what the licensor will do. Explain how the rule works, and let Member A decide."
+    },
+    {
+      "stop": 6,
+      "three": "Member A: What are drag-along and tag-along? I saw them in the draft.",
+      "one": "Member A: What are drag-along and tag-along? I saw them in your notes."
+    },
+    {
+      "stop": 6,
+      "three": "They are standard, so I left them in.",
+      "one": "They are standard, so we will just add them."
+    },
+    {
+      "stop": 6,
+      "three": "Supervising attorney: Common is not the same as chosen. Say what each one would do to these owners, and then ask.",
+      "one": "Supervising attorney: Common is not the same as chosen. Say what each one would do for Member A, and then ask."
+    },
+    {
+      "stop": 6,
+      "three": "Drag-along means that if the owners with enough shares agree to sell the company, everyone has to sell. Tag-along means that if one owner sells to an outsider, the others can join the sale on the same terms. You can have both, one or neither. What do you want?",
+      "two": "Drag-along means that if the owners with enough shares agree to sell the company, everyone has to sell. Tag-along means that if one owner sells to an outsider, the other can join the sale on the same terms. You can have both, one or neither. What do you want?"
+    },
+    {
+      "stop": 6,
+      "three": "Member A: We talked it over. We want board approval for any sale, and both of those. Please write it down that way.",
+      "one": "Member A: I want approval over any sale, and both of those. Please note it for when the license is ready."
+    },
+    {
+      "stop": 6,
+      "three": "Member C: I am suing on the company's behalf over a contract Member A signed as President.",
+      "two": "Member B: I am suing on the company's behalf over a contract Member A signed as President.",
+      "one": "Your clinic partner: An investor who bought shares in May is suing on the company's behalf over a contract Member A signed in June."
+    },
+    {
+      "stop": 6,
+      "three": "Member B: The person we want on the board read our charter. She asked why directors have no protection.",
+      "one": "Your clinic partner: The person Member A wants on the board read the charter. She asked why directors have no protection."
+    },
+    {
+      "stop": 6,
+      "three": "Member A: We never asked for that to come out.",
+      "one": "Member A: I never asked for that to come out."
+    },
+    {
+      "stop": 7,
+      "three": "Bylaws, Stockholders' Agreement, Organizational Consent, stock certificates, and",
+      "one": "Bylaws, Organizational Consent, the stock certificate, and"
+    },
+    {
+      "stop": 7,
+      "three": "Summary: 1,000 units convert into 1,000,000 shares at 500,000 / 300,000 / 200,000.",
+      "more": "Summary: 1,000 units convert into 1,000,000 shares at {{shares}}.",
+      "two": "Summary: 1,000 units convert into 1,000,000 shares at 600,000 / 400,000.",
+      "one": "Summary: 1,000 units convert into 1,000,000 shares, all to Member A."
+    },
+    {
+      "stop": 7,
+      "three": "Summary: 1,000 units convert into 1,000,000 shares at 500,000 / 300,000 / 300,000.",
+      "more": "Summary: 1,000 units convert into 1,000,000 shares at {{shares, last one 100,000 too high}}.",
+      "two": "Summary: 1,000 units convert into 1,000,000 shares at 600,000 / 500,000.",
+      "one": "Summary: 1,000 units convert into 10,000,000 shares, all to Member A."
+    },
+    {
+      "stop": 7,
+      "three": "Those three amounts add up to 1,100,000. Member C has 200 of the 1,000 units, so the last number is 200,000.",
+      "more": "Those {{count}} amounts add up to 1,100,000. {{last member}} has {{last units}} of the 1,000 units, so the last number is {{last shares}}.",
+      "two": "Those two amounts add up to 1,100,000. Member B has 400 of the 1,000 units, so the last number is 400,000.",
+      "one": "10,000,000 is the number of shares authorized. Only 1,000,000 are issued at conversion, all of them to Member A."
+    },
+    {
+      "stop": 7,
+      "three": "Three directors, Member A in all officer roles.",
+      "two": "Two directors, Member A in all officer roles.",
+      "one": "Member A is the only director and holds every office."
+    },
+    {
+      "stop": 7,
+      "three": "500,000 / 300,000 / 200,000",
+      "more": "{{shares}}",
+      "two": "600,000 / 400,000",
+      "one": "1,000,000 to Member A"
+    },
+    {
+      "stop": 7,
+      "three": "Stock certificates",
+      "more": "Stock certificates (first two and last)",
+      "one": "Stock certificate"
+    },
+    {
+      "stop": 7,
+      "three": "C-1, Member A",
+      "one": "(leave out)"
+    },
+    {
+      "stop": 7,
+      "three": "500,000",
+      "more": "{{first shares}}",
+      "two": "600,000"
+    },
+    {
+      "stop": 7,
+      "three": "300,000",
+      "more": "{{second shares}}"
+    },
+    {
+      "stop": 7,
+      "three": "C-2, Member B",
+      "two": "(leave out)",
+      "one": "(leave out)"
+    },
+    {
+      "stop": 7,
+      "three": "C-3, Member C",
+      "more": "C-{{number}}, {{last member}}",
+      "two": "C-2, Member B",
+      "one": "C-1, Member A"
+    },
+    {
+      "stop": 7,
+      "three": "250,000",
+      "more": "{{last shares, 50,000 too high}}",
+      "two": "450,000",
+      "one": "10,000,000"
+    },
+    {
+      "stop": 7,
+      "three": "The plan gives Member C 200,000. With 250,000 the three certificates pass the 1,000,000 shares being issued.",
+      "more": "The plan gives {{last member}} {{last shares}}. With {{last shares, 50,000 too high}} the {{count}} certificates pass the 1,000,000 shares being issued.",
+      "two": "The plan gives Member B 400,000. With 450,000 the two certificates pass the 1,000,000 shares being issued.",
+      "one": "The plan gives Member A 1,000,000. 10,000,000 is the number authorized, not the number issued."
+    },
+    {
+      "stop": 8,
+      "three": "Every member signs the unanimous written consent and the plan. Counterparts are fine.",
+      "one": "Member A signs a written consent as the only member, and the plan."
+    },
+    {
+      "stop": 8,
+      "three": "Member A alone signs the Certificate of Conversion",
+      "one": "Member A also signs the Certificate of Conversion"
+    },
+    {
+      "stop": 8,
+      "three": "The members' consent approves",
+      "one": "Member A's written consent approves"
+    },
+    {
+      "stop": 8,
+      "three": "Only the first needs all three signatures.",
+      "more": "Only the first needs all {{count}} signatures.",
+      "two": "Only the first needs both signatures.",
+      "one": "You sign all of them, each in a different role."
+    },
+    {
+      "stop": 8,
+      "three": "1. Plan of Conversion: all three of you sign on the signature page.",
+      "more": "1. Plan of Conversion: all {{count}} of you sign on the signature page.",
+      "two": "1. Plan of Conversion: both of you sign on the signature page.",
+      "one": "1. Plan of Conversion: sign on the signature page, as the only member."
+    },
+    {
+      "stop": 8,
+      "three": "2. Certificate of Incorporation: Member A alone, as Incorporator.",
+      "one": "2. Certificate of Incorporation: sign as Incorporator."
+    },
+    {
+      "stop": 8,
+      "three": "3. Certificate of Conversion: Member A alone, as Authorized Person.",
+      "one": "3. Certificate of Conversion: sign as Authorized Person."
+    },
+    {
+      "stop": 8,
+      "three": "4. Foreign Registration Statement: Member A alone, as President.",
+      "one": "4. Foreign Registration Statement: sign as President."
+    },
+    {
+      "stop": 8,
+      "three": "2. Certificate of Incorporation: all three of you, as directors.",
+      "more": "2. Certificate of Incorporation: Members A, B and C, as directors.",
+      "two": "2. Certificate of Incorporation: both of you, as directors.",
+      "one": "2. Certificate of Incorporation: sign as Director."
+    },
+    {
+      "stop": 8,
+      "three": "Member A signs it alone, as incorporator. The email already said only the first document needs all three signatures.",
+      "more": "Member A signs it alone, as incorporator. The email already said only the first document needs all {{count}} signatures.",
+      "two": "Member A signs it alone, as incorporator. The email already said only the first document needs both signatures.",
+      "one": "Member A signs it as incorporator, the role confirmed at stop 6. The board acts later, at stop 11."
+    },
+    {
+      "stop": 8,
+      "three": "Members' unanimous consent",
+      "one": "Written consent of the only member"
+    },
+    {
+      "stop": 8,
+      "three": "The members approve the plan before the conversion takes effect.",
+      "one": "Member A approves the plan before the conversion takes effect."
+    },
+    {
+      "stop": 8,
+      "three": "Stockholders' agreement",
+      "one": "(leave out)"
+    },
+    {
+      "stop": 8,
+      "three": "A member signs an exhibit, or changes",
+      "one": "Member A signs an exhibit, or changes"
+    },
+    {
+      "stop": 8,
+      "three": "Which day will the three of you sign?",
+      "more": "Which day will the {{count}} of you sign?",
+      "two": "Which day will the two of you sign?",
+      "one": "Which day will you sign?"
+    },
+    {
+      "stop": 8,
+      "three": "Is it clear which pages each of you signs, and which you only read?",
+      "one": "Is it clear which pages you sign, and which you only read?"
+    },
+    {
+      "stop": 8,
+      "three": "At signing, a member wants to write",
+      "one": "At signing, Member A wants to write"
+    },
+    {
+      "stop": 8,
+      "three": "What do you tell them?",
+      "one": "What do you say?"
+    },
+    {
+      "stop": 8,
+      "three": "We sign our pages, date our signatures today, and leave everything else alone.",
+      "one": "I sign my pages, date my signatures today, and leave everything else alone."
+    },
+    {
+      "stop": 8,
+      "three": "every member signs bucket 1",
+      "one": "Member A signs bucket 1"
+    },
+    {
+      "stop": 8,
+      "three": "works for us. Nothing we have planned needs the new name sooner.",
+      "one": "works for me. Nothing I have planned needs the new name sooner."
+    },
+    {
+      "stop": 9,
+      "three": "All three of us signed. We are ready for the filing meeting.",
+      "more": "All {{count}} of us signed. We are ready for the filing meeting.",
+      "two": "Both of us signed. We are ready for the filing meeting.",
+      "one": "I signed everything. I am ready for the filing meeting."
+    },
+    {
+      "stop": 10,
+      "three": "It is the company's proof of what the members approved.",
+      "one": "It is the company's proof of what Member A approved."
+    },
+    {
+      "stop": 10,
+      "three": "only after the members have signed the plan",
+      "one": "only after Member A has signed the plan"
+    },
+    {
+      "stop": 11,
+      "three": "Three internal documents are signed on or after this date. None is filed anywhere.",
+      "one": "Two internal documents are signed on or after this date. Neither is filed anywhere."
+    },
+    {
+      "stop": 11,
+      "three": "All three directors sign the organizational board consent.",
+      "two": "Both directors sign the organizational board consent.",
+      "one": "Member A signs the organizational board consent as the only director."
+    },
+    {
+      "stop": 11,
+      "three": "The company and every stockholder sign the stockholders' agreement. Member A signs twice: for the company and individually.",
+      "one": "(leave out)"
+    },
+    {
+      "stop": 11,
+      "three": "Member A signs each stock certificate twice, as president and as secretary. Holders do not sign.",
+      "one": "Member A signs the stock certificate twice, as president and as secretary, and not as its holder."
+    },
+    {
+      "stop": 11,
+      "three": "Certificates C-1 to C-3 for 500,000, 300,000 and 200,000 shares, two officer signatures each, logged in the ledger.",
+      "more": "Certificates C-1 to C-{{number}}, one for each member's shares, two officer signatures each, logged in the ledger.",
+      "two": "Certificates C-1 and C-2 for 600,000 and 400,000 shares, two officer signatures each, logged in the ledger.",
+      "one": "Certificate C-1 for 1,000,000 shares, two officer signatures, logged in the ledger."
+    },
+    {
+      "stop": 11,
+      "three": "three more documents need your signatures.",
+      "one": "two more documents need your signature."
+    },
+    {
+      "stop": 11,
+      "three": "Stockholders' Agreement: Member A signs twice, once for the Company as President and once as a stockholder. Members B and C sign once. Leave the blank joinder page blank. ",
+      "more": "Stockholders' Agreement: Member A signs twice, once for the Company as President and once as a stockholder. Everyone else signs once. Leave the blank joinder page blank. ",
+      "two": "Stockholders' Agreement: Member A signs twice, once for the Company as President and once as a stockholder. Member B signs once. Leave the blank joinder page blank. ",
+      "one": "(leave out)"
+    },
+    {
+      "stop": 11,
+      "three": "Stock certificates: Member A signs each twice, as President and as Secretary.",
+      "one": "Stock certificate: sign it twice, as President and as Secretary."
+    },
+    {
+      "stop": 11,
+      "three": "Organizational Consent: all three of you sign as directors.",
+      "more": "Organizational Consent: Members A, B and C sign as directors.",
+      "two": "Organizational Consent: both of you sign as directors.",
+      "one": "Organizational Consent: sign it as the only director."
+    },
+    {
+      "stop": 11,
+      "three": "Stock certificates: Members A, B and C each sign their own.",
+      "more": "Stock certificates: each of you signs your own.",
+      "two": "Stock certificates: Members A and B each sign their own.",
+      "one": "Stock certificate: sign it once, as the stockholder."
+    },
+    {
+      "stop": 11,
+      "three": "Two officer signatures go on each certificate, and Member A holds both offices. The holders do not sign.",
+      "one": "Two officer signatures go on the certificate, and Member A holds both offices. A stockholder does not sign it."
+    },
+    {
+      "stop": 11,
+      "three": "Stock certificates C-1 to C-3",
+      "more": "Stock certificates C-1 to C-{{number}}",
+      "two": "Stock certificates C-1 and C-2",
+      "one": "Stock certificate C-1"
+    },
+    {
+      "stop": 11,
+      "three": "Stockholders' agreement",
+      "one": "(leave out)"
+    },
+    {
+      "stop": 11,
+      "three": "The members signed on {SIGN} and the effective date is {EFF}. What date goes on the stock certificates?",
+      "one": "Member A signed on {SIGN} and the effective date is {EFF}. What date goes on the stock certificate?"
+    },
+    {
+      "stop": 11,
+      "three": "These certificates have to be redone.",
+      "one": "This certificate has to be redone."
+    },
+    {
+      "stop": 11,
+      "three": "I signed each one twice, as President and as Secretary, and the dates are right.",
+      "one": "I signed it twice, as President and as Secretary, and the date is right."
+    },
+    {
+      "stop": 11,
+      "three": "The stock certificates are dated right.",
+      "one": "The stock certificate is dated right."
+    },
+    {
+      "stop": 11,
+      "three": "The date on the stock certificates took more than one try.",
+      "one": "The date on the stock certificate took more than one try."
+    },
+    {
+      "stop": 12,
+      "three": "The board consent, the stockholders' agreement and the stock certificates are signed.",
+      "one": "The board consent and the stock certificate are signed."
+    },
+    {
+      "stop": 12,
+      "three": "Applies for a new EIN and takes the filed certificates",
+      "one": "Asks the accountant whether the company keeps its EIN or needs a new one, then takes the filed certificates"
+    },
+    {
+      "stop": 12,
+      "three": "<strong>EIN.</strong> The IRS says a partnership that incorporates needs a new EIN. {{badge:verified}} A multi-member LLC is normally taxed as a partnership. {{badge:inferred}} The clinic's matter got a new EIN. {{badge:clinic}}",
+      "one": "<strong>EIN.</strong> With one owner the answer can change. A one-member LLC is normally ignored for income tax, as if the owner ran the business directly. {{badge:inferred}} When a company like that starts to count as separate, it keeps an EIN it already has, and gets one if it has none. <span class=\"mono\">Treas. Reg. § 301.6109-1(h)(2)</span> {{badge:verified}} That rule is about tax classification, and it doesn't mention a conversion under state law. Which one fits Acme is a question for the accountant. {{badge:inferred}}"
+    },
+    {
+      "stop": 12,
+      "three": "but liabilities, basis and the closing tax year can change that. Section 83(b) matters if a founder gets shares that still have to vest.",
+      "one": "but liabilities and basis can change that. Section 83(b) matters if Member A gets shares that still have to vest."
+    },
+    {
+      "stop": 12,
+      "three": "Because the corporation will have a new EIN, your bank and payment processor need the new entity name and EIN.",
+      "one": "Your bank and payment processor need the new entity name, and the EIN your accountant confirms for the corporation."
+    },
+    {
+      "stop": 12,
+      "three": "The bank needs the new name and the new EIN.",
+      "one": "The bank needs the new name and the EIN the accountant confirms."
+    },
+    {
+      "stop": 12,
+      "three": "Will we owe tax on the conversion?",
+      "one": "Will I owe tax on the conversion?"
+    },
+    {
+      "stop": 12,
+      "three": "Should any of us file an 83(b) election?",
+      "one": "Should I file an 83(b) election?"
+    },
+    {
+      "stop": 12,
+      "three": "It matters if a founder gets shares that still have to vest. The deadline is 30 days after the shares are transferred.",
+      "one": "It matters if Member A gets shares that still have to vest. The deadline is 30 days after the shares are transferred."
+    },
+    {
+      "stop": 12,
+      "three": "the client has the new EIN and has updated the bank",
+      "one": "the client has the right EIN and has updated the bank"
+    },
+    {
+      "stop": 14,
+      "three": "board consent, stock certificates and ledger, stockholders' agreement.",
+      "one": "board consent, stock certificate and ledger."
+    },
+    {
+      "stop": 14,
+      "three": "We missed June 30. We thought the clinic was still tracking that for us.",
+      "one": "I missed June 30. I thought the clinic was still tracking that for me."
+    },
+    {
+      "stop": 11,
+      "three": "On that day the owners still held units in Acme, LLC.",
+      "one": "On that day the owner still held units in Acme, LLC."
+    },
+    {
+      "stop": 11,
+      "three": "Its owners held units then, not stock.",
+      "one": "Its owner held units then, not stock."
+    },
+    {
+      "stop": 14,
+      "three": "We thought the clinic was tracking it.",
+      "one": "I thought the clinic was tracking it."
+    },
+    {
+      "stop": 14,
+      "three": "We filed the Delaware report in February.",
+      "one": "I filed the Delaware report in February."
+    },
+    {
+      "stop": 14,
+      "three": "so we thought you would send in the Delaware report.",
+      "one": "so I thought you would send in the Delaware report."
+    },
+    {
+      "stop": 6,
+      "three": "The engagement letter says the clinic represents the company, not each owner. Limits on selling shares can help one owner and hurt another. Say that before they choose, and tell them they can ask their own lawyer.",
+      "one": "The engagement letter says the clinic represents the company, not Member A. Limits on selling shares can help one owner and hurt another. Say that before Member A chooses, and tell Member A they can ask their own lawyer."
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "strong": {
+    "client": "Member A: Thank you for all of it. When I asked you something hard, your first answer held up, and we always knew what was ours to do.",
+    "attorney": "Supervising attorney: You made sound calls under pressure, and your papers came to me in good shape. Take this one with you to your next matter."
+  },
+  "steady": {
+    "client": "Member A: Thank you. A few things took more than one try, but you put each one right. We know what is ours from here.",
+    "attorney": "Supervising attorney: Good work. Walk the stops below once more before your next matter, and more of these calls will be right the first time."
+  },
+  "shaky": {
+    "client": "Member A: We got there, and we are a corporation. Some of the answers changed on us along the way, so I am keeping my own list of deadlines.",
+    "attorney": "Supervising attorney: You finished, and practice is the place to get these wrong. Walk the stops below again, then bring me your questions."
+  },
+  "open": {
+    "client": "Member A: Thank you for getting us this far. A few questions along the trail are still waiting for an answer from you.",
+    "attorney": "Supervising attorney: You reached the end of the trail with some stops still open. Go back for them, and I will tell you how the client sees it."
+  }
+}

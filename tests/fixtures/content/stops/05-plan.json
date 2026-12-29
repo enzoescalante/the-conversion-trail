@@ -10,7 +10,7 @@
   ],
   "clinic": [
     "Start from the clinic's conversion template, not a blank page.",
-    "Name the file by status: DRAFT V1, then PENDING ATTY APPROVAL once partner review is done.",
+    "Name the file by status: DRAFT V1, then PENDING ATTY APPROVAL once clinic partner review is done.",
     "Record drafting time in {{caseSystem}} the day you do it."
   ],
   "matter": [
@@ -56,6 +56,21 @@
     {
       "who": "attorney",
       "question": "I plan to name the directors and officers in the plan so section 265(l) covers them. Any objection?"
+    },
+    {
+      "who": "client",
+      "question": "Do you want paper stock certificates, or shares kept only in the company's records? Paper is easy to show, but it can be lost. Records only means less to keep, and the board has to approve it.",
+      "reply": "Member A: Paper, please. We each want something to hold."
     }
-  ]
+  ],
+  "slip": {
+    "line": "Once the drafts clear internal review, we will send them to you with signing instructions.",
+    "wrong": "The first drafts are attached, so you can start signing while we finish our review.",
+    "why": "Nothing goes to the client until your clinic partner and the supervising attorney have both reviewed it."
+  },
+  "later": {
+    "at": 12,
+    "good": "Member B: My stock certificate shows the share number we all agreed on. No surprises.",
+    "miss": "Member B: I checked my stock certificate against the plan twice. The rounding took a few tries, so I wanted to be sure."
+  }
 }

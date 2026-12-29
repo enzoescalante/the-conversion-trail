@@ -49,6 +49,16 @@ def numbered(d, items):
         p.add_run(body)
 
 
+def sign_all(d, cap, date):
+    """One signature block for each member. The page fills {signers} with one, two or three names."""
+    d.add_paragraph("{#signers}")
+    d.add_paragraph("______________________________")
+    para(d, ("{name}", "b"))
+    d.add_paragraph(cap)
+    d.add_paragraph("Date: " + date)
+    d.add_paragraph("{/signers}")
+
+
 def sign(d, rows, date):
     for name, cap in rows:
         d.add_paragraph()
@@ -61,25 +71,25 @@ def sign(d, rows, date):
 def engage():
     d = new_doc("Engagement letter")
     para(d, "{today}")
-    para(d, "Dear {memberA}, {memberB} and {memberC}:")
+    para(d, "Dear {greeting}:")
     para(d, "Thank you for choosing the {clinicName}. This letter confirms the terms on which the clinic will represent ", ("{company}", "b"), ' (the "Company").')
     numbered(d, [
         ("Scope.", "The clinic will assist the Company with its conversion from a {homeState} limited liability company into a {targetState} corporation and with the organizational documents of the corporation."),
         ("Outside the scope.", "Tax advice and valuation advice are not part of this engagement. The Company should consult a tax advisor."),
         ("Who does the work.", "Student clinicians work under the supervision of a licensed attorney."),
-        ("The client.", "The clinic represents the Company, not its members individually."),
+        ("The client.", "The clinic represents the Company, not {notPeople} individually."),
         ("Other terms.", "[Remaining clinic terms from the approved template.]"),
     ])
-    para(d, "Please sign below. Every member signs.")
+    para(d, "{signLine}")
     para(d, "Sincerely,")
     para(d, "{clinician}, student clinician, {clinicName}")
-    sign(d, [("{memberA}", "Member, {company}"), ("{memberB}", "Member, {company}"), ("{memberC}", "Member, {company}")], "____________")
+    sign_all(d, "Member, {company}", "____________")
     d.save(OUT / "engage.docx")
 
 
 def memc():
-    d = new_doc("Unanimous written consent of the members", "{company}")
-    para(d, "The undersigned, being all of the members of {company}, a {homeState} limited liability company, consent to the following resolutions.")
+    d = new_doc("{consentTitle}", "{company}")
+    para(d, "The undersigned, being {undersigned} of {company}, a {homeState} limited liability company, {consents} to the following resolutions.")
     numbered(d, [
         ("Plan.", "The Plan of Conversion of {company} into {newCompany}, a {targetState} corporation, is approved."),
         ("Charter and bylaws.", "The Certificate of Incorporation and the bylaws attached to the plan are approved."),
@@ -87,8 +97,8 @@ def memc():
         ("Directors and officers.", "The directors and officers named in the plan are approved."),
         ("Filings.", "{memberA} is authorized to sign and file the Certificate of Conversion, the Certificate of Incorporation and the {homeState} filings."),
     ])
-    para(d, "This consent may be signed in counterparts.")
-    sign(d, [("{memberA}", "Member"), ("{memberB}", "Member"), ("{memberC}", "Member")], "{signDate}")
+    para(d, "{signNote}")
+    sign_all(d, "Member", "{signDate}")
     d.save(OUT / "memc.docx")
 
 

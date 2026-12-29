@@ -44,8 +44,8 @@ function build(contentRoot) {
   const ctx = { window: { TRAIL_CONTENT: JSON.parse(JSON.stringify(content)) }, IC: (n) => `[icon:${n}]` };
   vm.createContext(ctx);
   // Run the data definitions only, stopping before code that needs a browser.
-  vm.runInContext(html.slice(start, end) + '\nthis.__D={stops:STOPS,traps:TRAPS,ask:ASK};', ctx);
-  return { content, page: JSON.parse(JSON.stringify(ctx.__D)) };
+  vm.runInContext(html.slice(start, end) + '\nthis.__D={stops:STOPS,traps:TRAPS,ask:ASK};this.__S=typeof stopFor==="function"?stopFor:null;this.__W=typeof SIZES==="undefined"?[]:SIZES;this.__U=typeof UNITS==="undefined"?{}:UNITS;', ctx);
+  return { content, html, sized: ctx.__S && ((n, k) => JSON.parse(JSON.stringify(ctx.__S(n, k)))), sizes: JSON.parse(JSON.stringify(ctx.__W)), units: JSON.parse(JSON.stringify(ctx.__U)), page: JSON.parse(JSON.stringify(ctx.__D)) };
 }
 
 if (args.includes('--write')) {
@@ -128,15 +128,59 @@ if (live) {
   want.stops.forEach((s, i) => {
     const n = i + 1;
     if (!got.stops[i]) return;
-    filled(s, got.stops[i], `Content check: stop ${n}`);
+    // the challenges, the clause behind the puddle, the scene six months later, the mistake in the email, what happens next and what people remember may be left out; the rest may not
+    const { slip, sort, check, talk, redline, ahead, later, ...must } = s;
+    const { next, ...puddle } = want.traps[n];
+    filled(must, got.stops[i], `Content check: stop ${n}`);
     filled(want.ask[n], got.ask[n], `Content check: stop ${n}, "ask"`);
-    filled(want.traps[n], got.traps[n], `Content check: the puddle for stop ${n}`);
+    filled(puddle, got.traps[n], `Content check: the puddle for stop ${n}`);
     words(got.stops[i], `Content check: stop ${n}`);
     words(got.ask[n], `Content check: stop ${n}, "ask"`);
     words(got.traps[n], `Content check: the puddle for stop ${n}`);
   });
+  words(got.ending, 'Content check: the last words at the end of the trail');
+  // what people remember needs a later stop to say it at, and one voice a stop, or a line is never heard
+  const heard = {};
+  for (const s of got.stops) {
+    if (!s.later) continue;
+    const at = +s.later.at;
+    if (!(at > s.n && at <= got.stops.length)) fail(`Content check: stop ${s.n}: what people remember has to come at a later stop, and it says ${s.later.at}.`);
+    else if (heard[at]) fail(`Content check: stops ${heard[at]} and ${s.n} both have something remembered at stop ${at}. Pick another stop for one of them.`);
+    heard[at] = s.n;
+  }
 }
 
+if (bad) process.exit(1);
+
+// A reworded email can leave its planted mistake behind. The stop still works, so this only says so.
+for (const s of live.content.stops) {
+  if (s.slip && !s.comms.body.some((p) => p.includes(s.slip.line))) console.log(`Note: stop ${s.n}: the line to swap for the mistake is no longer in the email, so the email shows with nothing to find.`);
+}
+
+// The versions for other numbers of members (content/members.json). A line that no longer matches its stop would leave the
+// three-member words in them, so say which ones.
+const code = live.html.replace(/\\'/g, "'");
+for (const w of live.sizes) {
+  const where = (w.stop ? [w.stop] : live.page.stops.map((s) => s.n)).map((n) => ({ s: live.page.stops[n - 1], a: live.page.ask[n], t: live.page.traps[n] }));
+  const has = (x) => (typeof x === 'string' ? x.includes(w.three) : x && typeof x === 'object' ? Object.values(x).some(has) : false);
+  if (!where.some(has) && !code.includes(w.three)) console.log(`Note: company size, stop ${w.stop || 'any'}: these words are no longer on the trail, so they are not swapped: "${w.three.slice(0, 90)}"`);
+}
+// Every company has 1,000 units, however many members share them, and nobody holds a fraction.
+for (const [k, u] of Object.entries(live.units)) {
+  if (u.length !== +k || u.reduce((a, b) => a + b, 0) !== 1000 || u.some((x) => !(x > 0) || x % 1)) fail(`Company size: the units for ${k} member(s) do not add up to 1,000 in whole numbers.`);
+}
+const NAMES = { 1: 'one member', 2: 'two members' };
+if (live.sized) for (const k of [1, 2, 4, 5, 6, 7, 8, 9, 10]) {
+  const size = NAMES[k] || `${k} members`;
+  const over = k > 3 ? /\{\{|(?<!Member B and )(?<!^)\bMember C\b|C-3\b|\b[Aa]ll three (members|of|sign)|[Tt]hree(-member| members| owners| of (you|us))/ : k === 1 ? /\bMembers? [BC]\b|\ball three (members|of us|of you|directors)|three (members|directors|of (you|us))|\bboth of us\b|every member\b|\beach of you\b/ : /\bMember C\b|C-3|\ball three (members|of|sign|dir)|three (members|directors|of (you|us))/;
+  live.page.stops.forEach((s) => {
+    const v = live.sized(s.n, k);
+    const look = (x, at) => { if (typeof x === 'string') { const m = x.match(over); if (m) console.log(`Note: with ${size}, stop ${s.n} (${at}) still says "${m[0]}".`); } else if (x && typeof x === 'object') for (const j of Object.keys(x)) look(x[j], `${at} ${j}`.trim()); };
+    look({ ...v.stop, comms: '' }, ''); look(v.ask, 'ask'); look(v.trap, 'puddle');
+    if (v.stop.slip && v.stop.mail && !v.stop.mail.body.some((p) => p.includes(v.stop.slip.line))) console.log(`Note: with ${size}, stop ${s.n}: the line to swap for the mistake is not in the email.`);
+    if (v.ask.length !== live.page.ask[s.n].length || v.trap.o.length !== live.page.traps[s.n].o.length) fail(`Company size: stop ${s.n} loses a question or an answer with ${k} member(s).`);
+  });
+}
 if (bad) process.exit(1);
 
 const edited = [];

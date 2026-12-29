@@ -16,7 +16,7 @@
   ],
   "matter": [
     "<strong>EIN.</strong> The IRS says a partnership that incorporates needs a new EIN. {{badge:verified}} A multi-member LLC is normally taxed as a partnership. {{badge:inferred}} The clinic's matter got a new EIN. {{badge:clinic}}",
-    "<strong>Income tax.</strong> Usually structured as tax free under section 351, but liabilities, basis and the closing tax year can change that. Section 83(b) matters only if founders add vesting. For the accountant. {{badge:inferred}}",
+    "<strong>Income tax.</strong> Usually structured as tax free under section 351, but liabilities, basis and the closing tax year can change that. Section 83(b) matters if a founder gets shares that still have to vest. For the accountant. {{badge:inferred}}",
     "<strong>Bank.</strong> Accounts under the LLC do not carry over on their own. Some banks update in place, others open new accounts. {{badge:clinic}}",
     "<strong>License.</strong> Amend to name Acme, Corp., describe shares instead of units, and correct the ownership table. {{badge:clinic}}",
     "<strong>Contracts.</strong> Stay in force because it is the same entity. A short notice is enough unless a contract says more. {{badge:verified}}"
@@ -60,5 +60,56 @@
       "who": "attorney",
       "question": "The client asked a tax question. Is my proposed answer inside our scope?"
     }
-  ]
+  ],
+  "slip": {
+    "line": "The existing setup under the LLC will not carry over automatically.",
+    "wrong": "The bank will move the LLC's accounts over on its own.",
+    "why": "Accounts under the LLC do not carry over on their own. The bank needs the new name and the new EIN."
+  },
+  "sort": {
+    "title": "Who answers it?",
+    "intro": "The client is asking questions. Decide who should answer each one.",
+    "bins": [
+      "You",
+      "Tax advisor",
+      "The bank"
+    ],
+    "items": [
+      {
+        "text": "\"Will we owe tax on the conversion?\"",
+        "bin": "Tax advisor",
+        "why": "Name the issue and say who answers it. You do not answer it."
+      },
+      {
+        "text": "\"Are our old contracts still good?\"",
+        "bin": "You",
+        "why": "It is the same entity, so they stay in force. A short notice is enough unless a contract says more."
+      },
+      {
+        "text": "\"Can we keep our account numbers?\"",
+        "bin": "The bank",
+        "why": "Some banks update in place and others open new accounts, so the client calls and asks."
+      },
+      {
+        "text": "\"What name goes on the license now?\"",
+        "bin": "You",
+        "why": "Acme, Corp. The license also has to describe shares instead of units."
+      },
+      {
+        "text": "\"Should any of us file an 83(b) election?\"",
+        "bin": "Tax advisor",
+        "why": "It matters if a founder gets shares that still have to vest. The deadline is 30 days after the shares are transferred. Send it to the tax advisor right away."
+      },
+      {
+        "text": "\"Do we have to tell our landlord and insurer?\"",
+        "bin": "You",
+        "why": "Yes. The landlord, lender, insurer, vendors and customers all need the new name."
+      }
+    ]
+  },
+  "later": {
+    "at": 14,
+    "good": "Member A: You sent my tax question to a tax advisor instead of guessing. Our accountant has it in hand.",
+    "miss": "Member A: I still remember how my tax question went at first. Our accountant has it now."
+  }
 }

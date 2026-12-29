@@ -26,7 +26,7 @@
     "subject": "{{clinicShort}}: Acme, Filings Submitted in Delaware and Pennsylvania",
     "body": [
       "Today we filed the Certificate of Conversion and Certificate of Incorporation in Delaware and the Statement of Conversion and Foreign Registration Statement in Pennsylvania, each effective {EFF}. I will let you know when the states confirm.",
-      "Please do not sign anything in the name of Acme, Corp. before {EFF}, including the technology license. The corporation does not exist until then."
+      "Please do not sign anything in the name of Acme, Corp. before {EFF}, including the technology license. Acme is still an LLC until then."
     ]
   },
   "pack": [
@@ -70,5 +70,93 @@
       "who": "yourself",
       "question": "Does the Confirm screen show the new name exactly, with its comma and period?"
     }
-  ]
+  ],
+  "slip": {
+    "line": "Acme is still an LLC until then.",
+    "wrong": "Acme is already a corporation, so you can use the new name today.",
+    "why": "Acme is still an LLC until the effective date. Nothing is signed as Acme, Corp. before then."
+  },
+  "sort": {
+    "title": "Where does each paper go?",
+    "intro": "Some papers go to a state. Some are never filed. Send each one to the right place.",
+    "bins": [
+      "Delaware",
+      "Pennsylvania",
+      "Company records"
+    ],
+    "items": [
+      {
+        "text": "Certificate of Conversion",
+        "bin": "Delaware",
+        "why": "It is filed in Delaware together with the Certificate of Incorporation."
+      },
+      {
+        "text": "Statement of Conversion",
+        "bin": "Pennsylvania",
+        "why": "It is the Pennsylvania half of the conversion."
+      },
+      {
+        "text": "Plan of Conversion",
+        "bin": "Company records",
+        "why": "The plan is never filed. It is the company's proof of what the members approved."
+      },
+      {
+        "text": "Certificate of Incorporation",
+        "bin": "Delaware",
+        "why": "It is public and filed in Delaware, with the name identical on both certificates."
+      },
+      {
+        "text": "Foreign Registration Statement",
+        "bin": "Pennsylvania",
+        "why": "Filing it in the same sitting is what keeps tax clearance certificates out of it."
+      },
+      {
+        "text": "Bylaws",
+        "bin": "Company records",
+        "why": "Bylaws are private. They are attached to the plan and never filed."
+      }
+    ]
+  },
+  "ahead": {
+    "label": "Six months later",
+    "from": "March",
+    "to": "September",
+    "scenes": [
+      {
+        "answer": 1,
+        "title": "The $250 came back",
+        "lines": [
+          "Your clinic partner: Pennsylvania didn't accept our conversion filing. It needs tax clearance certificates from two departments first.",
+          "Member A: A customer here owes us money. Can Acme, Corp. take them to court?",
+          "Supervising attorney: Not until we fix this. Delaware's record says corporation and Pennsylvania's still says LLC, so it isn't clear which name should sue. A Delaware corporation doing business here also has to register before it can sue here. That is the $250 you skipped."
+        ],
+        "cost": "What it cost: a filing sent back, two states' records that don't match, a claim on hold, and the $250 anyway."
+      },
+      {
+        "answer": 2,
+        "title": "Nothing left to chase",
+        "lines": [
+          "Your clinic partner: Pennsylvania took the conversion and the registration together. It didn't ask for clearance certificates.",
+          "Member A: A customer here owes us money. Can Acme, Corp. take them to court?",
+          "Supervising attorney: Being unregistered won't stop it. The corporation is registered to do business in Pennsylvania."
+        ],
+        "cost": "What it saved: two clearance certificates and the wait for them, for $250."
+      },
+      {
+        "answer": 3,
+        "title": "A new form, the same request",
+        "lines": [
+          "Your clinic partner: We changed the form, and Pennsylvania still asked for the two clearance certificates.",
+          "Member A: So the new form saved us nothing?",
+          "Supervising attorney: Nothing. Registering at the same time is what takes that request away, not the form."
+        ],
+        "cost": "What it cost: a second round of forms, the same two certificates, and the $250 anyway."
+      }
+    ]
+  },
+  "later": {
+    "at": 11,
+    "good": "Member A: That $250 registration stung for a second, but I am glad we are not waiting on tax clearance certificates.",
+    "miss": "Member A: I nearly saved $250 and walked into tax clearance certificates. Tell me early when a shortcut costs more later."
+  }
 }

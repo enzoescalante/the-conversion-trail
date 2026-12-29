@@ -60,5 +60,49 @@
       "who": "attorney",
       "question": "Do you want to join the filing meeting or review the confirmation after?"
     }
-  ]
+  ],
+  "slip": {
+    "line": "Certificate of Incorporation (3 pages) $127.",
+    "wrong": "Certificate of Incorporation (3 pages) $109.",
+    "why": "$109 covers one page. Each added page is $9, so three pages cost $127, and that is what makes the Delaware total $311."
+  },
+  "redline": {
+    "doc": "Delaware filing for Acme",
+    "heading": "",
+    "versions": [
+      {
+        "answer": 1,
+        "label": "Filed today, one certificate",
+        "heading": "Certificate of Conversion, item 3.",
+        "text": "The name of the corporation as set out in its Certificate of Incorporation is ==Acme, Corp.==",
+        "gap": "No Certificate of Incorporation came with this filing",
+        "mean": "This line points to a second document. Section 265(b) has the two filed simultaneously, and here there is nothing for it to point to."
+      },
+      {
+        "answer": 2,
+        "label": "Filed today, one certificate",
+        "heading": "Certificate of Incorporation, item 1.",
+        "text": "The name of the corporation is ==Acme, Corp.==",
+        "gap": "Nothing here mentions Acme, LLC",
+        "mean": "Filed alone, this reads like a brand new company. Nothing connects it to Acme, LLC, its contracts or its debts."
+      },
+      {
+        "answer": 3,
+        "label": "Filed today, both certificates",
+        "heading": "Certificate of Conversion, item 3.",
+        "text": "The name of the corporation as set out in its Certificate of Incorporation is ==Acme, Corp.==",
+        "also": {
+          "heading": "Certificate of Incorporation, item 1.",
+          "text": "The name of the corporation is ==Acme, Corp.=="
+        },
+        "gap": "",
+        "mean": "The first certificate repeats the name in the second, so they have to match exactly, down to the comma and the period."
+      }
+    ]
+  },
+  "later": {
+    "at": 10,
+    "good": "Member A: We filed both Delaware certificates together and checked the name on each. Let's do this one the same way.",
+    "miss": "Member A: Delaware took us a minute to get right. Slow down with me on these screens, please."
+  }
 }

@@ -6,17 +6,19 @@
   "lede": "Start with a short questionnaire, not a draft. Then read every signed document. Every liability the LLC has follows it into the corporation, and the operating agreement controls the vote.",
   "client": [
     "Answers seven short questions: name and backup, directors, officers, authorized shares and how units convert, any third party owed equity, registered office and agent, purpose.",
+    "Chooses who will sit on the board, after you explain what the choice means.",
     "Joins a call for the harder items: par value, incorporator, fiscal year, vesting, tax."
   ],
   "clinic": [
-    "Follow the question protocol: research, analyze, form a recommendation, talk to your partner, then bring your analysis to the supervising attorney.",
+    "Follow the question protocol: research, analyze, form a recommendation, talk to your clinic partner, then bring your analysis to the supervising attorney.",
     "Send the supervising attorney the draft questionnaire with an internal executive summary: what you have, what is outstanding, filings and fees, open items for the call.",
-    "Partner reviews the questionnaire before the attorney sees it. Send to the client only after attorney approval.",
+    "Your clinic partner reviews the questionnaire before the attorney sees it. Send to the client only after attorney approval.",
     "Raise the matter at the weekly case review and at grand rounds."
   ],
   "matter": [
     "<strong>Vote.</strong> Acme's operating agreement requires unanimous consent for a conversion. The statutory default is a majority of votes cast by members entitled to vote, unless the agreement says otherwise. {{badge:verified}}",
     "<strong>Ownership.</strong> Units are current at 500 / 300 / 200. If they were stale, fix them first with a separate member consent, then convert pro rata. {{badge:clinic}}",
+    "<strong>Directors.</strong> Owners hold the shares. Directors oversee the company. Delaware asks for at least one director, who must be a person and does not have to own shares, and the bylaws can set the number. {{badge:verified}} More seats mean more voices but slower decisions, and an even number can tie. Who sits on the board is the client's decision, so explain the choice and then ask. {{badge:inferred}}",
     "<strong>Third parties.</strong> Read assignment, consent and equity clauses in loans, leases and the draft license. By statute a conversion is not a transfer, but a contract can say otherwise. {{badge:inferred}}",
     "<strong>Route.</strong> A conversion keeps one entity and turns units into stock. A domestication only changes the state. Merger and asset contribution are for states without a conversion statute. Pennsylvania and Delaware both allow conversion. {{badge:verified}}"
   ],
@@ -26,7 +28,8 @@
     "cc": "{{clinicCc}}",
     "subject": "{{clinicShort}}: Acme, LLC, Delaware Formation Questions for Your Review",
     "body": [
-      "Attached is a one-page list of seven questions about the new corporation. Short answers are fine. Once you return it, I would like to set up a call to work through a few items that are easier to discuss than to write out.",
+      "Attached is a one-page list of seven questions about the corporation. Short answers are fine. Once you return it, I would like to set up a call to work through a few items that are easier to discuss than to write out.",
+      "Question 2 needs a talk among yourselves first: who should the directors be? You keep your shares either way. The board makes the big decisions, and the owners vote on who the directors are. Do you want every owner on it, or a smaller group you choose? More directors mean more voices but slower decisions, and an even number can tie. This is your decision, and we can go over it on the call.",
       "One note on timing: please hold off on signing the technology license. Our recommendation is to complete the conversion first and sign the license afterward in the corporation's name. I will explain why on the call."
     ]
   },
@@ -45,7 +48,7 @@
     }
   ],
   "hazard": "Promising a timeline before reading the license. Its assignment and equity terms can dictate the order of everything that follows.",
-  "auth": "<span class=\"mono\">15 Pa.C.S. §§ 325(c), 351(a)(3), 353(a)(1), 356(a)</span>; <span class=\"mono\">8 Del. C. § 265(a)-(b), (f)</span> {{badge:verified}}",
+  "auth": "<span class=\"mono\">15 Pa.C.S. §§ 325(c), 351(a)(3), 353(a)(1), 356(a)</span>; <span class=\"mono\">8 Del. C. § 265(a)-(b), (f)</span>; <span class=\"mono\">§§ 141(b), 211(b)</span> {{badge:verified}} · <span class=\"mono\">Pa. R.P.C. 1.2(a), 1.4(b)</span> {{badge:inferred}}",
   "ask": [
     {
       "who": "client",
@@ -67,5 +70,75 @@
       "who": "attorney",
       "question": "Here is my read of the license's assignment and equity clauses. Do you agree we convert first and sign the license after?"
     }
-  ]
+  ],
+  "slip": {
+    "line": "Our recommendation is to complete the conversion first and sign the license afterward in the corporation's name.",
+    "wrong": "Our recommendation is to sign the license now in the LLC's name and convert afterward.",
+    "why": "The line before it says to hold off on signing. Acme converts first, then signs the license in the corporation's name."
+  },
+  "talk": {
+    "title": "Let the client decide",
+    "intro": "The questionnaire asks who the directors will be. You are on the call. Pick what you say.",
+    "steps": [
+      {
+        "says": "Member A: Who are our directors supposed to be? You have done this before, so just put down whatever is normal.",
+        "options": [
+          {
+            "text": "I'll put all of you on the board. Speak up if you disagree.",
+            "next": "Supervising attorney: Silence is not a decision. Who runs the company is the client's choice, and they can't make it until you explain it."
+          },
+          {
+            "text": "That one is yours to decide. Owners hold the shares, and directors oversee the company. More directors mean more voices but slower decisions, and an even number can tie. Who do you want?",
+            "right": true,
+            "next": "Member A: That helps. I thought owners and directors were the same thing."
+          },
+          {
+            "text": "Go with a small board. It decides faster.",
+            "next": "Your clinic partner: Speed is one side of it. They never heard the other side, so it is your choice and not theirs."
+          }
+        ]
+      },
+      {
+        "says": "Member B: If I am not a director, do I lose my say?",
+        "options": [
+          {
+            "text": "Yes. Only the directors decide anything.",
+            "next": "Supervising attorney: Owners elect the directors, and they vote on the biggest changes, such as most mergers. Member B needs to know that before choosing."
+          },
+          {
+            "text": "No. Nothing changes for you.",
+            "next": "Your clinic partner: Some things do change. The board usually picks the officers, and the owners can ask it to approve share sales too."
+          },
+          {
+            "text": "You keep your shares and your vote on who the directors are. Between those votes, the directors oversee the company.",
+            "right": true,
+            "next": "Member B: So it is a real choice. We will talk it over tonight."
+          }
+        ]
+      },
+      {
+        "says": "Member A: We talked it over. All three of us want to be directors, and three votes won't split evenly.",
+        "options": [
+          {
+            "text": "I'll write down your choice, note that we talked it through, and use the same names in every document.",
+            "right": true,
+            "next": "Member A: Thank you for asking us first. We would have signed whatever you put there."
+          },
+          {
+            "text": "Are you sure? A smaller board might be safer.",
+            "next": "Supervising attorney: You explained it, they understood it, and they decided. Put their choice in the documents."
+          },
+          {
+            "text": "Let's leave it open until the board signs its consent at stop 11.",
+            "next": "Your clinic partner: The plan names the directors at stop 5, and the members approve them when they sign. We need the names now."
+          }
+        ]
+      }
+    ]
+  },
+  "later": {
+    "at": 5,
+    "good": "Member A: You would not guess at a date before you read the license. Now I know I can plan around what you tell me.",
+    "miss": "Member A: Your first answer on timing did not hold up. When you give me a date now, I need it to stick."
+  }
 }

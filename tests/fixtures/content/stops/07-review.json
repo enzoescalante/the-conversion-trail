@@ -1,14 +1,14 @@
 {
   "n": 7,
   "label": "Review",
-  "title": "Partner review, then attorney review",
+  "title": "Clinic partner review, then attorney review",
   "when": "Late February to early March · weeks 7 to 9",
   "lede": "This stop is pure clinic procedure and it is where most of the calendar time goes. Nothing reaches the client until both reviews are done.",
   "client": [
     "Waits. Receives weekly updates saying the packet is in review."
   ],
   "clinic": [
-    "<strong>Partner first.</strong> Your partner reviews every substantive draft as another associate would: accuracy, internal consistency, fit with the client's goals. Not a rewrite, but they raise anything that looks wrong.",
+    "<strong>Clinic partner first.</strong> Your clinic partner reviews every substantive draft as another associate would: accuracy, internal consistency, fit with the client's goals. Not a rewrite, but they raise anything that looks wrong.",
     "<strong>Then the attorney.</strong> Send the whole packet with a cover email that lists each document, explains your drafting choices, and flags the points where you most want a second view.",
     "Be ready to explain your reasoning. Bring a recommendation, not \"what should we do?\"",
     "Each kick-back becomes the next DRAFT V[n]. When approved, rename to COMPLETED ATTY APPROVED.",
@@ -22,10 +22,10 @@
   "commsLead": "The internal cover email matters as much as any client email. Model: list, explain, flag.",
   "comms": {
     "to": "Supervising attorney",
-    "cc": "Partner",
+    "cc": "Clinic partner",
     "subject": "Acme: Conversion Packet for Your Review and Approval",
     "body": [
-      "Attached: Plan of Conversion with exhibits, Certificate of Incorporation, Certificate of Conversion, Bylaws, Stockholders' Agreement, Organizational Consent, stock certificates, and the Pennsylvania field maps. My partner has reviewed each.",
+      "Attached: Plan of Conversion with exhibits, Certificate of Incorporation, Certificate of Conversion, Bylaws, Stockholders' Agreement, Organizational Consent, stock certificates, and the Pennsylvania field maps. My clinic partner has reviewed each.",
       "Summary: 1,000 units convert into 1,000,000 shares at 500,000 / 300,000 / 200,000. 10,000,000 authorized. Three directors, Member A in all officer roles. State filing fees come to about $631.",
       "How I handled open items: [exhibits, the § 265(c)(4) statement, exculpation, who signs certificates, EIN timing, franchise tax]. The point I would most value your view on: [one issue]."
     ]
@@ -44,8 +44,8 @@
       "status": "Verified against live schedules"
     }
   ],
-  "hazard": "Sending the attorney a draft your partner has not read. The supervising attorney's role is final review, not catching what partner review should have caught.",
-  "auth": "Partner document review and question protocol: clinic syllabus. Status labels: matter file convention. {{badge:clinic}} · <span class=\"mono\">8 Del. C. § 265(c)(4)</span> {{badge:verified}}",
+  "hazard": "Sending the attorney a draft your clinic partner has not read. The supervising attorney's role is final review, not catching what clinic partner review should have caught.",
+  "auth": "Clinic partner document review and question protocol: clinic syllabus. Status labels: matter file convention. {{badge:clinic}} · <span class=\"mono\">8 Del. C. § 265(c)(4)</span> {{badge:verified}}",
   "ask": [
     {
       "who": "partner",
@@ -59,5 +59,100 @@
       "who": "attorney",
       "question": "Here are my open points and my recommendation on each. Where would you do it differently?"
     }
-  ]
+  ],
+  "slip": {
+    "line": "Summary: 1,000 units convert into 1,000,000 shares at 500,000 / 300,000 / 200,000.",
+    "wrong": "Summary: 1,000 units convert into 1,000,000 shares at 500,000 / 300,000 / 300,000.",
+    "why": "Those three amounts add up to 1,100,000. Member C has 200 of the 1,000 units, so the last number is 200,000."
+  },
+  "check": {
+    "title": "Cross-check the packet",
+    "intro": "Three facts here do not match the rest of the packet. Find all three before the attorney does.",
+    "papers": [
+      {
+        "name": "Plan of Conversion",
+        "lines": [
+          {
+            "label": "New name",
+            "value": "Acme, Corp."
+          },
+          {
+            "label": "Takes effect",
+            "value": "{EFF}"
+          },
+          {
+            "label": "Shares",
+            "value": "500,000 / 300,000 / 200,000"
+          },
+          {
+            "label": "President",
+            "value": "Member A"
+          }
+        ]
+      },
+      {
+        "name": "Certificate of Incorporation",
+        "lines": [
+          {
+            "label": "Name",
+            "value": "Acme Corporation",
+            "why": "The other papers say \"Acme, Corp.\" The name has to match exactly, comma and period included."
+          },
+          {
+            "label": "Authorized shares",
+            "value": "10,000,000"
+          },
+          {
+            "label": "Incorporator",
+            "value": "Member A"
+          }
+        ]
+      },
+      {
+        "name": "Certificate of Conversion",
+        "lines": [
+          {
+            "label": "New name",
+            "value": "Acme, Corp."
+          },
+          {
+            "label": "Takes effect",
+            "value": "{SIGN}",
+            "why": "{SIGN} is the signing date. The plan says the conversion takes effect {EFF}."
+          },
+          {
+            "label": "Signed by",
+            "value": "Member A"
+          }
+        ]
+      },
+      {
+        "name": "Stock certificates",
+        "lines": [
+          {
+            "label": "Dated",
+            "value": "{EFF}"
+          },
+          {
+            "label": "C-1, Member A",
+            "value": "500,000"
+          },
+          {
+            "label": "C-2, Member B",
+            "value": "300,000"
+          },
+          {
+            "label": "C-3, Member C",
+            "value": "250,000",
+            "why": "The plan gives Member C 200,000. With 250,000 the three certificates pass the 1,000,000 shares being issued."
+          }
+        ]
+      }
+    ]
+  },
+  "later": {
+    "at": 8,
+    "good": "Supervising attorney: Your clinic partner's review caught the small things before I saw them. That is how a packet should reach me.",
+    "miss": "Supervising attorney: This packet nearly skipped clinic partner review, so I read every page twice. Next time, start with your clinic partner."
+  }
 }

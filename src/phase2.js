@@ -15,8 +15,8 @@ let tour = null;
 const STEPS = [
   { el: '.h-prog', title: 'Where you are', text: 'The trail stop you are at. Fourteen stops take Acme from LLC to corporation.' },
   { el: '#hVital', title: 'Trail clock', text: 'These bars show your pace against the trail clock. Tap them to open the clock and see every planned date.' },
-  { el: '#quest', title: 'Your tasks here', text: 'Work the notice board, jump the puddle, then fetch the documents. The first button always does the next thing. Some notice boards also hold tools, like the vesting and stock calculators.' },
-  { el: '.h-count', title: 'What you have', text: 'Treats picked up, documents in the saddlebag, and your score.' },
+  { el: '#quest', title: 'Your tasks here', text: 'Jump the puddle, work the notice board, then fetch the documents. The gold button always does the next thing, and it leads back to anything you left open. Some notice boards also hold tools, like the vesting and stock calculators.' },
+  { el: '.h-count', title: 'What you have', text: 'How much the client trusts you, treats picked up, documents fetched, and your score. Trust moves with your answers.' },
   { el: '#viewBtn', title: 'Trail map', text: 'Jump to any stop. The dashed ring marks where the trail clock says you should be today.' },
   { el: '#menuBtn', title: 'Menu', text: 'The trail clock, the trail guide, puddle review and the sources. The Esc key opens it too. You can take this tour again from here.' },
   { el: '#next', title: 'Walk on', text: 'When a stop is done, walk to the next one. The arrow keys work too.' }

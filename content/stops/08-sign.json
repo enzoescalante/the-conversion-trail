@@ -3,7 +3,7 @@
   "label": "Sign",
   "title": "Set the effective date and sign bucket 1",
   "when": "Mar. 15 · signing day",
-  "lede": "Pick an effective date and treat it as the creek on the map. Everything that approves the conversion is dated before it. Everything the corporation does is dated on or after it. This is the hardest thing to explain to a client, so do not explain the process. Send buckets.",
+  "lede": "Agree on an effective date with your client and treat it as the creek on the map. Everything that approves the conversion is dated before it. Everything the corporation does is dated on or after it. This is the hardest thing to explain to a client, so do not explain the process. Send buckets.",
   "client": [
     "Every member signs the unanimous written consent and the plan. Counterparts are fine.",
     "Member A alone signs the Certificate of Conversion (authorized person), the Certificate of Incorporation (incorporator) and the Pennsylvania foreign registration (president).",
@@ -72,6 +72,98 @@
     {
       "who": "yourself",
       "question": "Did every signature page come back complete, with a date before the effective date?"
+    },
+    {
+      "who": "client",
+      "question": "Which day should the conversion take effect? It has to come after you sign, and both states accept a later date. From that day on, the company signs as a corporation.",
+      "reply": "Member A: {EFF} works for us. Nothing we have planned needs the new name sooner."
     }
-  ]
+  ],
+  "slip": {
+    "line": "2. Certificate of Incorporation: Member A alone, as Incorporator.",
+    "wrong": "2. Certificate of Incorporation: all three of you, as directors.",
+    "why": "Member A signs it alone, as incorporator. The email already said only the first document needs all three signatures."
+  },
+  "sort": {
+    "title": "Which side of the creek?",
+    "intro": "The effective date is the creek. Put each paper on the side where it is dated.",
+    "bins": [
+      "Before the effective date",
+      "On or after it"
+    ],
+    "items": [
+      {
+        "text": "Members' unanimous consent",
+        "bin": "Before the effective date",
+        "why": "It approves the conversion, so it comes first."
+      },
+      {
+        "text": "Stock certificates",
+        "bin": "On or after it",
+        "why": "Acme can't issue stock until it is a corporation."
+      },
+      {
+        "text": "Certificate of Conversion",
+        "bin": "Before the effective date",
+        "why": "Member A signs it with bucket 1, and it is filed with a future effective date."
+      },
+      {
+        "text": "Organizational board consent",
+        "bin": "On or after it",
+        "why": "The directors act for Acme as a corporation, and that starts on the effective date."
+      },
+      {
+        "text": "Plan of Conversion",
+        "bin": "Before the effective date",
+        "why": "The members approve the plan before the conversion takes effect."
+      },
+      {
+        "text": "Technology license",
+        "bin": "On or after it",
+        "why": "It is signed as Acme, Corp., and Acme is still an LLC until the effective date."
+      },
+      {
+        "text": "Certificate of Incorporation",
+        "bin": "Before the effective date",
+        "why": "Member A signs it as incorporator with bucket 1."
+      },
+      {
+        "text": "Stockholders' agreement",
+        "bin": "On or after it",
+        "why": "There are no stockholders until the conversion takes effect."
+      }
+    ]
+  },
+  "redline": {
+    "doc": "Plan of Conversion of Acme, LLC",
+    "heading": "Effective time.",
+    "versions": [
+      {
+        "answer": 1,
+        "label": "Signed copy, date written over",
+        "text": "The conversion takes effect on [-{EFF}-] [+=={SIGN}==+]. Signed by a member on {SIGN}.",
+        "gap": "This page no longer matches the other documents",
+        "mean": "The two dates do different jobs. One says when a person signed. The other says when Acme, LLC becomes Acme, Corp."
+      },
+      {
+        "answer": 2,
+        "label": "Signed copy, crossed out and initialed",
+        "text": "The conversion takes effect on [-{EFF}-] [+=={SIGN}, initialed==+]. Signed by a member on {SIGN}.",
+        "gap": "This is not the page the supervising attorney approved",
+        "mean": "Initials show who made a change. They don't make it right, and every other document still has the printed date."
+      },
+      {
+        "answer": 3,
+        "label": "Signed copy, as printed",
+        "text": "The conversion takes effect on =={EFF}==. Signed by a member on =={SIGN}==.",
+        "gap": "",
+        "mean": "Each date is in its own place. Once a certificate is filed, moving its future effective date takes another Delaware filing before that date arrives, under Section 103(d)."
+      }
+    ]
+  },
+  "later": {
+    "at": 9,
+    "good": "Your clinic partner: Clean signature pages, with every printed date left alone. Nothing to redo before we file.",
+    "miss": "Your clinic partner: The printed date gave us trouble at signing, so I checked every page again before today's filing."
+  }
 }

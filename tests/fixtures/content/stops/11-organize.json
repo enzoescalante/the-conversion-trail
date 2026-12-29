@@ -3,7 +3,7 @@
   "label": "Organize",
   "title": "Organize the corporation: bucket 2",
   "when": "Apr. 1 · effective date",
-  "lede": "Acme, Corp. now exists. It is the same entity with the same history, assets and debts. Three internal documents are signed on or after this date. None is filed anywhere.",
+  "lede": "Acme is now a corporation. It is the same entity with the same history, assets and debts, and Delaware counts its existence from the day the LLC began. Three internal documents are signed on or after this date. None is filed anywhere.",
   "client": [
     "All three directors sign the organizational board consent.",
     "The company and every stockholder sign the stockholders' agreement. Member A signs twice: for the company and individually.",
@@ -54,7 +54,7 @@
       "status": "Filed, confirmed"
     }
   ],
-  "hazard": "A stock certificate dated before the effective date. The corporation did not exist yet. Date it {EFF} or later.",
+  "hazard": "A stock certificate dated before the effective date. Acme was still an LLC. Date it {EFF} or later.",
   "auth": "<span class=\"mono\">8 Del. C. §§ 158, 265(j), (l)</span>; <span class=\"mono\">15 Pa.C.S. § 356(a)(10)-(11)</span> {{badge:verified}} · <span class=\"mono\">8 Del. C. § 141(f)</span> {{badge:inferred}}",
   "ask": [
     {
@@ -69,5 +69,42 @@
       "who": "attorney",
       "question": "Anything else you want in the minute book before I assemble it?"
     }
-  ]
+  ],
+  "slip": {
+    "line": "Stock certificates: Member A signs each twice, as President and as Secretary.",
+    "wrong": "Stock certificates: Members A, B and C each sign their own.",
+    "why": "Two officer signatures go on each certificate, and Member A holds both offices. The holders do not sign."
+  },
+  "redline": {
+    "doc": "Stock certificate C-1, Acme, Corp.",
+    "heading": "",
+    "versions": [
+      {
+        "answer": 1,
+        "label": "Certificate as first prepared",
+        "text": "This certifies that Member A is the holder of record of shares of Common Stock of Acme, Corp. Dated =={SIGN}==.",
+        "gap": "There were no shares of Acme, Corp. on this date",
+        "mean": "On that day the owners still held units in Acme, LLC. The plan turns units into shares at the effective time."
+      },
+      {
+        "answer": 2,
+        "label": "Certificate as first prepared",
+        "text": "This certifies that Member A is the holder of record of shares of Common Stock of Acme, Corp. Dated ==March 4, 2024==.",
+        "gap": "There were no shares of Acme, Corp. on this date",
+        "mean": "That is the day Acme, LLC was formed. Its owners held units then, not stock."
+      },
+      {
+        "answer": 3,
+        "label": "Certificate, corrected date",
+        "text": "This certifies that Member A is the holder of record of shares of Common Stock of Acme, Corp. Dated =={EFF}==.",
+        "gap": "",
+        "mean": "From this date the units are shares, so certificates can be issued for them. Two authorized officers sign each one, under Section 158."
+      }
+    ]
+  },
+  "later": {
+    "at": 13,
+    "good": "Supervising attorney: The stock certificates are dated right. I had nothing to send back.",
+    "miss": "Supervising attorney: The date on the stock certificates took more than one try. Check the date on everything Acme, Corp. signs."
+  }
 }

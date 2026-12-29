@@ -4,9 +4,14 @@
   "o": [
    "A short answer: yes, investors usually want a C corporation.",
    "Scheduling only. No advice until the conflict check clears and the engagement letter is signed.",
-   "Forward the question to your partner and let them answer it."
+   "Forward the question to your clinic partner and let them answer it."
   ],
-  "a": 1
+  "a": 1,
+  "next": [
+   "Supervising attorney: The conflict check is still open and nobody has signed an engagement letter. That answer was legal advice, and we were not cleared to give it.",
+   "Member A: That works. I will save the question for our meeting. Here are the emails for all three of us.",
+   "Your clinic partner: I can't answer it either. Until the conflict check clears and the engagement letter is signed, nobody on the team gives advice. Just offer times to meet."
+  ]
  },
  "2": {
   "q": "Member A offers to sign the engagement letter for all three members to save time. What do you do?",
@@ -15,7 +20,12 @@
    "Accept it. Member A is the primary contact.",
    "Start drafting while the other two catch up."
   ],
-  "a": 0
+  "a": 0,
+  "next": [
+   "Member A: Got it. I will have Member B and Member C sign tonight.",
+   "Supervising attorney: The letter needs every member, and two of them never signed. The company is not our client yet, so stop work until they do.",
+   "Your clinic partner: Nothing substantive starts until the letter is fully signed. If one of them never signs, we have done legal work with no engagement behind it."
+  ]
  },
  "3": {
   "q": "On the intro call the client asks how long this will take. You have not read the license yet. What do you say?",
@@ -24,7 +34,12 @@
    "Say the timing depends only on how fast the two states process filings.",
    "Hold off on a timeline until you have read the license's assignment and equity terms."
   ],
-  "a": 2
+  "a": 2,
+  "next": [
+   "Member A: You told us six weeks, so I gave the licensor a date. Now you say the license has to be dealt with first?",
+   "Your clinic partner: The states are only part of it. The license's assignment and equity terms can decide the order of everything else.",
+   "Member A: That makes sense. I will send you the draft license today."
+  ]
  },
  "4": {
   "q": "The client is signing up the Delaware registered agent. Under which name?",
@@ -33,7 +48,12 @@
    "Member A personally, to be switched later.",
    "Acme, Corp., because the agent will serve the corporation."
   ],
-  "a": 2
+  "a": 2,
+  "next": [
+   "Member A: The agent signed up Acme, LLC. Now I have to ask them to redo the paperwork for Acme, Corp.",
+   "Your clinic partner: The charter names the corporation's agent, and this one was hired by a person. We can't finish the charter until that is fixed.",
+   "Member A: Done. It is under Acme, Corp., and I sent you the agent's exact legal name and Delaware address."
+  ]
  },
  "5": {
   "q": "The units do not divide evenly into the share count. How do you handle it?",
@@ -42,7 +62,12 @@
    "Agree the rounding with every member and write final whole numbers into the plan.",
    "Round quietly in the cap table."
   ],
-  "a": 1
+  "a": 1,
+  "next": [
+   "Your clinic partner: The table doesn't come out in whole shares, so I can't tell what each member will own. This goes back to draft.",
+   "Member A: All three of us agreed on the rounding. Those are the numbers to put in the plan.",
+   "Member B: My share number changed and nobody told me. Who decided that?"
+  ]
  },
  "6": {
   "q": "Your first charter draft exculpates officers for every kind of claim. What is the fix?",
@@ -51,16 +76,26 @@
    "Carve out claims by or in the right of the corporation from officer exculpation.",
    "Delete exculpation for directors as well."
   ],
-  "a": 1
+  "a": 1,
+  "next": [
+   "Supervising attorney: Officer protection can't reach claims by or in the right of the corporation. Send it back to me with the carve-out.",
+   "Supervising attorney: That is the fix I was looking for. The clause now stays inside what the statute allows.",
+   "Your clinic partner: That takes away protection the statute allows for directors, and the officer clause is still too broad."
+  ]
  },
  "7": {
   "q": "Your draft set is finished Friday night and the supervising attorney is free Monday. Where does it go first?",
   "o": [
-   "To your partner for review, then to the attorney.",
+   "To your clinic partner for review, then to the attorney.",
    "Straight to the attorney, since Monday is open.",
    "To the client for a first look."
   ],
-  "a": 0
+  "a": 0,
+  "next": [
+   "Your clinic partner: I found one officer title that didn't match. Fix it, and the attorney gets a clean packet.",
+   "Supervising attorney: Has your clinic partner read this? I am finding mistakes clinic partner review should have caught. Start there, then send it back to me.",
+   "Supervising attorney: The client now has a draft nobody has reviewed. Nothing goes out until both reviews are done."
+  ]
  },
  "8": {
   "q": "At signing, a member wants to write today's date over the printed effective date. What do you tell them?",
@@ -69,7 +104,12 @@
    "Have them cross it out and initial the change.",
    "Leave the printed effective date alone, and sign only the signature pages, not the exhibits."
   ],
-  "a": 2
+  "a": 2,
+  "next": [
+   "Your clinic partner: Now the effective date on this page doesn't match the other documents. We need a clean page and a new signature.",
+   "Supervising attorney: The printed date was already right. Now this copy doesn't match the set I approved, so we need a clean page and a new signature.",
+   "Member A: Easy. We sign our pages, date our signatures today, and leave everything else alone."
+  ]
  },
  "9": {
   "q": "At the Delaware filing meeting, which approach is right?",
@@ -78,7 +118,12 @@
    "File only the Certificate of Incorporation.",
    "File both certificates together, with the corporation's name identical on each."
   ],
-  "a": 2
+  "a": 2,
+  "next": [
+   "Your clinic partner: Delaware takes the two together. One without the other is an incomplete filing.",
+   "Supervising attorney: That sets up a corporation, but nothing tells Delaware it is Acme, LLC converted.",
+   "Member A: I read the name out loud on both. Acme, Corp., with the comma and the period."
+  ]
  },
  "10": {
   "q": "In the Pennsylvania online filing, the client wants to skip the $250 foreign registration to save money. What do you say?",
@@ -87,7 +132,12 @@
    "Keep it. Without the simultaneous foreign registration, Pennsylvania wants tax clearance certificates.",
    "Switch to the Statement of Conversion (Out) form instead."
   ],
-  "a": 1
+  "a": 1,
+  "next": [
+   "Supervising attorney: That saves $250 today and brings in tax clearance certificates from two state departments. Those can take a long time to get.",
+   "Member A: That is worth the $250. Let's do both now.",
+   "Supervising attorney: Changing the form doesn't fix it. Without the foreign registration in the same filing, the state still wants tax clearance certificates."
+  ]
  },
  "11": {
   "q": "The members signed on {SIGN} and the effective date is {EFF}. What date goes on the stock certificates?",
@@ -96,7 +146,12 @@
    "The date the LLC was formed.",
    "{EFF} or later."
   ],
-  "a": 2
+  "a": 2,
+  "next": [
+   "Supervising attorney: On {SIGN} Acme was still an LLC and had no stock to issue. These certificates have to be redone.",
+   "Your clinic partner: Back then Acme had units, not stock. A certificate can't be dated before the conversion.",
+   "Member A: I signed each one twice, as President and as Secretary, and the dates are right."
+  ]
  },
  "12": {
   "q": "The client asks, \"Will we owe tax on the conversion?\" What is your answer?",
@@ -105,7 +160,12 @@
    "\"No, you will not owe tax on this.\"",
    "Say nothing and move to the next agenda item."
   ],
-  "a": 0
+  "a": 0,
+  "next": [
+   "Member A: Fair enough. I will ask our accountant this week.",
+   "Supervising attorney: \"You will not owe tax\" is tax advice, and tax is outside our engagement letter. Correct it, and send the client to a tax advisor.",
+   "Member A: You skipped my tax question. Is something wrong?"
+  ]
  },
  "13": {
   "q": "The first Delaware franchise tax notice arrives with a very large number on it. What do you tell the client?",
@@ -114,7 +174,12 @@
    "New corporations owe nothing in their first year.",
    "Remind them of the alternative calculation method before they pay."
   ],
-  "a": 2
+  "a": 2,
+  "next": [
+   "Member A: I paid the big number. Now our accountant says the other method usually comes to far less.",
+   "Supervising attorney: The tax is due March 1. Paying late adds $200 plus 1.5% a month, so the client needs to hear about it now.",
+   "Member A: That number scared me. I will have our accountant run the other method before we pay."
+  ]
  },
  "14": {
   "q": "The filings are confirmed and the documents are delivered. How does the matter end?",
@@ -123,6 +188,11 @@
    "Send the close-out email so the client knows the clinic is no longer watching the deadlines, then close the matter in Case System.",
    "Keep it open until the first annual report is filed."
   ],
-  "a": 1
+  "a": 1,
+  "next": [
+   "Member A: We missed June 30. We thought the clinic was still tracking that for us.",
+   "Member A: Thank you for everything. March 1 and June 30 are on my calendar.",
+   "Supervising attorney: Our engagement was the conversion. An open file tells the client we are still watching the deadlines, and we are not."
+  ]
  }
 }

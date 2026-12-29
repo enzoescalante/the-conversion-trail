@@ -64,5 +64,82 @@
       "who": "yourself",
       "question": "Is \"Acme, Corp.\" available in both states?"
     }
-  ]
+  ],
+  "slip": {
+    "line": "3. Sign up under the name \"Acme, Corp.\"",
+    "wrong": "3. Sign up under the name \"Acme, LLC.\"",
+    "why": "The agent will serve the corporation, so the sign-up uses the corporate name."
+  },
+  "sort": {
+    "title": "Whose job is it?",
+    "intro": "These have to be settled before the charter is final. Put each job with the person who does it.",
+    "bins": [
+      "The client",
+      "You"
+    ],
+    "items": [
+      {
+        "text": "Pick a Delaware registered agent and sign up",
+        "bin": "The client",
+        "why": "The client chooses the agent and signs up under the corporate name."
+      },
+      {
+        "text": "Look Acme up on Pennsylvania's business search",
+        "bin": "You",
+        "why": "You check that it is active, current on its annual reports, and matches the operating agreement."
+      },
+      {
+        "text": "Talk to an accountant about the tax side",
+        "bin": "The client",
+        "why": "Tax advice is outside the clinic's scope, so the client gets it from an accountant."
+      },
+      {
+        "text": "Check that \"Acme, Corp.\" is free in both states",
+        "bin": "You",
+        "why": "You check Delaware, and Pennsylvania too, since the corporation registers back in."
+      },
+      {
+        "text": "Send the agent's exact legal name and Delaware address",
+        "bin": "The client",
+        "why": "The charter must name the agent, so you can't finish it without this."
+      },
+      {
+        "text": "Put in writing that tax advice is outside our scope",
+        "bin": "You",
+        "why": "You tell the client in writing, and tell them to consult a tax advisor."
+      }
+    ]
+  },
+  "redline": {
+    "doc": "Registered agent sign-up",
+    "heading": "Who the agent will serve.",
+    "versions": [
+      {
+        "answer": 1,
+        "label": "As sent, under the LLC",
+        "text": "The agent will serve as registered agent in Delaware for ==Acme, LLC==, a Pennsylvania limited liability company.",
+        "gap": "The company that needs a Delaware agent is not named here",
+        "mean": "A Delaware charter names the corporation's own registered agent. This sign-up covers the LLC instead."
+      },
+      {
+        "answer": 2,
+        "label": "As sent, under a person",
+        "text": "The agent will serve as registered agent in Delaware for ==Member A==, an individual.",
+        "gap": "The company that needs a Delaware agent is not named here",
+        "mean": "A person can be the agent's contact. The agent itself has to serve the company named in the charter."
+      },
+      {
+        "answer": 3,
+        "label": "Corrected sign-up",
+        "text": "The agent will serve as registered agent in Delaware for [-Acme, LLC, a Pennsylvania limited liability company-] [+==Acme, Corp.==, the Delaware corporation that Acme, LLC will become+]. The contact is Member A.",
+        "gap": "",
+        "mean": "Acme, LLC hasn't converted yet, and the sign-up says so. The name already matches the charter."
+      }
+    ]
+  },
+  "later": {
+    "at": 6,
+    "good": "Your clinic partner: The registered agent signed on under Acme, Corp., so its details can go straight into the charter.",
+    "miss": "Your clinic partner: The registered agent's sign-up took more than one try. Check its exact name and address before they go into the charter."
+  }
 }

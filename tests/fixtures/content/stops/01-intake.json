@@ -58,5 +58,15 @@
       "who": "client",
       "question": "Who are all the owners, and what is the best email for each of you?"
     }
-  ]
+  ],
+  "slip": {
+    "line": "I would like to schedule a 30-minute introductory meeting by Zoom to discuss your plans and how the clinic can help.",
+    "wrong": "A Delaware C corporation is the right move for you, and we can start on it this week.",
+    "why": "That is legal advice. The conflict check has not cleared and nobody has signed an engagement letter, so this email can only offer times to meet."
+  },
+  "later": {
+    "at": 2,
+    "good": "Member A: You held my legal question until you were cleared to answer it. I noticed, and so did the others.",
+    "miss": "Supervising attorney: Member A's first email took you more than one try. Until the letter is signed, keep it to facts and scheduling."
+  }
 }

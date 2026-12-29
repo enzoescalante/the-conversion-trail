@@ -67,6 +67,16 @@ collections:
             label: Body paragraphs
             widget: list
             field: { name: paragraph, label: Paragraph, widget: text }
+      - name: slip
+        label: The mistake to find in the email
+        widget: object
+        required: false
+        collapsed: true
+        hint: "The trail swaps one line of the email for a wrong one, and the clinician finds it. If you reword that line in the email, reword it here too, or the email shows with nothing to find."
+        fields:
+          - { name: line, label: "The right line, exactly as the email has it", widget: text, required: false }
+          - { name: wrong, label: The wrong line shown in its place, widget: text, required: false }
+          - { name: why, label: Why it is wrong, widget: text, required: false }
       - name: pack
         label: Documents collected at this stop
         widget: list
@@ -74,6 +84,132 @@ collections:
         fields:
           - { name: document, label: Document, widget: string }
           - { name: status, label: Status, widget: string }
+      - name: sort
+        label: "Challenge: sort these"
+        widget: object
+        required: false
+        collapsed: true
+        hint: "Only at stops 4, 8, 10 and 12. Each card goes to one of the places. Write the place the same way in both lists."
+        fields:
+          - { name: title, label: Title, widget: string, required: false }
+          - { name: intro, label: What to do, widget: text, required: false }
+          - { name: bins, label: The places, widget: list, required: false, field: { name: place, label: Place, widget: string } }
+          - name: items
+            label: The cards, in the order they come up
+            widget: list
+            required: false
+            summary: "{{fields.text}} ({{fields.bin}})"
+            fields:
+              - { name: text, label: Card, widget: string }
+              - { name: bin, label: Where it goes, widget: string }
+              - { name: why, label: Why, widget: text }
+      - name: check
+        label: "Challenge: cross-check the packet"
+        widget: object
+        required: false
+        collapsed: true
+        hint: "Only at stop 7. A line with a reason is one of the mistakes to find. Leave the reason empty on lines that match."
+        fields:
+          - { name: title, label: Title, widget: string, required: false }
+          - { name: intro, label: What to do, widget: text, required: false }
+          - name: papers
+            label: Papers
+            widget: list
+            required: false
+            summary: "{{fields.name}}"
+            fields:
+              - { name: name, label: Paper, widget: string }
+              - name: lines
+                label: Lines
+                widget: list
+                summary: "{{fields.label}}: {{fields.value}}"
+                fields:
+                  - { name: label, label: Label, widget: string }
+                  - { name: value, label: Value, widget: string }
+                  - { name: why, label: Why it is a mistake, widget: text, required: false }
+      - name: talk
+        label: "Challenge: a conversation with the client"
+        widget: object
+        required: false
+        collapsed: true
+        hint: "Used at stops 3 and 6. Start each spoken line with a name, such as Member A: ... Mark exactly one answer in each part as the right one."
+        fields:
+          - { name: title, label: Title, widget: string, required: false }
+          - { name: intro, label: What to do, widget: text, required: false }
+          - name: steps
+            label: The parts, in order
+            widget: list
+            required: false
+            summary: "{{fields.says}}"
+            fields:
+              - { name: says, label: What the client says, widget: text }
+              - name: options
+                label: What the clinician can say back
+                widget: list
+                summary: "{{fields.text}}"
+                fields:
+                  - { name: text, label: Answer, widget: text }
+                  - { name: right, label: This is the right answer, widget: boolean, required: false }
+                  - { name: next, label: What happens next, widget: text }
+      - name: redline
+        label: "Redline: the clause behind the puddle"
+        widget: object
+        required: false
+        collapsed: true
+        hint: "Shows the real clause after each puddle answer. In the clause, type [+added words+], [-deleted words-] and ==key words==."
+        fields:
+          - { name: doc, label: Document name, widget: string, required: false }
+          - { name: heading, label: Clause heading, widget: string, required: false }
+          - name: versions
+            label: One version for each answer
+            widget: list
+            required: false
+            summary: "Answer {{fields.answer}}: {{fields.label}}"
+            fields:
+              - { name: answer, label: "Which answer (1, 2 or 3, in the puddle's order)", widget: number, value_type: int }
+              - { name: label, label: Draft name, widget: string, required: false }
+              - { name: heading, label: Clause heading for this answer only, widget: string, required: false }
+              - { name: text, label: The clause, widget: text }
+              - name: also
+                label: A second document filed with it
+                widget: object
+                required: false
+                collapsed: true
+                fields:
+                  - { name: heading, label: Clause heading, widget: string, required: false }
+                  - { name: text, label: The clause, widget: text, required: false }
+              - { name: gap, label: What is missing, widget: string, required: false }
+              - { name: mean, label: What it means in plain English, widget: text, required: false }
+      - name: ahead
+        label: "Six months later: what the answer did"
+        widget: object
+        required: false
+        collapsed: true
+        hint: "An optional short scene after the puddle is solved. Start each line with who says it, such as Member A: ..."
+        fields:
+          - { name: label, label: "What the button says, such as Six months later or One year later", widget: string, required: false }
+          - { name: from, label: Month it starts in, widget: string, required: false }
+          - { name: to, label: Month it ends in, widget: string, required: false }
+          - name: scenes
+            label: One scene for each answer
+            widget: list
+            required: false
+            summary: "Answer {{fields.answer}}: {{fields.title}}"
+            fields:
+              - { name: answer, label: "Which answer (1, 2 or 3, in the puddle's order)", widget: number, value_type: int }
+              - { name: title, label: Title, widget: string }
+              - { name: lines, label: What people say (up to three), widget: list, max: 3, field: { name: line, label: Line, widget: text } }
+              - { name: cost, label: What it cost or saved, widget: text, required: false }
+      - name: later
+        label: What someone remembers at a later stop
+        widget: object
+        required: false
+        collapsed: true
+        hint: "One line, said as the clinician arrives at a later stop. Start it with a name, such as Member A: ... Each stop on the trail can hold one of these."
+        fields:
+          - { name: at, label: The stop where it is said, widget: number, value_type: int, required: false }
+          - { name: good, label: "When the puddle went right the first time, or on the second chance", widget: text, required: false }
+          - { name: miss, label: When it took more than one try, widget: text, required: false }
       - { name: hazard, label: Common mistake, widget: text }
       - { name: auth, label: Legal source, widget: text }
       - name: ask
@@ -87,16 +223,20 @@ collections:
             options:
               - { label: The client, value: client }
               - { label: The supervising attorney, value: attorney }
-              - { label: Your partner, value: partner }
+              - { label: Your clinic partner, value: partner }
               - { label: Yourself, value: yourself }
           - { name: question, label: Question, widget: text }
+          - { name: reply, label: What they answer, widget: text, required: false, hint: "Optional. Start with a name, such as Member A: ..." }
 
   - name: puddles
     label: Puddle questions
     label_singular: Puddle question
     description: >-
       One question per stop. Write the question first. Then put each answer on its
-      own line starting with "* ", and add " #correct" after the right one. Write
+      own line starting with "* ", and add " #correct" after the right one. On the line
+      under an answer, start with two spaces and write what happens next, such as
+      "Member A: Got it." The names with a face are Member A, Member B, Member C,
+      Your clinic partner and Supervising attorney. Write
       {caseSystem} or {clinicName} for the clinic settings, and {SIGN} or {EFF} for
       the signing and effective dates the trail fills in.
     folder: content/puddles
@@ -114,7 +254,7 @@ collections:
 
   - name: settings
     label: Settings
-    description: "Two pages: Clinic settings (the clinic's names, used all over the trail) and Site settings (usage counts)."
+    description: "Four pages: Clinic settings (the clinic's names, used all over the trail), Last words at trail's end, Number of members (the lines that change with the size of the company), and Site settings (usage counts)."
     files:
       - name: clinic
         label: Clinic settings
@@ -128,6 +268,57 @@ collections:
           - { name: clinicCc, label: Clinic copy line on emails, widget: string }
           - { name: homeState, label: Home state, widget: string, hint: "Not used on the trail yet." }
           - { name: targetState, label: State of the new corporation, widget: string, hint: "Not used on the trail yet." }
+      - name: ending
+        label: Last words at trail's end
+        file: content/ending.json
+        format: json
+        description: "What Member A and the supervising attorney say on the last screen. Start each line with the name."
+        fields:
+          - name: strong
+            label: When the client trusts the clinician
+            widget: object
+            collapsed: true
+            fields:
+              - { name: client, label: The client, widget: text }
+              - { name: attorney, label: The supervising attorney, widget: text }
+          - name: steady
+            label: When trust is steady
+            widget: object
+            collapsed: true
+            fields:
+              - { name: client, label: The client, widget: text }
+              - { name: attorney, label: The supervising attorney, widget: text }
+          - name: shaky
+            label: When trust is shaky
+            widget: object
+            collapsed: true
+            fields:
+              - { name: client, label: The client, widget: text }
+              - { name: attorney, label: The supervising attorney, widget: text }
+          - name: open
+            label: When several puddles were walked past
+            widget: object
+            collapsed: true
+            fields:
+              - { name: client, label: The client, widget: text }
+              - { name: attorney, label: The supervising attorney, widget: text }
+      - name: members
+        label: Number of members
+        file: content/members.json
+        format: json
+        description: "The stops tell the story of a company with three members. Each entry here is a piece of that text and how it reads when the company has four to ten members, two, or one. If you change the words at a stop, change them here too, exactly as they stand there."
+        fields:
+          - name: lines
+            label: Lines that change
+            widget: list
+            collapsed: true
+            summary: "Stop {{fields.stop}}: {{fields.three}}"
+            fields:
+              - { name: stop, label: Stop number (0 means every stop), widget: number, value_type: int, min: 0, max: 14 }
+              - { name: three, label: Three members (as it stands at the stop), widget: text }
+              - { name: more, label: Four to ten members, widget: text, required: false, hint: "Leave empty to keep the three-member words. The trail fills in {{count}} (four), {{Count}} (Four), {{number}} (4), {{last member}} (Member D), {{units}} and {{shares}}." }
+              - { name: two, label: Two members, widget: text, required: false, hint: "Leave empty to keep the three-member words." }
+              - { name: one, label: One member, widget: text, required: false, hint: "Leave empty to keep the three-member words. Write (leave out) to drop the line." }
       - name: site
         label: Site settings
         file: content/site.json

@@ -6,20 +6,22 @@
   "lede": "The operating agreement is replaced by two documents. The Certificate of Incorporation is public and filed in Delaware. The bylaws are private, attached to the plan, and never filed.",
   "client": [
     "Decides how much room to leave for investors. Acme chooses 10,000,000 authorized shares.",
-    "Confirms the incorporator (Member A) and a calendar fiscal year."
+    "Confirms the incorporator (Member A) and a calendar fiscal year.",
+    "Chooses the rules on selling shares, after you explain what each one does."
   ],
   "tool": [
     "stock"
   ],
   "clinic": [
     "Draft the stockholders' agreement and the organizational board consent now, even though they are signed later. The attorney reviews the whole packet together.",
+    "The engagement letter says the clinic represents the company, not each owner. Limits on selling shares can help one owner and hurt another. Say that before they choose, and tell them they can ask their own lawyer.",
     "Keep the internal tracker current: what is drafted, what is waiting, who owes what."
   ],
   "matter": [
     "<strong>Charter.</strong> Name, Delaware registered agent, general purpose, authorized shares by class and par value, blank-check preferred, exculpation no wider than § 102(b)(7) allows, incorporator. {{badge:clinic}}",
     "<strong>Acme's stock.</strong> 10,000,000 shares at $0.0001 par: 7,000,000 common and 3,000,000 blank-check preferred. Only 1,000,000 common are issued at conversion. Authorized is the ceiling. Issued is what people own.",
     "<strong>Bylaws.</strong> Meetings, board, officers, certificates, indemnification. Say who may sign stock certificates, because Delaware requires two authorized officers. {{badge:verified}}",
-    "<strong>Stockholders' agreement.</strong> Short form: board consent to transfers, drag-along, tag-along, blank joinder. {{badge:clinic}}"
+    "<strong>Stockholders' agreement.</strong> Short form: board consent to transfers, drag-along, tag-along, blank joinder. {{badge:clinic}} These rules decide who can join the owners and how easily anyone can leave, so the owners choose them after you explain. {{badge:inferred}}"
   ],
   "commsLead": "Warn the client early about the Delaware franchise tax notice so it does not alarm them later.",
   "comms": {
@@ -53,7 +55,7 @@
     }
   ],
   "hazard": "Exculpation written too broadly. Officer exculpation cannot cover claims by or in the right of the corporation. The matter's first draft needed the carve-out added. {{badge:clinic}}",
-  "auth": "<span class=\"mono\">8 Del. C. § 158</span> and franchise tax methods {{badge:verified}} · <span class=\"mono\">8 Del. C. § 102(b)(7)</span> {{badge:inferred}}",
+  "auth": "<span class=\"mono\">8 Del. C. §§ 151(g), 158, 202</span> and franchise tax methods, <span class=\"mono\">17 CFR § 230.144</span> on resale {{badge:verified}} · <span class=\"mono\">8 Del. C. § 102(b)(7)</span> {{badge:inferred}}",
   "ask": [
     {
       "who": "client",
@@ -70,6 +72,149 @@
     {
       "who": "yourself",
       "question": "Does the exculpation clause stay inside what the statute allows?"
+    },
+    {
+      "who": "client",
+      "question": "Do you want room for preferred stock? The board could then set special terms for an investor without another vote of the owners. That can help you raise money, but those shares could rank ahead of yours.",
+      "reply": "Member A: Leave the room. We may look for investors, and now we know what it means."
+    },
+    {
+      "who": "client",
+      "question": "Do you want the charter to protect directors and officers from some money claims? It can make people more willing to serve. It also means the company and its owners give up some claims against them. The law sets the outer limit.",
+      "reply": "Member A: Yes, for directors and officers, as far as the law allows."
     }
-  ]
+  ],
+  "slip": {
+    "line": "Please do not pay the default figure without checking the alternative with your accountant.",
+    "wrong": "Please pay the default figure as soon as the notice arrives.",
+    "why": "The first notice shows the default method, which gives a very large number. The second method usually brings a small company to the $400 minimum."
+  },
+  "talk": {
+    "title": "Who can sell shares, and when?",
+    "intro": "The stockholders' agreement will say when an owner can sell. You are on the call. Pick what you say.",
+    "steps": [
+      {
+        "says": "Member A: What happens if one of us wants to sell our shares? Just put in the usual rule.",
+        "options": [
+          {
+            "text": "I'll use our template. The board has to approve every sale.",
+            "next": "Supervising attorney: A template is a place to start, not the client's answer. They need to hear the other ways to do it before they pick one."
+          },
+          {
+            "text": "Leave it out. You all trust each other.",
+            "next": "Your clinic partner: Then any of them could sell to a stranger, and the rest would have no say. They may want that, but they should hear it first."
+          },
+          {
+            "text": "There are a few ways to do it. The board can approve each sale, the owners can approve it, or the other owners can get the first chance to buy. You can also set no limit. How much say do you want over who joins you?",
+            "right": true,
+            "next": "Member A: I didn't know we had a choice. We want some say over who comes in."
+          }
+        ]
+      },
+      {
+        "says": "Member B: If the board approves each sale, could it stop me from selling?",
+        "options": [
+          {
+            "text": "Yes. The board is the directors you chose, and they could say no. That protects the group, and it makes it harder for any one of you to leave. Does that trade work for you?",
+            "right": true,
+            "next": "Member B: I can live with that. I would want the same say if someone else were selling."
+          },
+          {
+            "text": "No. It is only a formality.",
+            "next": "Supervising attorney: It is a real limit. If the board says no, the sale does not go ahead, and Member B needs to know that before agreeing to it."
+          },
+          {
+            "text": "Don't worry. They would never say no to you.",
+            "next": "Your clinic partner: We can't promise what the board will do. Explain how the rule works, and let Member B weigh it."
+          }
+        ]
+      },
+      {
+        "says": "Member A: What are drag-along and tag-along? I saw them in the draft.",
+        "options": [
+          {
+            "text": "They are standard, so I left them in.",
+            "next": "Supervising attorney: Common is not the same as chosen. Say what each one would do to these owners, and then ask."
+          },
+          {
+            "text": "Drag-along means that if the owners with enough shares agree to sell the company, everyone has to sell. Tag-along means that if one owner sells to an outsider, the others can join the sale on the same terms. You can have both, one or neither. What do you want?",
+            "right": true,
+            "next": "Member A: We talked it over. We want board approval for any sale, and both of those. Please write it down that way."
+          },
+          {
+            "text": "You won't need to think about those until someone sells.",
+            "next": "Your clinic partner: By then it is too late to choose. The rules only help if the owners agree on them first."
+          }
+        ]
+      }
+    ]
+  },
+  "redline": {
+    "doc": "Certificate of Incorporation of Acme, Corp.",
+    "heading": "Article VI. Limitation of liability.",
+    "versions": [
+      {
+        "answer": 1,
+        "label": "Draft V1, left as it was",
+        "text": "No director or ==officer== of the Corporation shall be personally liable to the Corporation or its stockholders for monetary damages for breach of fiduciary duty, except for (1) a breach of the duty of loyalty; (2) acts or omissions not in good faith, or that involve intentional misconduct or a knowing violation of law; (3) a director's liability under Section 174; and (4) any transaction that brought that person an improper personal benefit. In this Article, \"officer\" has the meaning given in Section 102(b)(7) of the Delaware General Corporation Law.",
+        "gap": "Nothing here about claims by or in the right of the Corporation",
+        "mean": "A claim \"by or in the right of the corporation\" is one the company brings itself, or a stockholder brings on its behalf. Section 102(b)(7) does not let a charter protect officers from those."
+      },
+      {
+        "answer": 2,
+        "label": "Draft V2, with the carve-out",
+        "text": "No director or ==officer== of the Corporation shall be personally liable to the Corporation or its stockholders for monetary damages for breach of fiduciary duty, except for (1) a breach of the duty of loyalty; (2) acts or omissions not in good faith, or that involve intentional misconduct or a knowing violation of law; (3) a director's liability under Section 174; (4) any transaction that brought that person an improper personal benefit[+; and (5) as to an officer, ==any action by or in the right of the Corporation==+]. In this Article, \"officer\" has the meaning given in Section 102(b)(7) of the Delaware General Corporation Law.",
+        "gap": "",
+        "mean": "A claim \"by or in the right of the corporation\" is one the company brings itself, or a stockholder brings on its behalf. Item (5) keeps the officer clause inside Section 102(b)(7). The last sentence limits \"officer\" to the people the statute covers. A president or treasurer is on that list. A secretary isn't, by that title alone."
+      },
+      {
+        "answer": 3,
+        "label": "Draft V2, your change",
+        "text": "No [-director or-] ==officer== of the Corporation shall be personally liable to the Corporation or its stockholders for monetary damages for breach of fiduciary duty, except for (1) a breach of the duty of loyalty; (2) acts or omissions not in good faith, or that involve intentional misconduct or a knowing violation of law; [-(3) a director's liability under Section 174;-] and (4) any transaction that brought that person an improper personal benefit. In this Article, \"officer\" has the meaning given in Section 102(b)(7) of the Delaware General Corporation Law.",
+        "gap": "Nothing here about claims by or in the right of the Corporation",
+        "mean": "Two problems now. Directors lost protection Section 102(b)(7) allows them, and nothing was added about claims by or in the right of the corporation."
+      }
+    ]
+  },
+  "ahead": {
+    "from": "February",
+    "to": "August",
+    "scenes": [
+      {
+        "answer": 1,
+        "title": "The charter promised too much",
+        "lines": [
+          "Member C: I am suing on the company's behalf over a contract Member A signed as President.",
+          "Member A: I thought the charter protected me from this.",
+          "Supervising attorney: Not from a claim in the company's right. The clause promised something the statute never allowed."
+        ],
+        "cost": "What it cost: a client caught off guard by a claim the charter could never block. Fixing the clause takes board approval, a stockholder vote and another Delaware filing, and it won't change this lawsuit."
+      },
+      {
+        "answer": 2,
+        "title": "The client saw it coming",
+        "lines": [
+          "Member C: I am suing on the company's behalf over a contract Member A signed as President.",
+          "Member A: You told me the charter can't cover this kind of claim. I was ready for it.",
+          "Supervising attorney: The clause says exactly that. Nothing in the charter has to change."
+        ],
+        "cost": "What it saved: the lawsuit still came, but the client knew where the protection stopped and the charter stands as filed."
+      },
+      {
+        "answer": 3,
+        "title": "A new director hesitates",
+        "lines": [
+          "Member B: The person we want on the board read our charter. She asked why directors have no protection.",
+          "Member A: We never asked for that to come out.",
+          "Supervising attorney: The statute allows it for directors. Putting it back takes an amendment, and it covers only what directors do after that. The officer gap is still open."
+        ],
+        "cost": "What it cost: a board seat still empty, and a charter amendment with board approval, a stockholder vote and another Delaware filing."
+      }
+    ]
+  },
+  "later": {
+    "at": 7,
+    "good": "Supervising attorney: Your officer clause had the carve-out on the first try. The rest of the packet should be as careful as that page.",
+    "miss": "Supervising attorney: The officer clause took more than one try. I will be reading that page first when the packet reaches me."
+  }
 }

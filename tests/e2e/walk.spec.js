@@ -1,5 +1,6 @@
-// Walks all 14 stops the way a clinician would: start the walk, read each brief, jump each puddle,
-// fetch each stop's documents, walk on, and close the matter at the end. On every screen it passes,
+// Walks all 14 stops the way a clinician would: start the walk, jump each puddle, read each brief,
+// answer who to ask, find the mistake in each email, play the challenges, fetch each stop's documents,
+// take the second chances and the two rests, walk on, and close the matter at the end. On every screen it passes,
 // axe-core checks accessibility. The test fails on any serious or critical accessibility issue,
 // or on any error the page throws. The full list, minor issues included, is attached to the report.
 import { test, expect } from '@playwright/test';
@@ -26,6 +27,60 @@ async function check(page, where, found) {
   }
 }
 
+// the clause behind the puddle: a miss shows that answer's clause and never the fix; the right answer shows the fix,
+// and a button switches back to the clause of the first answer
+async function redline(page, stop, seen, found) {
+  const rl = page.locator('#enc .rl');
+  await expect(rl, 'the clause shows after an answer').toBeVisible();
+  await expect(rl).toHaveClass(/\bon\b/);
+  await page.waitForTimeout(1200);
+  const right = await page.locator('#enc .choices .right').count();
+  const wrong = await page.locator('#enc .choices .wrong').count(); // the walk tries the answers in order
+  const now = `${stop}-${right ? wrong : wrong - 1}`;
+  if (!right) {
+    await expect(rl).toHaveAttribute('data-rl', now);
+    await expect(rl.locator('.rl-gap')).toBeVisible();
+    await expect(page.locator('#enc [data-act="rlswap"]'), 'a miss does not offer the fix').toHaveCount(0);
+    if (stop === 6) await check(page, 'stop 6 redline, a miss', found);
+  } else {
+    await expect(rl).toHaveAttribute('data-rl', now);
+    if (stop === 4 || stop === 6) await expect(rl.locator('ins')).toBeVisible();
+    await expect(rl.locator('.rl-c')).toHaveCount(stop === 9 ? 2 : 1); // the two certificates filed together
+    if (stop === 6 || stop === 9) await check(page, `stop ${stop} redline, the fix`, found);
+    await page.locator('#enc [data-act="rlswap"]').click();
+    await expect(rl).toHaveAttribute('data-rl', `${stop}-0`);
+    await page.locator('#enc [data-act="rlswap"]').click();
+    await expect(rl).toHaveAttribute('data-rl', now);
+  }
+  seen.add(`stop ${stop} redline ` + (right ? 'fix' : 'miss'));
+  const wide = await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
+  expect(wide, 'no sideways scrolling with the clause open').toBeLessThanOrEqual(0);
+}
+
+// six months later: offered once the puddle is solved, on the first wrong answer, with a button to the other side.
+// A tap shows the whole scene at once, and the gold button still moves the walk on
+const SCENES = { 6: { fix: 1, to: 'August' }, 10: { fix: 1, to: 'September' }, 14: { fix: 1, to: 'March' } };
+async function ahead(page, stop, seen, found) {
+  await page.locator('#enc [data-act="ahead"]').click();
+  const scene = page.locator('#enc .ah');
+  await expect(scene).toHaveAttribute('data-scene', `${stop}-0`);
+  await expect(scene, 'the scene ends by itself in under five seconds').not.toHaveClass(/\bgo\b/, { timeout: 5000 });
+  await expect(scene.locator('.ah-s li')).toHaveCount(3);
+  await expect(scene.locator('.ah-h small')).toHaveText(SCENES[stop].to);
+  await expect(scene.locator('.btn.primary')).toBeVisible();
+  if (stop === 6) await check(page, 'stop 6 six months later, my answer', found);
+  const wide = await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
+  expect(wide, 'no sideways scrolling with the scene open').toBeLessThanOrEqual(0);
+  await page.locator('#enc [data-act="ahswap"]').click();
+  await expect(scene).toHaveAttribute('data-scene', `${stop}-${SCENES[stop].fix}`);
+  await scene.locator('.ah-h').click(); // a tap shows it all
+  await expect(scene).not.toHaveClass(/\bgo\b/, { timeout: 400 });
+  if (stop !== 10) await check(page, `stop ${stop} six months later, the fix`, found);
+  await page.locator('#enc [data-act="trap"]').click();
+  await expect(page.locator('#enc [data-act="ahead"]')).toBeVisible();
+  seen.add(`stop ${stop} six months later`);
+}
+
 test('walk the whole trail with accessibility checks', async ({ page }, info) => {
   const errors = [];
   page.on('pageerror', (e) => errors.push(e.message));
@@ -36,6 +91,11 @@ test('walk the whole trail with accessibility checks', async ({ page }, info) =>
   const seen = new Set();
   await expect(page.locator('#startBtn')).toBeVisible();
   await check(page, 'start screen', found);
+  // each screen size walks a company of another size. The phone gets ten members, where the lists are longest and the screen is narrowest
+  const size = ['More', 'One', 'Three'][Math.max(0, info.config.projects.findIndex((p) => p.name === info.project.name)) % 3];
+  await page.locator('#memPick').getByText(size, { exact: true }).click();
+  await expect(page.locator('#memPick input:checked')).toHaveCount(1);
+  if (size === 'More') { for (let i = 4; i < 10; i++) await page.locator('#memStep [data-mstep="1"]').click(); await expect(page.locator('#memN')).toHaveText('10'); }
   await page.locator('#startBtn').click();
 
   let s = await state(page);
@@ -51,16 +111,43 @@ test('walk the whole trail with accessibility checks', async ({ page }, info) =>
     if (++stall > 40) throw new Error(`stuck at ${key}: 40 presses without reaching a new screen`);
     if (s.scr === 'fin') break;
 
-    const box = s.scr === 'journal' ? '#stops' : (s.scr === 'trap' || s.scr === 'docs') ? '#enc' : s.scr === '' ? '#quest' : null;
+    const box = s.scr === 'journal' ? '#stops' : s.scr === 'play' ? '#play' : ['trap', 'docs', 'back', 'rest'].includes(s.scr) ? '#enc' : s.scr === '' ? '#quest' : null;
     expect(box, `unexpected screen "${s.scr}" at stop ${s.stop}`).not.toBeNull();
 
     // a puddle: try the answers in turn until one is right, as a student might
-    const option = page.locator('#enc [data-trap]:not([disabled]):visible').first();
+    // the same goes for a second chance and for a challenge
+    const option = page.locator('#enc [data-trap]:not([disabled]):visible, #enc [data-back]:not([disabled]):visible, #play [data-bin]:visible, #play [data-ck]:not([disabled]):visible, #play [data-talk]:not([disabled]):visible').first();
     const go = page.locator(`${box} .btn.primary:visible`).first();
-    if (s.scr === 'trap') {
+    if (['trap', 'back', 'play'].includes(s.scr)) {
       // after an answer the screen redraws; wait for either the next step or an answer still to try
-      await expect(go.or(option).first(), `nothing to press in the puddle at stop ${s.stop}`).toBeVisible({ timeout: 15000 });
-      if (!(await go.count())) { await option.click(); continue; }
+      await expect(go.or(option).first(), `nothing to press on the ${s.scr} screen at stop ${s.stop}`).toBeVisible({ timeout: 15000 });
+      if (!(await go.count())) {
+        await option.click(); stall = Math.max(0, stall - 1);
+        if (s.scr === 'trap') {
+          if ([4, 6, 8, 9, 11].includes(s.stop)) await redline(page, s.stop, seen, found);
+          if (SCENES[s.stop] && !seen.has(`stop ${s.stop} six months later`) && (await page.locator('#enc .choices .right').count())) await ahead(page, s.stop, seen, found);
+        }
+        continue;
+      }
+    }
+
+    // the email at the first stop: a wrong guess, then the mistake shown
+    const line = page.locator('#stops [data-ln]:not([disabled]):visible').first();
+    if (s.stop === 1 && s.scr === 'journal' && !seen.has('stop 1 email') && (await line.count())) {
+      seen.add('stop 1 email');
+      await check(page, 'stop 1 email', found);
+      await line.click();
+      await page.locator('#stops [data-act="slipshow"]:visible').click({ timeout: 3000 }).catch(() => {});
+      await expect(page.locator('#stops .slipok'), 'the mistake in the first email is shown').toBeVisible();
+    }
+
+    // the board holds the gold button back until its questions are answered and the mistake is found or shown
+    const ask = page.locator('#stops [data-ask]:not([disabled]):visible').first();
+    const show = page.locator('#stops [data-act="slipshow"]:visible').first();
+    if (s.scr === 'journal' && !(await go.count())) {
+      await expect(go.or(ask).or(show).first(), `nothing to press on the board at stop ${s.stop}`).toBeVisible({ timeout: 15000 });
+      if (await ask.count()) { await ask.click(); stall = Math.max(0, stall - 1); continue; }
+      if (await show.count()) { await show.click(); continue; }
     }
 
     // on a phone the field radio covers the task list while it talks; a tap on it lets the clinician go on

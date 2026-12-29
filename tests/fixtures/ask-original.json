@@ -87,6 +87,11 @@
   [
    "a",
    "I plan to name the directors and officers in the plan so section 265(l) covers them. Any objection?"
+  ],
+  [
+   "c",
+   "Do you want paper stock certificates, or shares kept only in the company's records? Paper is easy to show, but it can be lost. Records only means less to keep, and the board has to approve it.",
+   "Member A: Paper, please. We each want something to hold."
   ]
  ],
  "6": [
@@ -105,6 +110,16 @@
   [
    "s",
    "Does the exculpation clause stay inside what the statute allows?"
+  ],
+  [
+   "c",
+   "Do you want room for preferred stock? The board could then set special terms for an investor without another vote of the owners. That can help you raise money, but those shares could rank ahead of yours.",
+   "Member A: Leave the room. We may look for investors, and now we know what it means."
+  ],
+  [
+   "c",
+   "Do you want the charter to protect directors and officers from some money claims? It can make people more willing to serve. It also means the company and its owners give up some claims against them. The law sets the outer limit.",
+   "Member A: Yes, for directors and officers, as far as the law allows."
   ]
  ],
  "7": [
@@ -137,6 +152,11 @@
   [
    "s",
    "Did every signature page come back complete, with a date before the effective date?"
+  ],
+  [
+   "c",
+   "Which day should the conversion take effect? It has to come after you sign, and both states accept a later date. From that day on, the company signs as a corporation.",
+   "Member A: {EFF} works for us. Nothing we have planned needs the new name sooner."
   ]
  ],
  "9": [

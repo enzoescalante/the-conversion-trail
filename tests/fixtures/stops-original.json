@@ -37,7 +37,26 @@
    ]
   ],
   "hazard": "Advice before clearance. A founder will ask \"should we be a C corp?\" in the first email. Answer with scheduling only until the conflict check clears and the engagement letter is signed.",
-  "auth": "Intake gates and the 24-hour rule: clinic syllabus and duplicate-contact procedure <span class=\"b f\">Clinic file</span>"
+  "auth": "Intake gates and the 24-hour rule: clinic syllabus and duplicate-contact procedure <span class=\"b f\">Clinic file</span>",
+  "slip": {
+   "line": "I would like to schedule a 30-minute introductory meeting by Zoom to discuss your plans and how the clinic can help.",
+   "wrong": "A Delaware C corporation is the right move for you, and we can start on it this week.",
+   "why": "That is legal advice. The conflict check has not cleared and nobody has signed an engagement letter, so this email can only offer times to meet."
+  },
+  "later": {
+   "at": 2,
+   "good": "Member A: You held my legal question until you were cleared to answer it. I noticed, and so did the others.",
+   "miss": "Supervising attorney: Member A's first email took you more than one try. Until the letter is signed, keep it to facts and scheduling."
+  },
+  "mail": {
+   "to": "Member A (primary contact)",
+   "cc": "Clinic file inbox; clinic contact inbox",
+   "subject": "Law Clinic: Acme, LLC",
+   "body": [
+    "My name is [Student]. I am a student with the clinic and I will be your point of contact. I would like to schedule a 30-minute introductory meeting by Zoom to discuss your plans and how the clinic can help. My availability next week is below.",
+    "If you cannot attend, please give at least three hours' notice by email. Missed meetings without notice can move a project back to the unassigned list."
+   ]
+  }
  },
  {
   "n": 2,
@@ -52,9 +71,9 @@
   ],
   "clinic": [
    "After the meeting, leave a detailed Case System note: situation, pertinent facts, specific requests, legally relevant details.",
-   "Recommend the engagement letter type yourself (for Acme, the company template) and discuss it with your partner.",
+   "Recommend the engagement letter type yourself (for Acme, the company template) and discuss it with your clinic partner.",
    "Meet your supervising attorney to discuss the facts and get approval on how to proceed.",
-   "Draft the letter from the approved template. Your partner reviews it for accuracy before it goes out.",
+   "Draft the letter from the approved template. Your clinic partner reviews it for accuracy before it goes out.",
    "No substantive advice or services until the letter is fully executed."
   ],
   "matter": [
@@ -78,7 +97,26 @@
    ]
   ],
   "hazard": "One member signs for all. The letter needs every member. A matter with a silent co-founder stalled here and again at signing.",
-  "auth": "Engagement letter rules and the post-meeting note: clinic syllabus <span class=\"b f\">Clinic file</span>"
+  "auth": "Engagement letter rules and the post-meeting note: clinic syllabus <span class=\"b f\">Clinic file</span>",
+  "slip": {
+   "line": "Each of you signs.",
+   "wrong": "Member A can sign for all three of you.",
+   "why": "Every member signs the engagement letter. Until they do, the company is not a clinic client."
+  },
+  "later": {
+   "at": 4,
+   "good": "Member B: You waited for my signature before you started. Nobody got skipped, and I like that.",
+   "miss": "Member B: I hear work almost started before all three of us had signed. Please keep me and Member C in the loop."
+  },
+  "mail": {
+   "to": "Members A, B and C",
+   "cc": "Clinic file inbox; clinic contact inbox",
+   "subject": "Clinic: Engagement Letter, Acme, LLC",
+   "body": [
+    "Attached is the engagement letter outlining your relationship with the clinic and the services we will provide. Please read it and check that everything is correct. Each of you signs. Return the signed copy to me at this address.",
+    "So we can begin as soon as it is signed, please also send the operating agreement, any amendments, and any contract or license the company has signed."
+   ]
+  }
  },
  {
   "n": 3,
@@ -88,22 +126,24 @@
   "lede": "Start with a short questionnaire, not a draft. Then read every signed document. Every liability the LLC has follows it into the corporation, and the operating agreement controls the vote.",
   "client": [
    "Answers seven short questions: name and backup, directors, officers, authorized shares and how units convert, any third party owed equity, registered office and agent, purpose.",
+   "Chooses who will sit on the board, after you explain what the choice means.",
    "Joins a call for the harder items: par value, incorporator, fiscal year, vesting, tax."
   ],
   "clinic": [
-   "Follow the question protocol: research, analyze, form a recommendation, talk to your partner, then bring your analysis to the supervising attorney.",
+   "Follow the question protocol: research, analyze, form a recommendation, talk to your clinic partner, then bring your analysis to the supervising attorney.",
    "Send the supervising attorney the draft questionnaire with an internal executive summary: what you have, what is outstanding, filings and fees, open items for the call.",
-   "Partner reviews the questionnaire before the attorney sees it. Send to the client only after attorney approval.",
+   "Your clinic partner reviews the questionnaire before the attorney sees it. Send to the client only after attorney approval.",
    "Raise the matter at the weekly case review and at grand rounds."
   ],
   "matter": [
    "<strong>Vote.</strong> Acme's operating agreement requires unanimous consent for a conversion. The statutory default is a majority of votes cast by members entitled to vote, unless the agreement says otherwise. <span class=\"b v\">Verified</span>",
    "<strong>Ownership.</strong> Units are current at 500 / 300 / 200. If they were stale, fix them first with a separate member consent, then convert pro rata. <span class=\"b f\">Clinic file</span>",
+   "<strong>Directors.</strong> Owners hold the shares. Directors oversee the company. Delaware asks for at least one director, who must be a person and does not have to own shares, and the bylaws can set the number. <span class=\"b v\">Verified</span> More seats mean more voices but slower decisions, and an even number can tie. Who sits on the board is the client's decision, so explain the choice and then ask. <span class=\"b i\">Inferred</span>",
    "<strong>Third parties.</strong> Read assignment, consent and equity clauses in loans, leases and the draft license. By statute a conversion is not a transfer, but a contract can say otherwise. <span class=\"b i\">Inferred</span>",
    "<strong>Route.</strong> A conversion keeps one entity and turns units into stock. A domestication only changes the state. Merger and asset contribution are for states without a conversion statute. Pennsylvania and Delaware both allow conversion. <span class=\"b v\">Verified</span>"
   ],
   "commsLead": "Keep the client email short and invite a call. Clients do not return long written Q and As.",
-  "comms": "<div class=\"mail\"><dl><dt>To</dt><dd>Members A, B and C</dd><dt>Cc</dt><dd>Clinic file inbox; clinic contact inbox</dd><dt>Subject</dt><dd class=\"m-subj\"><span data-subj>Clinic: Acme, LLC, Delaware Formation Questions for Your Review</span><button type=\"button\" class=\"copy\" data-copy=\"subj\" aria-label=\"Copy the subject line\">[icon:copy]<span>Copy</span></button></dd></dl><div class=\"m-bar\"><small>Message</small><button type=\"button\" class=\"copy\" data-copy=\"body\" aria-label=\"Copy body of the email\">[icon:copy]<span>Copy body</span></button></div><div class=\"m-body\"><p>Attached is a one-page list of seven questions about the new corporation. Short answers are fine. Once you return it, I would like to set up a call to work through a few items that are easier to discuss than to write out.</p><p>One note on timing: please hold off on signing the technology license. Our recommendation is to complete the conversion first and sign the license afterward in the corporation's name. I will explain why on the call.</p></div></div>",
+  "comms": "<div class=\"mail\"><dl><dt>To</dt><dd>Members A, B and C</dd><dt>Cc</dt><dd>Clinic file inbox; clinic contact inbox</dd><dt>Subject</dt><dd class=\"m-subj\"><span data-subj>Clinic: Acme, LLC, Delaware Formation Questions for Your Review</span><button type=\"button\" class=\"copy\" data-copy=\"subj\" aria-label=\"Copy the subject line\">[icon:copy]<span>Copy</span></button></dd></dl><div class=\"m-bar\"><small>Message</small><button type=\"button\" class=\"copy\" data-copy=\"body\" aria-label=\"Copy body of the email\">[icon:copy]<span>Copy body</span></button></div><div class=\"m-body\"><p>Attached is a one-page list of seven questions about the corporation. Short answers are fine. Once you return it, I would like to set up a call to work through a few items that are easier to discuss than to write out.</p><p>Question 2 needs a talk among yourselves first: who should the directors be? You keep your shares either way. The board makes the big decisions, and the owners vote on who the directors are. Do you want every owner on it, or a smaller group you choose? More directors mean more voices but slower decisions, and an even number can tie. This is your decision, and we can go over it on the call.</p><p>One note on timing: please hold off on signing the technology license. Our recommendation is to complete the conversion first and sign the license afterward in the corporation's name. I will explain why on the call.</p></div></div>",
   "pack": [
    [
     "Formation questionnaire",
@@ -119,7 +159,87 @@
    ]
   ],
   "hazard": "Promising a timeline before reading the license. Its assignment and equity terms can dictate the order of everything that follows.",
-  "auth": "<span class=\"mono\">15 Pa.C.S. §§ 325(c), 351(a)(3), 353(a)(1), 356(a)</span>; <span class=\"mono\">8 Del. C. § 265(a)-(b), (f)</span> <span class=\"b v\">Verified</span>"
+  "auth": "<span class=\"mono\">15 Pa.C.S. §§ 325(c), 351(a)(3), 353(a)(1), 356(a)</span>; <span class=\"mono\">8 Del. C. § 265(a)-(b), (f)</span>; <span class=\"mono\">§§ 141(b), 211(b)</span> <span class=\"b v\">Verified</span> · <span class=\"mono\">Pa. R.P.C. 1.2(a), 1.4(b)</span> <span class=\"b i\">Inferred</span>",
+  "slip": {
+   "line": "Our recommendation is to complete the conversion first and sign the license afterward in the corporation's name.",
+   "wrong": "Our recommendation is to sign the license now in the LLC's name and convert afterward.",
+   "why": "The line before it says to hold off on signing. Acme converts first, then signs the license in the corporation's name."
+  },
+  "talk": {
+   "title": "Let the client decide",
+   "intro": "The questionnaire asks who the directors will be. You are on the call. Pick what you say.",
+   "steps": [
+    {
+     "says": "Member A: Who are our directors supposed to be? You have done this before, so just put down whatever is normal.",
+     "options": [
+      {
+       "text": "I'll put all of you on the board. Speak up if you disagree.",
+       "next": "Supervising attorney: Silence is not a decision. Who runs the company is the client's choice, and they can't make it until you explain it."
+      },
+      {
+       "text": "That one is yours to decide. Owners hold the shares, and directors oversee the company. More directors mean more voices but slower decisions, and an even number can tie. Who do you want?",
+       "right": true,
+       "next": "Member A: That helps. I thought owners and directors were the same thing."
+      },
+      {
+       "text": "Go with a small board. It decides faster.",
+       "next": "Your clinic partner: Speed is one side of it. They never heard the other side, so it is your choice and not theirs."
+      }
+     ]
+    },
+    {
+     "says": "Member B: If I am not a director, do I lose my say?",
+     "options": [
+      {
+       "text": "Yes. Only the directors decide anything.",
+       "next": "Supervising attorney: Owners elect the directors, and they vote on the biggest changes, such as most mergers. Member B needs to know that before choosing."
+      },
+      {
+       "text": "No. Nothing changes for you.",
+       "next": "Your clinic partner: Some things do change. The board usually picks the officers, and the owners can ask it to approve share sales too."
+      },
+      {
+       "text": "You keep your shares and your vote on who the directors are. Between those votes, the directors oversee the company.",
+       "right": true,
+       "next": "Member B: So it is a real choice. We will talk it over tonight."
+      }
+     ]
+    },
+    {
+     "says": "Member A: We talked it over. All three of us want to be directors, and three votes won't split evenly.",
+     "options": [
+      {
+       "text": "I'll write down your choice, note that we talked it through, and use the same names in every document.",
+       "right": true,
+       "next": "Member A: Thank you for asking us first. We would have signed whatever you put there."
+      },
+      {
+       "text": "Are you sure? A smaller board might be safer.",
+       "next": "Supervising attorney: You explained it, they understood it, and they decided. Put their choice in the documents."
+      },
+      {
+       "text": "Let's leave it open until the board signs its consent at stop 11.",
+       "next": "Your clinic partner: The plan names the directors at stop 5, and the members approve them when they sign. We need the names now."
+      }
+     ]
+    }
+   ]
+  },
+  "later": {
+   "at": 5,
+   "good": "Member A: You would not guess at a date before you read the license. Now I know I can plan around what you tell me.",
+   "miss": "Member A: Your first answer on timing did not hold up. When you give me a date now, I need it to stick."
+  },
+  "mail": {
+   "to": "Members A, B and C",
+   "cc": "Clinic file inbox; clinic contact inbox",
+   "subject": "Clinic: Acme, LLC, Delaware Formation Questions for Your Review",
+   "body": [
+    "Attached is a one-page list of seven questions about the corporation. Short answers are fine. Once you return it, I would like to set up a call to work through a few items that are easier to discuss than to write out.",
+    "Question 2 needs a talk among yourselves first: who should the directors be? You keep your shares either way. The board makes the big decisions, and the owners vote on who the directors are. Do you want every owner on it, or a smaller group you choose? More directors mean more voices but slower decisions, and an even number can tie. This is your decision, and we can go over it on the call.",
+    "One note on timing: please hold off on signing the technology license. Our recommendation is to complete the conversion first and sign the license afterward in the corporation's name. I will explain why on the call."
+   ]
+  }
  },
  {
   "n": 4,
@@ -160,7 +280,93 @@
    ]
   ],
   "hazard": "Agent engaged under the LLC's name. The agent serves the corporation, so the sign-up should use the corporate name.",
-  "auth": "<span class=\"mono\">15 Pa.C.S. § 411(f)</span> <span class=\"b v\">Verified</span> · <span class=\"mono\">8 Del. C. § 102(a)(2)</span> <span class=\"b i\">Inferred</span>"
+  "auth": "<span class=\"mono\">15 Pa.C.S. § 411(f)</span> <span class=\"b v\">Verified</span> · <span class=\"mono\">8 Del. C. § 102(a)(2)</span> <span class=\"b i\">Inferred</span>",
+  "slip": {
+   "line": "3. Sign up under the name \"Acme, Corp.\"",
+   "wrong": "3. Sign up under the name \"Acme, LLC.\"",
+   "why": "The agent will serve the corporation, so the sign-up uses the corporate name."
+  },
+  "sort": {
+   "title": "Whose job is it?",
+   "intro": "These have to be settled before the charter is final. Put each job with the person who does it.",
+   "bins": [
+    "The client",
+    "You"
+   ],
+   "items": [
+    {
+     "text": "Pick a Delaware registered agent and sign up",
+     "bin": "The client",
+     "why": "The client chooses the agent and signs up under the corporate name."
+    },
+    {
+     "text": "Look Acme up on Pennsylvania's business search",
+     "bin": "You",
+     "why": "You check that it is active, current on its annual reports, and matches the operating agreement."
+    },
+    {
+     "text": "Talk to an accountant about the tax side",
+     "bin": "The client",
+     "why": "Tax advice is outside the clinic's scope, so the client gets it from an accountant."
+    },
+    {
+     "text": "Check that \"Acme, Corp.\" is free in both states",
+     "bin": "You",
+     "why": "You check Delaware, and Pennsylvania too, since the corporation registers back in."
+    },
+    {
+     "text": "Send the agent's exact legal name and Delaware address",
+     "bin": "The client",
+     "why": "The charter must name the agent, so you can't finish it without this."
+    },
+    {
+     "text": "Put in writing that tax advice is outside our scope",
+     "bin": "You",
+     "why": "You tell the client in writing, and tell them to consult a tax advisor."
+    }
+   ]
+  },
+  "redline": {
+   "doc": "Registered agent sign-up",
+   "heading": "Who the agent will serve.",
+   "versions": [
+    {
+     "answer": 1,
+     "label": "As sent, under the LLC",
+     "text": "The agent will serve as registered agent in Delaware for ==Acme, LLC==, a Pennsylvania limited liability company.",
+     "gap": "The company that needs a Delaware agent is not named here",
+     "mean": "A Delaware charter names the corporation's own registered agent. This sign-up covers the LLC instead."
+    },
+    {
+     "answer": 2,
+     "label": "As sent, under a person",
+     "text": "The agent will serve as registered agent in Delaware for ==Member A==, an individual.",
+     "gap": "The company that needs a Delaware agent is not named here",
+     "mean": "A person can be the agent's contact. The agent itself has to serve the company named in the charter."
+    },
+    {
+     "answer": 3,
+     "label": "Corrected sign-up",
+     "text": "The agent will serve as registered agent in Delaware for [-Acme, LLC, a Pennsylvania limited liability company-] [+==Acme, Corp.==, the Delaware corporation that Acme, LLC will become+]. The contact is Member A.",
+     "mean": "Acme, LLC hasn't converted yet, and the sign-up says so. The name already matches the charter."
+    }
+   ]
+  },
+  "later": {
+   "at": 6,
+   "good": "Your clinic partner: The registered agent signed on under Acme, Corp., so its details can go straight into the charter.",
+   "miss": "Your clinic partner: The registered agent's sign-up took more than one try. Check its exact name and address before they go into the charter."
+  },
+  "mail": {
+   "to": "Member A",
+   "cc": "Clinic file inbox; clinic contact inbox",
+   "subject": "[ACTION REQUIRED] Clinic: Acme, LLC, Delaware Registered Agent Request",
+   "body": [
+    "Delaware requires every corporation to name a registered agent with a physical address in the state. We cannot finalize the Certificate of Incorporation or the filings until you have chosen one.",
+    "1. Review Delaware's list of registered agents. 2. Pick a provider; most charge a flat annual fee. 3. Sign up under the name \"Acme, Corp.\" 4. Send me the agent's exact legal name and Delaware address.",
+    "This is separate from Acme's Pennsylvania address, which already serves as its registered office here. No action is needed there."
+   ]
+  }
  },
  {
   "n": 5,
@@ -172,9 +378,13 @@
    "Confirms the conversion table: who gets how many shares.",
    "Confirms directors and officers. Member A will hold every office, at the members' request."
   ],
+  "tool": [
+   "units",
+   "vest"
+  ],
   "clinic": [
    "Start from the clinic's conversion template, not a blank page.",
-   "Name the file by status: DRAFT V1, then PENDING ATTY APPROVAL once partner review is done.",
+   "Name the file by status: DRAFT V1, then PENDING ATTY APPROVAL once clinic partner review is done.",
    "Record drafting time in Case System the day you do it."
   ],
   "matter": [
@@ -185,10 +395,6 @@
   ],
   "commsLead": "No client email yet beyond the weekly update. The plan goes to the client only after the review chain at stop 7.",
   "comms": "<div class=\"mail\"><dl><dt>To</dt><dd>Members A, B and C</dd><dt>Cc</dt><dd>Clinic file inbox; clinic contact inbox</dd><dt>Subject</dt><dd class=\"m-subj\"><span data-subj>Clinic: Acme, LLC, Weekly Status Update</span><button type=\"button\" class=\"copy\" data-copy=\"subj\" aria-label=\"Copy the subject line\">[icon:copy]<span>Copy</span></button></dd></dl><div class=\"m-bar\"><small>Message</small><button type=\"button\" class=\"copy\" data-copy=\"body\" aria-label=\"Copy body of the email\">[icon:copy]<span>Copy body</span></button></div><div class=\"m-body\"><p>This week we are drafting the Plan of Conversion and the corporation's charter and bylaws. Nothing is needed from you right now. Once the drafts clear internal review, we will send them to you with signing instructions.</p></div></div>",
-  "tool": [
-   "units",
-   "vest"
-  ],
   "pack": [
    [
     "Plan of Conversion",
@@ -200,7 +406,25 @@
    ]
   ],
   "hazard": "Fractions. If units do not divide evenly into the share count, agree the rounding with every member and write final whole numbers into the plan.",
-  "auth": "<span class=\"mono\">15 Pa.C.S. § 352(a), (c)</span>; <span class=\"mono\">8 Del. C. § 265(j), (k), (l)</span> <span class=\"b v\">Verified</span>"
+  "auth": "<span class=\"mono\">15 Pa.C.S. § 352(a), (c)</span>; <span class=\"mono\">8 Del. C. § 265(j), (k), (l)</span> <span class=\"b v\">Verified</span>",
+  "slip": {
+   "line": "Once the drafts clear internal review, we will send them to you with signing instructions.",
+   "wrong": "The first drafts are attached, so you can start signing while we finish our review.",
+   "why": "Nothing goes to the client until your clinic partner and the supervising attorney have both reviewed it."
+  },
+  "later": {
+   "at": 12,
+   "good": "Member B: My stock certificate shows the share number we all agreed on. No surprises.",
+   "miss": "Member B: I checked my stock certificate against the plan twice. The rounding took a few tries, so I wanted to be sure."
+  },
+  "mail": {
+   "to": "Members A, B and C",
+   "cc": "Clinic file inbox; clinic contact inbox",
+   "subject": "Clinic: Acme, LLC, Weekly Status Update",
+   "body": [
+    "This week we are drafting the Plan of Conversion and the corporation's charter and bylaws. Nothing is needed from you right now. Once the drafts clear internal review, we will send them to you with signing instructions."
+   ]
+  }
  },
  {
   "n": 6,
@@ -210,20 +434,22 @@
   "lede": "The operating agreement is replaced by two documents. The Certificate of Incorporation is public and filed in Delaware. The bylaws are private, attached to the plan, and never filed.",
   "client": [
    "Decides how much room to leave for investors. Acme chooses 10,000,000 authorized shares.",
-   "Confirms the incorporator (Member A) and a calendar fiscal year."
+   "Confirms the incorporator (Member A) and a calendar fiscal year.",
+   "Chooses the rules on selling shares, after you explain what each one does."
   ],
   "tool": [
    "stock"
   ],
   "clinic": [
    "Draft the stockholders' agreement and the organizational board consent now, even though they are signed later. The attorney reviews the whole packet together.",
+   "The engagement letter says the clinic represents the company, not each owner. Limits on selling shares can help one owner and hurt another. Say that before they choose, and tell them they can ask their own lawyer.",
    "Keep the internal tracker current: what is drafted, what is waiting, who owes what."
   ],
   "matter": [
    "<strong>Charter.</strong> Name, Delaware registered agent, general purpose, authorized shares by class and par value, blank-check preferred, exculpation no wider than § 102(b)(7) allows, incorporator. <span class=\"b f\">Clinic file</span>",
    "<strong>Acme's stock.</strong> 10,000,000 shares at $0.0001 par: 7,000,000 common and 3,000,000 blank-check preferred. Only 1,000,000 common are issued at conversion. Authorized is the ceiling. Issued is what people own.",
    "<strong>Bylaws.</strong> Meetings, board, officers, certificates, indemnification. Say who may sign stock certificates, because Delaware requires two authorized officers. <span class=\"b v\">Verified</span>",
-   "<strong>Stockholders' agreement.</strong> Short form: board consent to transfers, drag-along, tag-along, blank joinder. <span class=\"b f\">Clinic file</span>"
+   "<strong>Stockholders' agreement.</strong> Short form: board consent to transfers, drag-along, tag-along, blank joinder. <span class=\"b f\">Clinic file</span> These rules decide who can join the owners and how easily anyone can leave, so the owners choose them after you explain. <span class=\"b i\">Inferred</span>"
   ],
   "commsLead": "Warn the client early about the Delaware franchise tax notice so it does not alarm them later.",
   "comms": "<div class=\"mail\"><dl><dt>To</dt><dd>Member A</dd><dt>Cc</dt><dd>Clinic file inbox; clinic contact inbox</dd><dt>Subject</dt><dd class=\"m-subj\"><span data-subj>Clinic: Acme, LLC, A Note on Authorized Shares and Delaware Franchise Tax</span><button type=\"button\" class=\"copy\" data-copy=\"subj\" aria-label=\"Copy the subject line\">[icon:copy]<span>Copy</span></button></dd></dl><div class=\"m-bar\"><small>Message</small><button type=\"button\" class=\"copy\" data-copy=\"body\" aria-label=\"Copy body of the email\">[icon:copy]<span>Copy body</span></button></div><div class=\"m-body\"><p>With 10,000,000 authorized shares, Delaware's default calculation will show a very large franchise tax on the first notice. A second method, based on assets and issued shares, usually brings a small company to the $400 minimum. This is a known quirk. Please do not pay the default figure without checking the alternative with your accountant.</p></div></div>",
@@ -250,19 +476,160 @@
    ]
   ],
   "hazard": "Exculpation written too broadly. Officer exculpation cannot cover claims by or in the right of the corporation. The matter's first draft needed the carve-out added. <span class=\"b f\">Clinic file</span>",
-  "auth": "<span class=\"mono\">8 Del. C. § 158</span> and franchise tax methods <span class=\"b v\">Verified</span> · <span class=\"mono\">8 Del. C. § 102(b)(7)</span> <span class=\"b i\">Inferred</span>"
+  "auth": "<span class=\"mono\">8 Del. C. §§ 151(g), 158, 202</span> and franchise tax methods, <span class=\"mono\">17 CFR § 230.144</span> on resale <span class=\"b v\">Verified</span> · <span class=\"mono\">8 Del. C. § 102(b)(7)</span> <span class=\"b i\">Inferred</span>",
+  "slip": {
+   "line": "Please do not pay the default figure without checking the alternative with your accountant.",
+   "wrong": "Please pay the default figure as soon as the notice arrives.",
+   "why": "The first notice shows the default method, which gives a very large number. The second method usually brings a small company to the $400 minimum."
+  },
+  "talk": {
+   "title": "Who can sell shares, and when?",
+   "intro": "The stockholders' agreement will say when an owner can sell. You are on the call. Pick what you say.",
+   "steps": [
+    {
+     "says": "Member A: What happens if one of us wants to sell our shares? Just put in the usual rule.",
+     "options": [
+      {
+       "text": "I'll use our template. The board has to approve every sale.",
+       "next": "Supervising attorney: A template is a place to start, not the client's answer. They need to hear the other ways to do it before they pick one."
+      },
+      {
+       "text": "Leave it out. You all trust each other.",
+       "next": "Your clinic partner: Then any of them could sell to a stranger, and the rest would have no say. They may want that, but they should hear it first."
+      },
+      {
+       "text": "There are a few ways to do it. The board can approve each sale, the owners can approve it, or the other owners can get the first chance to buy. You can also set no limit. How much say do you want over who joins you?",
+       "right": true,
+       "next": "Member A: I didn't know we had a choice. We want some say over who comes in."
+      }
+     ]
+    },
+    {
+     "says": "Member B: If the board approves each sale, could it stop me from selling?",
+     "options": [
+      {
+       "text": "Yes. The board is the directors you chose, and they could say no. That protects the group, and it makes it harder for any one of you to leave. Does that trade work for you?",
+       "right": true,
+       "next": "Member B: I can live with that. I would want the same say if someone else were selling."
+      },
+      {
+       "text": "No. It is only a formality.",
+       "next": "Supervising attorney: It is a real limit. If the board says no, the sale does not go ahead, and Member B needs to know that before agreeing to it."
+      },
+      {
+       "text": "Don't worry. They would never say no to you.",
+       "next": "Your clinic partner: We can't promise what the board will do. Explain how the rule works, and let Member B weigh it."
+      }
+     ]
+    },
+    {
+     "says": "Member A: What are drag-along and tag-along? I saw them in the draft.",
+     "options": [
+      {
+       "text": "They are standard, so I left them in.",
+       "next": "Supervising attorney: Common is not the same as chosen. Say what each one would do to these owners, and then ask."
+      },
+      {
+       "text": "Drag-along means that if the owners with enough shares agree to sell the company, everyone has to sell. Tag-along means that if one owner sells to an outsider, the others can join the sale on the same terms. You can have both, one or neither. What do you want?",
+       "right": true,
+       "next": "Member A: We talked it over. We want board approval for any sale, and both of those. Please write it down that way."
+      },
+      {
+       "text": "You won't need to think about those until someone sells.",
+       "next": "Your clinic partner: By then it is too late to choose. The rules only help if the owners agree on them first."
+      }
+     ]
+    }
+   ]
+  },
+  "redline": {
+   "doc": "Certificate of Incorporation of Acme, Corp.",
+   "heading": "Article VI. Limitation of liability.",
+   "versions": [
+    {
+     "answer": 1,
+     "label": "Draft V1, left as it was",
+     "text": "No director or ==officer== of the Corporation shall be personally liable to the Corporation or its stockholders for monetary damages for breach of fiduciary duty, except for (1) a breach of the duty of loyalty; (2) acts or omissions not in good faith, or that involve intentional misconduct or a knowing violation of law; (3) a director's liability under Section 174; and (4) any transaction that brought that person an improper personal benefit. In this Article, \"officer\" has the meaning given in Section 102(b)(7) of the Delaware General Corporation Law.",
+     "gap": "Nothing here about claims by or in the right of the Corporation",
+     "mean": "A claim \"by or in the right of the corporation\" is one the company brings itself, or a stockholder brings on its behalf. Section 102(b)(7) does not let a charter protect officers from those."
+    },
+    {
+     "answer": 2,
+     "label": "Draft V2, with the carve-out",
+     "text": "No director or ==officer== of the Corporation shall be personally liable to the Corporation or its stockholders for monetary damages for breach of fiduciary duty, except for (1) a breach of the duty of loyalty; (2) acts or omissions not in good faith, or that involve intentional misconduct or a knowing violation of law; (3) a director's liability under Section 174; (4) any transaction that brought that person an improper personal benefit[+; and (5) as to an officer, ==any action by or in the right of the Corporation==+]. In this Article, \"officer\" has the meaning given in Section 102(b)(7) of the Delaware General Corporation Law.",
+     "mean": "A claim \"by or in the right of the corporation\" is one the company brings itself, or a stockholder brings on its behalf. Item (5) keeps the officer clause inside Section 102(b)(7). The last sentence limits \"officer\" to the people the statute covers. A president or treasurer is on that list. A secretary isn't, by that title alone."
+    },
+    {
+     "answer": 3,
+     "label": "Draft V2, your change",
+     "text": "No [-director or-] ==officer== of the Corporation shall be personally liable to the Corporation or its stockholders for monetary damages for breach of fiduciary duty, except for (1) a breach of the duty of loyalty; (2) acts or omissions not in good faith, or that involve intentional misconduct or a knowing violation of law; [-(3) a director's liability under Section 174;-] and (4) any transaction that brought that person an improper personal benefit. In this Article, \"officer\" has the meaning given in Section 102(b)(7) of the Delaware General Corporation Law.",
+     "gap": "Nothing here about claims by or in the right of the Corporation",
+     "mean": "Two problems now. Directors lost protection Section 102(b)(7) allows them, and nothing was added about claims by or in the right of the corporation."
+    }
+   ]
+  },
+  "ahead": {
+   "from": "February",
+   "to": "August",
+   "scenes": [
+    {
+     "answer": 1,
+     "title": "The charter promised too much",
+     "lines": [
+      "Member C: I am suing on the company's behalf over a contract Member A signed as President.",
+      "Member A: I thought the charter protected me from this.",
+      "Supervising attorney: Not from a claim in the company's right. The clause promised something the statute never allowed."
+     ],
+     "cost": "What it cost: a client caught off guard by a claim the charter could never block. Fixing the clause takes board approval, a stockholder vote and another Delaware filing, and it won't change this lawsuit."
+    },
+    {
+     "answer": 2,
+     "title": "The client saw it coming",
+     "lines": [
+      "Member C: I am suing on the company's behalf over a contract Member A signed as President.",
+      "Member A: You told me the charter can't cover this kind of claim. I was ready for it.",
+      "Supervising attorney: The clause says exactly that. Nothing in the charter has to change."
+     ],
+     "cost": "What it saved: the lawsuit still came, but the client knew where the protection stopped and the charter stands as filed."
+    },
+    {
+     "answer": 3,
+     "title": "A new director hesitates",
+     "lines": [
+      "Member B: The person we want on the board read our charter. She asked why directors have no protection.",
+      "Member A: We never asked for that to come out.",
+      "Supervising attorney: The statute allows it for directors. Putting it back takes an amendment, and it covers only what directors do after that. The officer gap is still open."
+     ],
+     "cost": "What it cost: a board seat still empty, and a charter amendment with board approval, a stockholder vote and another Delaware filing."
+    }
+   ],
+   "label": "Six months later"
+  },
+  "later": {
+   "at": 7,
+   "good": "Supervising attorney: Your officer clause had the carve-out on the first try. The rest of the packet should be as careful as that page.",
+   "miss": "Supervising attorney: The officer clause took more than one try. I will be reading that page first when the packet reaches me."
+  },
+  "mail": {
+   "to": "Member A",
+   "cc": "Clinic file inbox; clinic contact inbox",
+   "subject": "Clinic: Acme, LLC, A Note on Authorized Shares and Delaware Franchise Tax",
+   "body": [
+    "With 10,000,000 authorized shares, Delaware's default calculation will show a very large franchise tax on the first notice. A second method, based on assets and issued shares, usually brings a small company to the $400 minimum. This is a known quirk. Please do not pay the default figure without checking the alternative with your accountant."
+   ]
+  }
  },
  {
   "n": 7,
   "label": "Review",
-  "title": "Partner review, then attorney review",
+  "title": "Clinic partner review, then attorney review",
   "when": "Late February to early March · weeks 7 to 9",
   "lede": "This stop is pure clinic procedure and it is where most of the calendar time goes. Nothing reaches the client until both reviews are done.",
   "client": [
    "Waits. Receives weekly updates saying the packet is in review."
   ],
   "clinic": [
-   "<strong>Partner first.</strong> Your partner reviews every substantive draft as another associate would: accuracy, internal consistency, fit with the client's goals. Not a rewrite, but they raise anything that looks wrong.",
+   "<strong>Clinic partner first.</strong> Your clinic partner reviews every substantive draft as another associate would: accuracy, internal consistency, fit with the client's goals. Not a rewrite, but they raise anything that looks wrong.",
    "<strong>Then the attorney.</strong> Send the whole packet with a cover email that lists each document, explains your drafting choices, and flags the points where you most want a second view.",
    "Be ready to explain your reasoning. Bring a recommendation, not \"what should we do?\"",
    "Each kick-back becomes the next DRAFT V[n]. When approved, rename to COMPLETED ATTY APPROVED.",
@@ -274,7 +641,7 @@
    "Recheck filing fees against the live schedules and tell the attorney the total."
   ],
   "commsLead": "The internal cover email matters as much as any client email. Model: list, explain, flag.",
-  "comms": "<div class=\"mail\"><dl><dt>To</dt><dd>Supervising attorney</dd><dt>Cc</dt><dd>Partner</dd><dt>Subject</dt><dd class=\"m-subj\"><span data-subj>Acme: Conversion Packet for Your Review and Approval</span><button type=\"button\" class=\"copy\" data-copy=\"subj\" aria-label=\"Copy the subject line\">[icon:copy]<span>Copy</span></button></dd></dl><div class=\"m-bar\"><small>Message</small><button type=\"button\" class=\"copy\" data-copy=\"body\" aria-label=\"Copy body of the email\">[icon:copy]<span>Copy body</span></button></div><div class=\"m-body\"><p>Attached: Plan of Conversion with exhibits, Certificate of Incorporation, Certificate of Conversion, Bylaws, Stockholders' Agreement, Organizational Consent, stock certificates, and the Pennsylvania field maps. My partner has reviewed each.</p><p>Summary: 1,000 units convert into 1,000,000 shares at 500,000 / 300,000 / 200,000. 10,000,000 authorized. Three directors, Member A in all officer roles. State filing fees come to about $631.</p><p>How I handled open items: [exhibits, the § 265(c)(4) statement, exculpation, who signs certificates, EIN timing, franchise tax]. The point I would most value your view on: [one issue].</p></div></div>",
+  "comms": "<div class=\"mail\"><dl><dt>To</dt><dd>Supervising attorney</dd><dt>Cc</dt><dd>Clinic partner</dd><dt>Subject</dt><dd class=\"m-subj\"><span data-subj>Acme: Conversion Packet for Your Review and Approval</span><button type=\"button\" class=\"copy\" data-copy=\"subj\" aria-label=\"Copy the subject line\">[icon:copy]<span>Copy</span></button></dd></dl><div class=\"m-bar\"><small>Message</small><button type=\"button\" class=\"copy\" data-copy=\"body\" aria-label=\"Copy body of the email\">[icon:copy]<span>Copy body</span></button></div><div class=\"m-body\"><p>Attached: Plan of Conversion with exhibits, Certificate of Incorporation, Certificate of Conversion, Bylaws, Stockholders' Agreement, Organizational Consent, stock certificates, and the Pennsylvania field maps. My clinic partner has reviewed each.</p><p>Summary: 1,000 units convert into 1,000,000 shares at 500,000 / 300,000 / 200,000. 10,000,000 authorized. Three directors, Member A in all officer roles. State filing fees come to about $631.</p><p>How I handled open items: [exhibits, the § 265(c)(4) statement, exculpation, who signs certificates, EIN timing, franchise tax]. The point I would most value your view on: [one issue].</p></div></div>",
   "pack": [
    [
     "Entire packet",
@@ -289,20 +656,126 @@
     "Verified against live schedules"
    ]
   ],
-  "hazard": "Sending the attorney a draft your partner has not read. The supervising attorney's role is final review, not catching what partner review should have caught.",
-  "auth": "Partner document review and question protocol: clinic syllabus. Status labels: matter file convention. <span class=\"b f\">Clinic file</span> · <span class=\"mono\">8 Del. C. § 265(c)(4)</span> <span class=\"b v\">Verified</span>"
+  "hazard": "Sending the attorney a draft your clinic partner has not read. The supervising attorney's role is final review, not catching what clinic partner review should have caught.",
+  "auth": "Clinic partner document review and question protocol: clinic syllabus. Status labels: matter file convention. <span class=\"b f\">Clinic file</span> · <span class=\"mono\">8 Del. C. § 265(c)(4)</span> <span class=\"b v\">Verified</span>",
+  "slip": {
+   "line": "Summary: 1,000 units convert into 1,000,000 shares at 500,000 / 300,000 / 200,000.",
+   "wrong": "Summary: 1,000 units convert into 1,000,000 shares at 500,000 / 300,000 / 300,000.",
+   "why": "Those three amounts add up to 1,100,000. Member C has 200 of the 1,000 units, so the last number is 200,000."
+  },
+  "check": {
+   "title": "Cross-check the packet",
+   "intro": "Three facts here do not match the rest of the packet. Find all three before the attorney does.",
+   "papers": [
+    {
+     "name": "Plan of Conversion",
+     "lines": [
+      {
+       "label": "New name",
+       "value": "Acme, Corp."
+      },
+      {
+       "label": "Takes effect",
+       "value": "{EFF}"
+      },
+      {
+       "label": "Shares",
+       "value": "500,000 / 300,000 / 200,000"
+      },
+      {
+       "label": "President",
+       "value": "Member A"
+      }
+     ]
+    },
+    {
+     "name": "Certificate of Incorporation",
+     "lines": [
+      {
+       "label": "Name",
+       "value": "Acme Corporation",
+       "why": "The other papers say \"Acme, Corp.\" The name has to match exactly, comma and period included."
+      },
+      {
+       "label": "Authorized shares",
+       "value": "10,000,000"
+      },
+      {
+       "label": "Incorporator",
+       "value": "Member A"
+      }
+     ]
+    },
+    {
+     "name": "Certificate of Conversion",
+     "lines": [
+      {
+       "label": "New name",
+       "value": "Acme, Corp."
+      },
+      {
+       "label": "Takes effect",
+       "value": "{SIGN}",
+       "why": "{SIGN} is the signing date. The plan says the conversion takes effect {EFF}."
+      },
+      {
+       "label": "Signed by",
+       "value": "Member A"
+      }
+     ]
+    },
+    {
+     "name": "Stock certificates",
+     "lines": [
+      {
+       "label": "Dated",
+       "value": "{EFF}"
+      },
+      {
+       "label": "C-1, Member A",
+       "value": "500,000"
+      },
+      {
+       "label": "C-2, Member B",
+       "value": "300,000"
+      },
+      {
+       "label": "C-3, Member C",
+       "value": "250,000",
+       "why": "The plan gives Member C 200,000. With 250,000 the three certificates pass the 1,000,000 shares being issued."
+      }
+     ]
+    }
+   ]
+  },
+  "later": {
+   "at": 8,
+   "good": "Supervising attorney: Your clinic partner's review caught the small things before I saw them. That is how a packet should reach me.",
+   "miss": "Supervising attorney: This packet nearly skipped clinic partner review, so I read every page twice. Next time, start with your clinic partner."
+  },
+  "mail": {
+   "to": "Supervising attorney",
+   "cc": "Clinic partner",
+   "subject": "Acme: Conversion Packet for Your Review and Approval",
+   "body": [
+    "Attached: Plan of Conversion with exhibits, Certificate of Incorporation, Certificate of Conversion, Bylaws, Stockholders' Agreement, Organizational Consent, stock certificates, and the Pennsylvania field maps. My clinic partner has reviewed each.",
+    "Summary: 1,000 units convert into 1,000,000 shares at 500,000 / 300,000 / 200,000. 10,000,000 authorized. Three directors, Member A in all officer roles. State filing fees come to about $631.",
+    "How I handled open items: [exhibits, the § 265(c)(4) statement, exculpation, who signs certificates, EIN timing, franchise tax]. The point I would most value your view on: [one issue]."
+   ]
+  }
  },
  {
   "n": 8,
   "label": "Sign",
   "title": "Set the effective date and sign bucket 1",
   "when": "Mar. 15 · signing day",
-  "lede": "Pick an effective date and treat it as the creek on the map. Everything that approves the conversion is dated before it. Everything the corporation does is dated on or after it. This is the hardest thing to explain to a client, so do not explain the process. Send buckets.",
+  "lede": "Agree on an effective date with your client and treat it as the creek on the map. Everything that approves the conversion is dated before it. Everything the corporation does is dated on or after it. This is the hardest thing to explain to a client, so do not explain the process. Send buckets.",
   "client": [
    "Every member signs the unanimous written consent and the plan. Counterparts are fine.",
    "Member A alone signs the Certificate of Conversion (authorized person), the Certificate of Incorporation (incorporator) and the Pennsylvania foreign registration (president).",
    "Uses one signing date on everything and leaves the printed effective date alone."
   ],
+  "tool": "dates",
   "clinic": [
    "Send only attorney-approved documents. Rename to PENDING CLIENT APPROVAL, then COMPLETED CLIENT SIGNED as signatures come back.",
    "Put instructions in two places: the email, and comments on the documents showing where to sign, who signs, where to date, and what date to write. Mark exhibits \"reference copy, do not sign.\"",
@@ -316,7 +789,6 @@
   ],
   "commsLead": "The signing email. Number the documents, say who signs each and in what capacity, and give the date rule in one line.",
   "comms": "<div class=\"mail\"><dl><dt>To</dt><dd>Members A, B and C</dd><dt>Cc</dt><dd>Clinic file inbox; clinic contact inbox</dd><dt>Subject</dt><dd class=\"m-subj\"><span data-subj>[ACTION REQUIRED] Clinic: Acme, LLC, Conversion Documents for Signature</span><button type=\"button\" class=\"copy\" data-copy=\"subj\" aria-label=\"Copy the subject line\">[icon:copy]<span>Copy</span></button></dd></dl><div class=\"m-bar\"><small>Message</small><button type=\"button\" class=\"copy\" data-copy=\"body\" aria-label=\"Copy body of the email\">[icon:copy]<span>Copy body</span></button></div><div class=\"m-body\"><p>The conversion documents are final and ready to sign. I have attached four. Only the first needs all three signatures.</p><p>1. Plan of Conversion: all three of you sign on the signature page. The attachments are for your review and are not signed. 2. Certificate of Incorporation: Member A alone, as Incorporator. 3. Certificate of Conversion: Member A alone, as Authorized Person. 4. Foreign Registration Statement: Member A alone, as President.</p><p>One date on everything: the day you sign. The {EFF} dates already printed in the documents are the date the conversion takes effect. Please leave those as they are. Once everything is back, we will schedule the filing meeting.</p></div></div>",
-  "tool": "dates",
   "pack": [
    [
     "Members' unanimous consent",
@@ -340,7 +812,103 @@
    ]
   ],
   "hazard": "A member signs an exhibit, or changes the printed effective date to the signing date. Both are easy mistakes when the instructions live only in the email, which is why the comments go on the documents themselves.",
-  "auth": "<span class=\"mono\">8 Del. C. §§ 103(d), 265(d), (h)</span>; <span class=\"mono\">15 Pa.C.S. § 355(b)(3), (g)</span> <span class=\"b v\">Verified</span>"
+  "auth": "<span class=\"mono\">8 Del. C. §§ 103(d), 265(d), (h)</span>; <span class=\"mono\">15 Pa.C.S. § 355(b)(3), (g)</span> <span class=\"b v\">Verified</span>",
+  "slip": {
+   "line": "2. Certificate of Incorporation: Member A alone, as Incorporator.",
+   "wrong": "2. Certificate of Incorporation: all three of you, as directors.",
+   "why": "Member A signs it alone, as incorporator. The email already said only the first document needs all three signatures."
+  },
+  "sort": {
+   "title": "Which side of the creek?",
+   "intro": "The effective date is the creek. Put each paper on the side where it is dated.",
+   "bins": [
+    "Before the effective date",
+    "On or after it"
+   ],
+   "items": [
+    {
+     "text": "Members' unanimous consent",
+     "bin": "Before the effective date",
+     "why": "It approves the conversion, so it comes first."
+    },
+    {
+     "text": "Stock certificates",
+     "bin": "On or after it",
+     "why": "Acme can't issue stock until it is a corporation."
+    },
+    {
+     "text": "Certificate of Conversion",
+     "bin": "Before the effective date",
+     "why": "Member A signs it with bucket 1, and it is filed with a future effective date."
+    },
+    {
+     "text": "Organizational board consent",
+     "bin": "On or after it",
+     "why": "The directors act for Acme as a corporation, and that starts on the effective date."
+    },
+    {
+     "text": "Plan of Conversion",
+     "bin": "Before the effective date",
+     "why": "The members approve the plan before the conversion takes effect."
+    },
+    {
+     "text": "Technology license",
+     "bin": "On or after it",
+     "why": "It is signed as Acme, Corp., and Acme is still an LLC until the effective date."
+    },
+    {
+     "text": "Certificate of Incorporation",
+     "bin": "Before the effective date",
+     "why": "Member A signs it as incorporator with bucket 1."
+    },
+    {
+     "text": "Stockholders' agreement",
+     "bin": "On or after it",
+     "why": "There are no stockholders until the conversion takes effect."
+    }
+   ]
+  },
+  "redline": {
+   "doc": "Plan of Conversion of Acme, LLC",
+   "heading": "Effective time.",
+   "versions": [
+    {
+     "answer": 1,
+     "label": "Signed copy, date written over",
+     "text": "The conversion takes effect on [-{EFF}-] [+=={SIGN}==+]. Signed by a member on {SIGN}.",
+     "gap": "This page no longer matches the other documents",
+     "mean": "The two dates do different jobs. One says when a person signed. The other says when Acme, LLC becomes Acme, Corp."
+    },
+    {
+     "answer": 2,
+     "label": "Signed copy, crossed out and initialed",
+     "text": "The conversion takes effect on [-{EFF}-] [+=={SIGN}, initialed==+]. Signed by a member on {SIGN}.",
+     "gap": "This is not the page the supervising attorney approved",
+     "mean": "Initials show who made a change. They don't make it right, and every other document still has the printed date."
+    },
+    {
+     "answer": 3,
+     "label": "Signed copy, as printed",
+     "text": "The conversion takes effect on =={EFF}==. Signed by a member on =={SIGN}==.",
+     "mean": "Each date is in its own place. Once a certificate is filed, moving its future effective date takes another Delaware filing before that date arrives, under Section 103(d)."
+    }
+   ]
+  },
+  "later": {
+   "at": 9,
+   "good": "Your clinic partner: Clean signature pages, with every printed date left alone. Nothing to redo before we file.",
+   "miss": "Your clinic partner: The printed date gave us trouble at signing, so I checked every page again before today's filing."
+  },
+  "mail": {
+   "to": "Members A, B and C",
+   "cc": "Clinic file inbox; clinic contact inbox",
+   "subject": "[ACTION REQUIRED] Clinic: Acme, LLC, Conversion Documents for Signature",
+   "body": [
+    "The conversion documents are final and ready to sign. I have attached four. Only the first needs all three signatures.",
+    "1. Plan of Conversion: all three of you sign on the signature page. The attachments are for your review and are not signed. 2. Certificate of Incorporation: Member A alone, as Incorporator. 3. Certificate of Conversion: Member A alone, as Authorized Person. 4. Foreign Registration Statement: Member A alone, as President.",
+    "One date on everything: the day you sign. The {EFF} dates already printed in the documents are the date the conversion takes effect. Please leave those as they are. Once everything is back, we will schedule the filing meeting."
+   ]
+  }
  },
  {
   "n": 9,
@@ -352,6 +920,7 @@
    "Shares their screen, uploads the two signed certificates through Delaware's Document Upload Service, enters the future effective date, and pays by card.",
    "Asked beforehand: \"how much is this going to cost me?\" Have the answer ready."
   ],
+  "tool": "fees",
   "clinic": [
    "Schedule one meeting for both states. Send the calendar invite with what the client should have open and in hand.",
    "Walk the client through each screen. Read the confirmation page together before submitting.",
@@ -366,7 +935,6 @@
   ],
   "commsLead": "Send the fee breakdown before the meeting, with the schedule attached.",
   "comms": "<div class=\"mail\"><dl><dt>To</dt><dd>Member A</dd><dt>Cc</dt><dd>Clinic file inbox; clinic contact inbox</dd><dt>Subject</dt><dd class=\"m-subj\"><span data-subj>Delaware Filing Fee Breakdown: Acme, Corp.</span><button type=\"button\" class=\"copy\" data-copy=\"subj\" aria-label=\"Copy the subject line\">[icon:copy]<span>Copy</span></button></dd></dl><div class=\"m-bar\"><small>Message</small><button type=\"button\" class=\"copy\" data-copy=\"body\" aria-label=\"Copy body of the email\">[icon:copy]<span>Copy body</span></button></div><div class=\"m-body\"><p>Attached is the Delaware Division of Corporations fee schedule. Based on the current drafts: Certificate of Conversion (1 page) $184. Certificate of Incorporation (3 pages) $127. Delaware total $311. Pennsylvania adds $320, for about $631 in state fees.</p><p>The charter runs $109 for the first page plus $9 for each additional page.</p></div></div>",
-  "tool": "fees",
   "pack": [
    [
     "Certificate of Conversion",
@@ -382,7 +950,58 @@
    ]
   ],
   "hazard": "Filing only one certificate, or with mismatched names. Delaware requires both together, and the corporation's name must match across them exactly.",
-  "auth": "<span class=\"mono\">8 Del. C. § 265(b), (c), (i)</span>; Delaware fee schedule revised Aug. 1, 2026 <span class=\"b v\">Verified</span> · Filing-meeting rule: clinic syllabus <span class=\"b f\">Clinic file</span>"
+  "auth": "<span class=\"mono\">8 Del. C. § 265(b), (c), (i)</span>; Delaware fee schedule revised Aug. 1, 2026 <span class=\"b v\">Verified</span> · Filing-meeting rule: clinic syllabus <span class=\"b f\">Clinic file</span>",
+  "slip": {
+   "line": "Certificate of Incorporation (3 pages) $127.",
+   "wrong": "Certificate of Incorporation (3 pages) $109.",
+   "why": "$109 covers one page. Each added page is $9, so three pages cost $127, and that is what makes the Delaware total $311."
+  },
+  "redline": {
+   "doc": "Delaware filing for Acme",
+   "versions": [
+    {
+     "answer": 1,
+     "label": "Filed today, one certificate",
+     "heading": "Certificate of Conversion, item 3.",
+     "text": "The name of the corporation as set out in its Certificate of Incorporation is ==Acme, Corp.==",
+     "gap": "No Certificate of Incorporation came with this filing",
+     "mean": "This line points to a second document. Section 265(b) has the two filed simultaneously, and here there is nothing for it to point to."
+    },
+    {
+     "answer": 2,
+     "label": "Filed today, one certificate",
+     "heading": "Certificate of Incorporation, item 1.",
+     "text": "The name of the corporation is ==Acme, Corp.==",
+     "gap": "Nothing here mentions Acme, LLC",
+     "mean": "Filed alone, this reads like a brand new company. Nothing connects it to Acme, LLC, its contracts or its debts."
+    },
+    {
+     "answer": 3,
+     "label": "Filed today, both certificates",
+     "heading": "Certificate of Conversion, item 3.",
+     "text": "The name of the corporation as set out in its Certificate of Incorporation is ==Acme, Corp.==",
+     "also": {
+      "heading": "Certificate of Incorporation, item 1.",
+      "text": "The name of the corporation is ==Acme, Corp.=="
+     },
+     "mean": "The first certificate repeats the name in the second, so they have to match exactly, down to the comma and the period."
+    }
+   ]
+  },
+  "later": {
+   "at": 10,
+   "good": "Member A: We filed both Delaware certificates together and checked the name on each. Let's do this one the same way.",
+   "miss": "Member A: Delaware took us a minute to get right. Slow down with me on these screens, please."
+  },
+  "mail": {
+   "to": "Member A",
+   "cc": "Clinic file inbox; clinic contact inbox",
+   "subject": "Delaware Filing Fee Breakdown: Acme, Corp.",
+   "body": [
+    "Attached is the Delaware Division of Corporations fee schedule. Based on the current drafts: Certificate of Conversion (1 page) $184. Certificate of Incorporation (3 pages) $127. Delaware total $311. Pennsylvania adds $320, for about $631 in state fees.",
+    "The charter runs $109 for the first page plus $9 for each additional page."
+   ]
+  }
  },
  {
   "n": 10,
@@ -411,7 +1030,7 @@
    "<strong>Leaving entirely is different.</strong> The form's own note sends a business that will no longer be registered in Pennsylvania to a separate Statement of Conversion (Out) form. Acme is staying. <span class=\"b f\">Clinic file</span>"
   ],
   "commsLead": "Confirm what was filed, the same day, and tell them what comes next and when.",
-  "comms": "<div class=\"mail\"><dl><dt>To</dt><dd>Members A, B and C</dd><dt>Cc</dt><dd>Clinic file inbox; clinic contact inbox</dd><dt>Subject</dt><dd class=\"m-subj\"><span data-subj>Clinic: Acme, Filings Submitted in Delaware and Pennsylvania</span><button type=\"button\" class=\"copy\" data-copy=\"subj\" aria-label=\"Copy the subject line\">[icon:copy]<span>Copy</span></button></dd></dl><div class=\"m-bar\"><small>Message</small><button type=\"button\" class=\"copy\" data-copy=\"body\" aria-label=\"Copy body of the email\">[icon:copy]<span>Copy body</span></button></div><div class=\"m-body\"><p>Today we filed the Certificate of Conversion and Certificate of Incorporation in Delaware and the Statement of Conversion and Foreign Registration Statement in Pennsylvania, each effective {EFF}. I will let you know when the states confirm.</p><p>Please do not sign anything in the name of Acme, Corp. before {EFF}, including the technology license. The corporation does not exist until then.</p></div></div>",
+  "comms": "<div class=\"mail\"><dl><dt>To</dt><dd>Members A, B and C</dd><dt>Cc</dt><dd>Clinic file inbox; clinic contact inbox</dd><dt>Subject</dt><dd class=\"m-subj\"><span data-subj>Clinic: Acme, Filings Submitted in Delaware and Pennsylvania</span><button type=\"button\" class=\"copy\" data-copy=\"subj\" aria-label=\"Copy the subject line\">[icon:copy]<span>Copy</span></button></dd></dl><div class=\"m-bar\"><small>Message</small><button type=\"button\" class=\"copy\" data-copy=\"body\" aria-label=\"Copy body of the email\">[icon:copy]<span>Copy body</span></button></div><div class=\"m-body\"><p>Today we filed the Certificate of Conversion and Certificate of Incorporation in Delaware and the Statement of Conversion and Foreign Registration Statement in Pennsylvania, each effective {EFF}. I will let you know when the states confirm.</p><p>Please do not sign anything in the name of Acme, Corp. before {EFF}, including the technology license. Acme is still an LLC until then.</p></div></div>",
   "pack": [
    [
     "Field map for the online form",
@@ -432,6 +1051,103 @@
   ],
   "hazard": "The name field. The screenshots show the form carrying the old LLC name into the business name boxes. Type the new corporate name, \"Acme, Corp.\", in both. A wrong name here goes on the public record, and the fee is not refunded.",
   "auth": "<span class=\"mono\">15 Pa.C.S. §§ 355, 139(a)(2), 139(d)(1), 411, 412</span>; Pennsylvania fee page <span class=\"b v\">Verified</span>",
+  "slip": {
+   "line": "Acme is still an LLC until then.",
+   "wrong": "Acme is already a corporation, so you can use the new name today.",
+   "why": "Acme is still an LLC until the effective date. Nothing is signed as Acme, Corp. before then."
+  },
+  "sort": {
+   "title": "Where does each paper go?",
+   "intro": "Some papers go to a state. Some are never filed. Send each one to the right place.",
+   "bins": [
+    "Delaware",
+    "Pennsylvania",
+    "Company records"
+   ],
+   "items": [
+    {
+     "text": "Certificate of Conversion",
+     "bin": "Delaware",
+     "why": "It is filed in Delaware together with the Certificate of Incorporation."
+    },
+    {
+     "text": "Statement of Conversion",
+     "bin": "Pennsylvania",
+     "why": "It is the Pennsylvania half of the conversion."
+    },
+    {
+     "text": "Plan of Conversion",
+     "bin": "Company records",
+     "why": "The plan is never filed. It is the company's proof of what the members approved."
+    },
+    {
+     "text": "Certificate of Incorporation",
+     "bin": "Delaware",
+     "why": "It is public and filed in Delaware, with the name identical on both certificates."
+    },
+    {
+     "text": "Foreign Registration Statement",
+     "bin": "Pennsylvania",
+     "why": "Filing it in the same sitting is what keeps tax clearance certificates out of it."
+    },
+    {
+     "text": "Bylaws",
+     "bin": "Company records",
+     "why": "Bylaws are private. They are attached to the plan and never filed."
+    }
+   ]
+  },
+  "ahead": {
+   "label": "Six months later",
+   "from": "March",
+   "to": "September",
+   "scenes": [
+    {
+     "answer": 1,
+     "title": "The $250 came back",
+     "lines": [
+      "Your clinic partner: Pennsylvania didn't accept our conversion filing. It needs tax clearance certificates from two departments first.",
+      "Member A: A customer here owes us money. Can Acme, Corp. take them to court?",
+      "Supervising attorney: Not until we fix this. Delaware's record says corporation and Pennsylvania's still says LLC, so it isn't clear which name should sue. A Delaware corporation doing business here also has to register before it can sue here. That is the $250 you skipped."
+     ],
+     "cost": "What it cost: a filing sent back, two states' records that don't match, a claim on hold, and the $250 anyway."
+    },
+    {
+     "answer": 2,
+     "title": "Nothing left to chase",
+     "lines": [
+      "Your clinic partner: Pennsylvania took the conversion and the registration together. It didn't ask for clearance certificates.",
+      "Member A: A customer here owes us money. Can Acme, Corp. take them to court?",
+      "Supervising attorney: Being unregistered won't stop it. The corporation is registered to do business in Pennsylvania."
+     ],
+     "cost": "What it saved: two clearance certificates and the wait for them, for $250."
+    },
+    {
+     "answer": 3,
+     "title": "A new form, the same request",
+     "lines": [
+      "Your clinic partner: We changed the form, and Pennsylvania still asked for the two clearance certificates.",
+      "Member A: So the new form saved us nothing?",
+      "Supervising attorney: Nothing. Registering at the same time is what takes that request away, not the form."
+     ],
+     "cost": "What it cost: a second round of forms, the same two certificates, and the $250 anyway."
+    }
+   ]
+  },
+  "later": {
+   "at": 11,
+   "good": "Member A: That $250 registration stung for a second, but I am glad we are not waiting on tax clearance certificates.",
+   "miss": "Member A: I nearly saved $250 and walked into tax clearance certificates. Tell me early when a shortcut costs more later."
+  },
+  "mail": {
+   "to": "Members A, B and C",
+   "cc": "Clinic file inbox; clinic contact inbox",
+   "subject": "Clinic: Acme, Filings Submitted in Delaware and Pennsylvania",
+   "body": [
+    "Today we filed the Certificate of Conversion and Certificate of Incorporation in Delaware and the Statement of Conversion and Foreign Registration Statement in Pennsylvania, each effective {EFF}. I will let you know when the states confirm.",
+    "Please do not sign anything in the name of Acme, Corp. before {EFF}, including the technology license. Acme is still an LLC until then."
+   ]
+  },
   "dos": true
  },
  {
@@ -439,7 +1155,7 @@
   "label": "Organize",
   "title": "Organize the corporation: bucket 2",
   "when": "Apr. 1 · effective date",
-  "lede": "Acme, Corp. now exists. It is the same entity with the same history, assets and debts. Three internal documents are signed on or after this date. None is filed anywhere.",
+  "lede": "Acme is now a corporation. It is the same entity with the same history, assets and debts, and Delaware counts its existence from the day the LLC began. Three internal documents are signed on or after this date. None is filed anywhere.",
   "client": [
    "All three directors sign the organizational board consent.",
    "The company and every stockholder sign the stockholders' agreement. Member A signs twice: for the company and individually.",
@@ -481,8 +1197,53 @@
     "Filed, confirmed"
    ]
   ],
-  "hazard": "A stock certificate dated before the effective date. The corporation did not exist yet. Date it {EFF} or later.",
-  "auth": "<span class=\"mono\">8 Del. C. §§ 158, 265(j), (l)</span>; <span class=\"mono\">15 Pa.C.S. § 356(a)(10)-(11)</span> <span class=\"b v\">Verified</span> · <span class=\"mono\">8 Del. C. § 141(f)</span> <span class=\"b i\">Inferred</span>"
+  "hazard": "A stock certificate dated before the effective date. Acme was still an LLC. Date it {EFF} or later.",
+  "auth": "<span class=\"mono\">8 Del. C. §§ 158, 265(j), (l)</span>; <span class=\"mono\">15 Pa.C.S. § 356(a)(10)-(11)</span> <span class=\"b v\">Verified</span> · <span class=\"mono\">8 Del. C. § 141(f)</span> <span class=\"b i\">Inferred</span>",
+  "slip": {
+   "line": "Stock certificates: Member A signs each twice, as President and as Secretary.",
+   "wrong": "Stock certificates: Members A, B and C each sign their own.",
+   "why": "Two officer signatures go on each certificate, and Member A holds both offices. The holders do not sign."
+  },
+  "redline": {
+   "doc": "Stock certificate C-1, Acme, Corp.",
+   "versions": [
+    {
+     "answer": 1,
+     "label": "Certificate as first prepared",
+     "text": "This certifies that Member A is the holder of record of shares of Common Stock of Acme, Corp. Dated =={SIGN}==.",
+     "gap": "There were no shares of Acme, Corp. on this date",
+     "mean": "On that day the owners still held units in Acme, LLC. The plan turns units into shares at the effective time."
+    },
+    {
+     "answer": 2,
+     "label": "Certificate as first prepared",
+     "text": "This certifies that Member A is the holder of record of shares of Common Stock of Acme, Corp. Dated ==March 4, 2024==.",
+     "gap": "There were no shares of Acme, Corp. on this date",
+     "mean": "That is the day Acme, LLC was formed. Its owners held units then, not stock."
+    },
+    {
+     "answer": 3,
+     "label": "Certificate, corrected date",
+     "text": "This certifies that Member A is the holder of record of shares of Common Stock of Acme, Corp. Dated =={EFF}==.",
+     "mean": "From this date the units are shares, so certificates can be issued for them. Two authorized officers sign each one, under Section 158."
+    }
+   ]
+  },
+  "later": {
+   "at": 13,
+   "good": "Supervising attorney: The stock certificates are dated right. I had nothing to send back.",
+   "miss": "Supervising attorney: The date on the stock certificates took more than one try. Check the date on everything Acme, Corp. signs."
+  },
+  "mail": {
+   "to": "Members A, B and C",
+   "cc": "Clinic file inbox; clinic contact inbox",
+   "subject": "[ACTION NEEDED] Acme, Corp.: Signature Documents and Next Steps",
+   "body": [
+    "Now that the filings are in and effective {EFF}, three more documents need your signatures. They are internal only and are dated {EFF} or later.",
+    "Stockholders' Agreement: Member A signs twice, once for the Company as President and once as a stockholder. Members B and C sign once. Leave the blank joinder page blank. Stock certificates: Member A signs each twice, as President and as Secretary. Organizational Consent: all three of you sign as directors.",
+    "Two reminders: Pennsylvania requires newspaper notices of the foreign registration, and the license should now be updated to name Acme, Corp. Details follow in my next email."
+   ]
+  }
  },
  {
   "n": 12,
@@ -502,7 +1263,7 @@
   ],
   "matter": [
    "<strong>EIN.</strong> The IRS says a partnership that incorporates needs a new EIN. <span class=\"b v\">Verified</span> A multi-member LLC is normally taxed as a partnership. <span class=\"b i\">Inferred</span> The clinic's matter got a new EIN. <span class=\"b f\">Clinic file</span>",
-   "<strong>Income tax.</strong> Usually structured as tax free under section 351, but liabilities, basis and the closing tax year can change that. Section 83(b) matters only if founders add vesting. For the accountant. <span class=\"b i\">Inferred</span>",
+   "<strong>Income tax.</strong> Usually structured as tax free under section 351, but liabilities, basis and the closing tax year can change that. Section 83(b) matters if a founder gets shares that still have to vest. For the accountant. <span class=\"b i\">Inferred</span>",
    "<strong>Bank.</strong> Accounts under the LLC do not carry over on their own. Some banks update in place, others open new accounts. <span class=\"b f\">Clinic file</span>",
    "<strong>License.</strong> Amend to name Acme, Corp., describe shares instead of units, and correct the ownership table. <span class=\"b f\">Clinic file</span>",
    "<strong>Contracts.</strong> Stay in force because it is the same entity. A short notice is enough unless a contract says more. <span class=\"b v\">Verified</span>"
@@ -524,7 +1285,67 @@
    ]
   ],
   "hazard": "Giving tax advice by accident. \"You will not owe tax on this\" is tax advice. Say what the issue is and who answers it.",
-  "auth": "IRS, \"When to get a new EIN\"; <span class=\"mono\">15 Pa.C.S. § 356(a)</span>; <span class=\"mono\">8 Del. C. § 265(f)</span> <span class=\"b v\">Verified</span> · <span class=\"mono\">I.R.C. §§ 351, 83(b)</span> <span class=\"b i\">Inferred</span>"
+  "auth": "IRS, \"When to get a new EIN\"; <span class=\"mono\">15 Pa.C.S. § 356(a)</span>; <span class=\"mono\">8 Del. C. § 265(f)</span> <span class=\"b v\">Verified</span> · <span class=\"mono\">I.R.C. §§ 351, 83(b)</span> <span class=\"b i\">Inferred</span>",
+  "slip": {
+   "line": "The existing setup under the LLC will not carry over automatically.",
+   "wrong": "The bank will move the LLC's accounts over on its own.",
+   "why": "Accounts under the LLC do not carry over on their own. The bank needs the new name and the new EIN."
+  },
+  "sort": {
+   "title": "Who answers it?",
+   "intro": "The client is asking questions. Decide who should answer each one.",
+   "bins": [
+    "You",
+    "Tax advisor",
+    "The bank"
+   ],
+   "items": [
+    {
+     "text": "\"Will we owe tax on the conversion?\"",
+     "bin": "Tax advisor",
+     "why": "Name the issue and say who answers it. You do not answer it."
+    },
+    {
+     "text": "\"Are our old contracts still good?\"",
+     "bin": "You",
+     "why": "It is the same entity, so they stay in force. A short notice is enough unless a contract says more."
+    },
+    {
+     "text": "\"Can we keep our account numbers?\"",
+     "bin": "The bank",
+     "why": "Some banks update in place and others open new accounts, so the client calls and asks."
+    },
+    {
+     "text": "\"What name goes on the license now?\"",
+     "bin": "You",
+     "why": "Acme, Corp. The license also has to describe shares instead of units."
+    },
+    {
+     "text": "\"Should any of us file an 83(b) election?\"",
+     "bin": "Tax advisor",
+     "why": "It matters if a founder gets shares that still have to vest. The deadline is 30 days after the shares are transferred. Send it to the tax advisor right away."
+    },
+    {
+     "text": "\"Do we have to tell our landlord and insurer?\"",
+     "bin": "You",
+     "why": "Yes. The landlord, lender, insurer, vendors and customers all need the new name."
+    }
+   ]
+  },
+  "later": {
+   "at": 14,
+   "good": "Member A: You sent my tax question to a tax advisor instead of guessing. Our accountant has it in hand.",
+   "miss": "Member A: I still remember how my tax question went at first. Our accountant has it now."
+  },
+  "mail": {
+   "to": "Member A",
+   "cc": "Clinic file inbox; clinic contact inbox",
+   "subject": "Re: Bank accounts after the conversion",
+   "body": [
+    "Good question. Because the corporation will have a new EIN, your bank and payment processor need the new entity name and EIN. The existing setup under the LLC will not carry over automatically.",
+    "I recommend calling the bank to ask about its process. Banks handle conversions differently. Have the certificate of conversion, the Certificate of Incorporation and the EIN confirmation letter ready."
+   ]
+  }
  },
  {
   "n": 13,
@@ -545,7 +1366,7 @@
   "matter": [
    "<strong>Publication.</strong> A foreign corporation advertises its intention to register, or its registration, in two newspapers of general circulation, one a legal journal if possible. Before or after filing. Proofs go in the minute book, not to the Department of State. <span class=\"b v\">Verified</span> The clinic pointed its client to the legal journal and a general paper in the county of the registered office. <span class=\"b f\">Clinic file</span>",
    "<strong>Pennsylvania annual report.</strong> Corporations, including registered foreign ones, file by June 30 each year. $7. Missing it can cost the registration. <span class=\"b v\">Verified</span>",
-   "<strong>Delaware franchise tax and annual report.</strong> Due March 1. $50 report fee. Late: $200 plus 1.5% a month. <span class=\"b v\">Verified</span>",
+   "<strong>Delaware franchise tax and annual report.</strong> Due March 1. $50 report fee. Late: $200 plus 1.5% a month. <span class=\"b v\">Verified</span> The first one is due the March 1 after the year Acme converts. <span class=\"b i\">Inferred</span>",
    "<strong>Method.</strong> Authorized shares method on 10,000,000 shares: $85,165. Assumed par value capital method: usually the $400 minimum for a small company. <span class=\"b v\">Verified</span>"
   ],
   "commsLead": "Fold these into the close-out email at the next stop so the client has everything in one place.",
@@ -561,7 +1382,21 @@
    ]
   ],
   "hazard": "The first Delaware franchise tax notice. It will show the authorized shares method. Remind the client of the alternative before they pay.",
-  "auth": "<span class=\"mono\">15 Pa.C.S. § 4124(b)</span> (cross-referenced in <span class=\"mono\">§ 412(c)</span>) and Department of State guidance; Pennsylvania annual report schedule; Delaware franchise tax pages <span class=\"b v\">Verified</span>"
+  "auth": "<span class=\"mono\">15 Pa.C.S. § 4124(b)</span> (cross-referenced in <span class=\"mono\">§ 412(c)</span>) and Department of State guidance; Pennsylvania annual report schedule; Delaware franchise tax pages <span class=\"b v\">Verified</span>",
+  "slip": {
+   "line": "They are not filed with the state.",
+   "wrong": "Then mail both proofs to the Department of State.",
+   "why": "Proofs of publication go in the minute book. They are not filed with the state."
+  },
+  "mail": {
+   "to": "Members A, B and C",
+   "cc": "Clinic file inbox; clinic contact inbox",
+   "subject": "Clinic: Acme, Corp., Publication and Annual Filings",
+   "body": [
+    "Pennsylvania requires the company to advertise its foreign registration in two newspapers of general circulation in the county of its registered office, one of which should be the county legal journal. Once both run, request proofs of publication and keep them with the corporate records. They are not filed with the state.",
+    "Please also calendar two annual deadlines: Delaware franchise tax and annual report by March 1, and the Pennsylvania annual report by June 30."
+   ]
+  }
  },
  {
   "n": 14,
@@ -603,6 +1438,58 @@
    ]
   ],
   "hazard": "A file that never closes. Without a close-out email the client may assume the clinic is still watching the June 30 and March 1 deadlines.",
-  "auth": "Closing procedures: clinic syllabus <span class=\"b f\">Clinic file</span>"
+  "auth": "Closing procedures: clinic syllabus <span class=\"b f\">Clinic file</span>",
+  "slip": {
+   "line": "I am writing to let you know that our representation has concluded and your file will be closed.",
+   "wrong": "I will keep your file open and remind you when the yearly filings are due.",
+   "why": "The close-out email ends the representation. The yearly deadlines belong to the company from here."
+  },
+  "ahead": {
+   "label": "One year later",
+   "from": "March",
+   "to": "March",
+   "scenes": [
+    {
+     "answer": 1,
+     "title": "Nobody was watching March 1",
+     "lines": [
+      "Member A: Delaware says our annual report was due March 1. We thought the clinic was tracking it.",
+      "Your clinic partner: Our work ended last spring. We never sent the email that said so.",
+      "Supervising attorney: They had no way to know. That is what the close-out email is for."
+     ],
+     "cost": "What it cost: a $200 penalty, interest of 1.5 percent a month on unpaid tax, and a client who was counting on us."
+    },
+    {
+     "answer": 2,
+     "title": "March 1 was on the calendar",
+     "lines": [
+      "Member A: We filed the Delaware report in February. Your email said that date was our job now.",
+      "Your clinic partner: The file shows the day our work ended.",
+      "Supervising attorney: If they need us again, they know how to come back."
+     ],
+     "cost": "What it saved: a $200 penalty, and any doubt about who was watching the dates."
+    },
+    {
+     "answer": 3,
+     "title": "The file is still open",
+     "lines": [
+      "Member A: You still have our file, so we thought you would send in the Delaware report.",
+      "Your clinic partner: The student who worked on this has graduated.",
+      "Supervising attorney: An open file told them we were watching. We were not."
+     ],
+     "cost": "What it cost: a $200 penalty, interest on unpaid tax, and an open file nobody was working on."
+    }
+   ]
+  },
+  "mail": {
+   "to": "Members A, B and C",
+   "cc": "Clinic file inbox; clinic contact inbox",
+   "subject": "Clinic: Close Out + Important Information",
+   "body": [
+    "Congratulations again on completing the conversion. Acme, Corp. became a Delaware corporation effective {EFFY}.",
+    "I am writing to let you know that our representation has concluded and your file will be closed. Three items remain the company's responsibility: 1. the two-newspaper publication, 2. the Pennsylvania annual report due each June 30 and the Delaware franchise tax due each March 1, 3. the license amendment to reference Acme, Corp.",
+    "I have enjoyed working with you. If you have other requests for services, please reapply to the clinic. A short satisfaction survey is linked below."
+   ]
+  }
  }
 ]
