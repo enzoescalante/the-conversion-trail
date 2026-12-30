@@ -6,7 +6,7 @@
   "lede": "Online state filings are done together, in person or on Zoom, with student and client both looking at the screen before anything is submitted. Never by phone. The client files and pays.",
   "client": [
     "Shares their screen, uploads the two signed certificates through Delaware's Document Upload Service, enters the future effective date, and pays by card.",
-    "Asked beforehand: \"how much is this going to cost me?\" Have the answer ready."
+    "Asks beforehand, \"How much is this going to cost me?\" Have the answer ready."
   ],
   "clinic": [
     "Schedule one meeting for both states. Send the calendar invite with what the client should have open and in hand.",
@@ -16,9 +16,9 @@
   ],
   "matter": [
     "<strong>Two documents, filed simultaneously.</strong> A one-page Certificate of Conversion and the Certificate of Incorporation. {{badge:verified}}",
-    "<strong>Conversion certificate states:</strong> date and jurisdiction of formation (Pennsylvania, March 4, 2024), name and type before filing (Acme, LLC), the corporation's name (Acme, Corp.), and the plan-approval statement. Signed by any one authorized person. {{badge:verified}}",
+    "<strong>Conversion certificate states:</strong> date and jurisdiction of formation (Pennsylvania, March 4, 2024), name and type before filing (Acme, LLC), the corporation's name (Acme, Corp.), and the plan-approval statement. Signed by any one authorized person. The state's fill-in form leaves out two things Acme needs: the statement that the plan will be approved, and the future effective date. Add both. {{badge:verified}}",
     "<strong>Fees.</strong> $184 for the conversion, $109 minimum for a one-page charter, $9 for each added page. {{badge:verified}}",
-    "In the clinic's filing the card was not charged until Delaware reviewed and accepted the documents. {{badge:clinic}}"
+    "In one filing, the card was not charged until Delaware reviewed and accepted the documents. {{badge:clinic}}"
   ],
   "commsLead": "Send the fee breakdown before the meeting, with the schedule attached.",
   "comms": {
@@ -81,7 +81,7 @@
       {
         "answer": 2,
         "label": "Filed today, one certificate",
-        "heading": "Certificate of Incorporation, item 1.",
+        "heading": "Certificate of Incorporation, Article I.",
         "text": "The name of the corporation is ==Acme, Corp.==",
         "gap": "Nothing here mentions Acme, LLC",
         "mean": "Filed alone, this reads like a brand new company. Nothing connects it to Acme, LLC, its contracts or its debts."
@@ -92,7 +92,7 @@
         "heading": "Certificate of Conversion, item 3.",
         "text": "The name of the corporation as set out in its Certificate of Incorporation is ==Acme, Corp.==",
         "also": {
-          "heading": "Certificate of Incorporation, item 1.",
+          "heading": "Certificate of Incorporation, Article I.",
           "text": "The name of the corporation is ==Acme, Corp.=="
         },
         "gap": "",

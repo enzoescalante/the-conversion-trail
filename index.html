@@ -2,8 +2,9 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>The Conversion Trail</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Conversion Trail: turn a Pennsylvania LLC into a Delaware corporation</title>
+<link rel="canonical" href="https://conversion-trail.netlify.app/">
 <link rel="icon" href="icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <meta name="theme-color" content="#1d2a14">
@@ -11,12 +12,12 @@
 /* An editor's invitation or password-reset email links here; send it on to the editor, which finishes the sign-in. */
 (function(){ var h=location.hash; if(/^#(invite|recovery|confirmation|email_change)_token=/.test(h)) location.replace('admin/'+h); })();
 </script>
-<meta name="description" content="A teaching walkthrough of converting a Pennsylvania LLC into a Delaware corporation, played as a park trail walk with Wilma the black Lab. A hypothetical example, not legal advice.">
+<meta name="description" content="A free game for law clinic students: walk a Pennsylvania LLC to a Delaware corporation with Wilma the black Lab. Made-up example, not legal advice.">
 <!-- what a chat, an email or a course page shows when someone shares the link -->
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="The Conversion Trail">
-<meta property="og:title" content="The Conversion Trail">
-<meta property="og:description" content="Walk a Pennsylvania LLC to a Delaware corporation in 14 stops, with Wilma the black Lab. A free teaching example for transactional clinics.">
+<meta property="og:title" content="The Conversion Trail: turn a Pennsylvania LLC into a Delaware corporation">
+<meta property="og:description" content="Walk a Pennsylvania LLC to a Delaware corporation in 14 stops, with Wilma the black Lab. A free teaching game for law school clinics.">
 <meta property="og:url" content="https://conversion-trail.netlify.app/">
 <meta property="og:image" content="https://conversion-trail.netlify.app/share.jpg">
 <meta property="og:image:width" content="1200">
@@ -26,7 +27,7 @@
 <link rel="preload" href="fonts/fredoka.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/source-sans-3.woff2" as="font" type="font/woff2" crossorigin>
 <style>
-/* PhotoSwipe 5.4.4 stylesheet (MIT licence, Dmitry Semenov) */
+/* PhotoSwipe 5.4.4 stylesheet (MIT license, Dmitry Semenov) */
 /*! PhotoSwipe main CSS by Dmytro Semenov | photoswipe.com */
 
 .pswp {
@@ -448,7 +449,7 @@ div.pswp__img--placeholder,
   display: none;
 }
 
-/* typefaces travel with the page (SIL Open Font License 1.1; licence texts in fonts/) so nothing is fetched from another site */
+/* typefaces travel with the page (SIL Open Font License 1.1; license texts in fonts/) so nothing is fetched from another site */
 @font-face{font-family:"Fredoka";font-style:normal;font-weight:300 700;font-display:swap;src:url(fonts/fredoka.woff2) format("woff2")}
 @font-face{font-family:"Source Sans 3";font-style:normal;font-weight:200 900;font-display:swap;src:url(fonts/source-sans-3.woff2) format("woff2")}
 @font-face{font-family:"Source Sans 3";font-style:italic;font-weight:200 900;font-display:swap;src:url(fonts/source-sans-3-italic.woff2) format("woff2")}
@@ -472,7 +473,9 @@ html,body{margin:0}
 /* --keep is the room the host's own corner label needs at the bottom of the window (set by script, 0 when there is no label).
    The page keeps that strip free and the trail ends just above it, so the label never sits on a button. */
 body{min-height:100vh;padding-bottom:var(--keep,0px);display:flex;flex-direction:column;align-items:center;justify-content:center;background:#1d2a14;color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.5;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 button,input,select{font:inherit;color:inherit}
+@supports (-webkit-touch-callout:none){input,select{font-size:16px!important}} /* an iPhone zooms the page into any box with smaller text, and stays there */
 button{cursor:pointer}
 a{color:var(--gold);text-underline-offset:2px}
 strong{color:var(--hi);font-weight:700}
@@ -529,7 +532,7 @@ strong{color:var(--hi);font-weight:700}
 .wp.pace circle.m{stroke:#fff;stroke-dasharray:5 3}
 .wp:hover circle.m{stroke:var(--gold)}
 .wp:focus-visible{outline:none;box-shadow:none}
-.wp:focus-visible circle.m{stroke:#fff;stroke-width:5}
+.wp:focus-visible circle.m{stroke:#ffd45e;stroke-width:8}
 .coin{fill:#e7b04a;stroke:#7a5416;stroke-width:1}
 .coin.got{fill:#5a3a20;stroke:none;opacity:.28}
 .maplabel{font-family:var(--display);font-weight:700;font-size:14px;fill:#fffaf0;letter-spacing:.12em;paint-order:stroke;stroke:#243312;stroke-width:4.5px}
@@ -588,7 +591,9 @@ strong{color:var(--hi);font-weight:700}
 .game[data-lay=tall] .q-head b{margin:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .game[data-lay=tall] .q-list{display:flex;border:0}
 .game[data-lay=tall] .q-list li{flex:1;min-width:0}
-.game[data-lay=tall] .q-list button{flex-direction:column;gap:.2em;border:0;padding:.25em 0;font-size:.82em;align-items:center;text-align:center}
+.game[data-lay=tall]{--fs-read:clamp(15px,calc(var(--u)*2.2),17.5px)} /* a phone is read at arm's length */
+.game[data-lay=tall] .q-list li{flex:1 1 auto}
+.game[data-lay=tall] .q-list button{flex-direction:column;gap:.2em;border:0;padding:.25em 0;font-size:1em;align-items:center;text-align:center}
 .game[data-lay=tall] .q-list .s{margin:0;min-height:1.25em;font-size:.95em}
 .game[data-lay=tall] .h-count{flex-direction:column;gap:calc(var(--u)*.5);padding:calc(var(--u)*1.2) calc(var(--u)*1.8)}
 .game[data-lay=tall] .h-count span{font-size:1em}
@@ -607,9 +612,11 @@ strong{color:var(--hi);font-weight:700}
 .tcard.on{animation:tcard 2.8s ease both}
 .prestart .tcard,.mapview .tcard,.game:not([data-scr=""]) .tcard{display:none}
 @keyframes tcard{0%{opacity:0;transform:translate(-50%,-70%) rotate(-1.5deg)}10%{opacity:1;transform:translate(-50%,-50%) rotate(0)}82%{opacity:1;transform:translate(-50%,-50%)}100%{opacity:0;transform:translate(-50%,-50%)}}
+.hbtn:focus-visible,.plate:focus-visible{box-shadow:0 0 0 6px #2b180a}
 .toast{position:absolute;z-index:9;left:50%;top:44%;transform:translate(-50%,0);font-family:var(--display);font-weight:700;font-size:max(18px,calc(var(--u)*4));letter-spacing:.05em;text-transform:uppercase;color:#ffe08a;pointer-events:none;opacity:0;white-space:nowrap;padding:.2em 1em;border-radius:99px;background:rgba(58,34,14,.92);box-shadow:inset 0 0 0 2px rgba(250,232,188,.45),0 .2em .7em rgba(30,20,0,.4)}
 .toast.on{animation:toast 1.5s ease-out}
 .toast.bad{color:var(--red)}
+.toast.long{white-space:normal;width:min(88%,24em);text-align:center;text-transform:none;letter-spacing:.01em;line-height:1.25;border-radius:1em;padding:.45em 1em;font-size:max(16px,calc(var(--u)*3));animation-duration:4.5s}
 @keyframes toast{0%{opacity:0;transform:translate(-50%,14px) scale(.92)}14%{opacity:1;transform:translate(-50%,0) scale(1.04)}72%{opacity:1}100%{opacity:0;transform:translate(-50%,-24px)}}
 
 /* ---------- buttons ---------- */
@@ -628,7 +635,7 @@ strong{color:var(--hi);font-weight:700}
   --gold:#2a6837; --gold-ink:#fffaf0;
   --line:rgba(74,52,24,.32); --line2:rgba(74,52,24,.16);
   --red:#ae3a24; --green:#25713c; --gem:#1b6a8f;
-  --card:#fffdf5; --tint:rgba(74,52,24,.06); --field:#fffdf5; --fieldline:rgba(74,52,24,.45);
+  --card:#fffdf5; --tint:rgba(74,52,24,.06); --field:#fffdf5; --fieldline:rgba(74,52,24,.62);
   color:var(--ink);background:#fbf4e2;border:1px solid var(--wood-edge);border-radius:calc(var(--u)*1.2);
   box-shadow:0 0 0 calc(var(--u)*.8) var(--wood),0 0 0 calc(var(--u)*.8 + 1px) var(--wood-edge),0 calc(var(--u)*2) calc(var(--u)*6) rgba(30,20,0,.5)}
 .screen :focus-visible,.enc :focus-visible{outline-color:#2a6837;box-shadow:0 0 0 4px #fff}
@@ -698,6 +705,7 @@ strong{color:var(--hi);font-weight:700}
 .e-body{flex:1;min-height:0;overflow:auto;padding:calc(var(--u)*1.8) calc(var(--u)*2.6)}
 .e-foot{display:flex;gap:1em;align-items:center;padding:calc(var(--u)*1.3) calc(var(--u)*2.6);border-top:1px solid var(--line);background:rgba(246,238,216,.985)} /* a hair under solid on purpose: a solid strip drawn as its own layer over the 3D park left a dark bar in one browser test */
 .enc.trap .e-foot:has(.btn.sm ~ .btn.sm){flex-wrap:wrap;gap:.6em}.enc.trap .e-foot:has(.btn.sm ~ .btn.sm) .btn.primary{margin-left:auto}.enc.trap .e-foot:has(.btn.sm ~ .btn.sm) .sp{flex:1 1 0;min-width:0;margin:0 -.3em}.enc.trap .e-foot:has(.btn.sm ~ .btn.sm) .btn{white-space:nowrap;padding-left:.8em;padding-right:.8em;letter-spacing:.05em} /* three buttons on one line where they fit, and the gold one under them where they don't */
+.game[data-lay=tall] .e-foot .btn.sm{white-space:nowrap}
 .game[data-lay=tall] .e-foot:has(.btn.sm ~ .btn.sm){flex-wrap:wrap;gap:.7em} /* on a phone the ending's four buttons sit in two rows, the main one full width */
 .game[data-lay=tall] .e-foot:has(.btn.sm ~ .btn.sm) .sp{display:none}
 .game[data-lay=tall] .e-foot:has(.btn.sm ~ .btn.sm) .btn{flex:1 1 auto;justify-content:center;white-space:nowrap}
@@ -715,11 +723,11 @@ strong{color:var(--hi);font-weight:700}
 .fb.miss{color:var(--red)}
 .fb.miss strong{color:var(--red)}
 .d-list{list-style:none;margin:0;padding:0}
-.d-list li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.05em 1em;align-items:center;padding:.65em 0;border-bottom:1px solid var(--line2)}
-.d-list b{grid-column:1;font-weight:700}
-.d-list span{grid-column:1;color:var(--ink2);font-size:.92em}
-.d-list button,.d-list em{grid-column:2;grid-row:1 / span 2}
-.d-list em{font-style:normal;color:var(--green);display:flex;align-items:center;gap:.4em;font-weight:600;font-size:.92em}
+.d-list>li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.05em 1em;align-items:center;padding:.65em 0;border-bottom:1px solid var(--line2)}
+.d-list>li>b{grid-column:1;font-weight:700}
+.d-list>li>span{grid-column:1;color:var(--ink2);font-size:.92em}
+.d-list>li>button,.d-list>li>em{grid-column:2;grid-row:1 / span 2}
+.d-list>li>em{font-style:normal;color:var(--green);display:flex;align-items:center;gap:.4em;font-weight:600;font-size:.92em}
 .finale b{display:block;font-family:var(--display);font-weight:700;font-size:1.6em;letter-spacing:.04em;text-transform:uppercase;color:var(--gold);margin-bottom:.4em}
 
 /* ---------- reading content ---------- */
@@ -896,6 +904,9 @@ thead th{font-size:.76em;font-weight:700;letter-spacing:.12em;text-transform:upp
 .st-actions{display:flex;gap:calc(var(--u)*1.6);flex-wrap:wrap;align-items:center}
 #newBtn.armed{color:var(--red);border-color:currentColor}
 #newBtn[hidden],.returning .st-loop{display:none}
+/* someone sent to one stop gets a third button: on a wide screen all three keep to one row, so nothing is pushed off the page */
+.game[data-lay=wide]:not(.returning) .st-actions:has(#newBtn:not([hidden])){flex-wrap:nowrap;gap:calc(var(--u)*1.1)}
+.game[data-lay=wide]:not(.returning) .st-actions:has(#newBtn:not([hidden])) .btn.lg{font-size:max(11.5px,calc(var(--u)*1.75));padding:.85em 1.15em;white-space:nowrap}
 .btn.lg{font-size:max(13px,calc(var(--u)*2.3));padding:.8em 1.8em;border-radius:99px}
 .start .btn:not(.primary){background:rgba(40,26,10,.6);border-color:rgba(250,232,188,.6)}
 /* side pane and phone: the art keeps the top of the frame, the title block sits on a scrim at the bottom */
@@ -950,10 +961,13 @@ thead th{font-size:.76em;font-weight:700;letter-spacing:.12em;text-transform:upp
 .read ul.sm-key>li::before{display:none}
 .sm-key i{display:inline-block;width:.78em;height:.78em;margin-right:.5em;border-radius:2px;vertical-align:-.04em;box-shadow:0 0 0 1px rgba(74,52,24,.4)}
 .sm-key b{color:var(--ink);font-weight:600;font-variant-numeric:tabular-nums}
+/* on a phone or a tablet she leaps through the corner where the counts are: they step aside for that second */
+.h-count{transition:opacity .16s}
+.game[data-lay=tall].leaping .h-count,.game[data-lay=mid].leaping .h-count{opacity:.08}
 /* score pops stay clear of whichever panel is open */
 .game[data-lay=wide][data-scr=trap] .toast,.game[data-lay=wide][data-scr=docs] .toast,.game[data-lay=wide][data-scr=fin] .toast,.game[data-lay=wide][data-scr=back] .toast,.game[data-lay=wide][data-scr=rest] .toast{left:calc(var(--sx) + (100% - var(--sx)*2)*.27);top:24%}
 .game[data-lay=mid][data-scr=trap] .toast,.game[data-lay=mid][data-scr=docs] .toast,.game[data-lay=mid][data-scr=fin] .toast,.game[data-lay=tall][data-scr=trap] .toast,.game[data-lay=tall][data-scr=docs] .toast,.game[data-lay=tall][data-scr=fin] .toast,.game[data-lay=mid][data-scr=back] .toast,.game[data-lay=tall][data-scr=back] .toast,.game[data-lay=mid][data-scr=rest] .toast,.game[data-lay=tall][data-scr=rest] .toast{top:20%}
-.game[data-lay=mid][data-scr=docs] .toast,.game[data-lay=tall][data-scr=docs] .toast{top:34%} /* under her paws, so the catch is in the clear */
+.game[data-lay=mid][data-scr=docs] .toast,.game[data-lay=tall][data-scr=docs] .toast,.game[data-lay=mid][data-scr=trap] .toast,.game[data-lay=tall][data-scr=trap] .toast{top:34%} /* under her paws, so the catch is in the clear */
 /* on the trail itself a note sits under Wilma, never over her face */
 .game[data-scr=""]:not(.mapview) .toast{top:78%}
 .game[data-lay=mid][data-scr=""]:not(.mapview) .toast{top:76%}
@@ -1010,7 +1024,7 @@ thead th{font-size:.76em;font-weight:700;letter-spacing:.12em;text-transform:upp
 .r-av{flex:none;width:calc(var(--u)*4.6);height:calc(var(--u)*4.6);min-width:28px;min-height:28px;border-radius:50%;display:grid;place-items:center;background:var(--gold);color:var(--gold-ink);font-family:var(--display);font-weight:700;font-size:.8em;letter-spacing:.02em;line-height:1}
 .r-av .ic{width:1.5em;height:1.5em}
 .r-tx{display:block;min-width:0;font-size:.94em;line-height:1.32}
-.r-tx b{font-family:var(--display);font-weight:600;font-size:.8em;letter-spacing:.11em;text-transform:uppercase;color:var(--gold);margin-right:.9em;white-space:nowrap}
+.r-tx b{font-family:var(--display);font-weight:600;font-size:max(10.5px,.8em);letter-spacing:.11em;text-transform:uppercase;color:var(--gold);margin-right:.9em;white-space:nowrap}
 .radio.st .r-tx{color:var(--ink2)}
 .radio.st .r-av{background:none;color:var(--gold);box-shadow:inset 0 0 0 1px var(--gold)}
 .r-gh{visibility:hidden}
@@ -1049,6 +1063,9 @@ div.fld{display:flex;flex-direction:column;gap:.3em;font-size:.86em;color:var(--
 .st-loop li.sep{padding:0;background:none;box-shadow:none;color:var(--gold);opacity:.9}
 .st-loop li.sep .ic{width:1em;height:1em}
 .game[data-lay=tall] .st-loop li.sep{display:none}
+/* the narrowest phones: the start page keeps both columns and both buttons inside the frame */
+@media (max-width:384px){.st-kicker{letter-spacing:.09em;padding:.3em .9em}.st-loop{letter-spacing:.01em;gap:5px}.st-loop li{padding:.4em .65em .4em .4em;gap:.4em}.st-actions .btn.lg{padding-left:1.1em;padding-right:1.1em}}
+@media (max-width:344px){.st-kicker{letter-spacing:.02em}.st-loop{font-size:10px;letter-spacing:0}.st-loop li{padding-right:.5em}}
 .game[data-lay=tall] .tcard{top:45%}
 .fin-art{flex:none;height:calc(var(--u)*25);background:#3a2a12 url(img/finale3.webp) 50% 16%/cover;box-shadow:inset 0 -1px 0 rgba(74,52,24,.35)}
 .hi2x .fin-art{background-image:url(img/2x/finale3.webp)}
@@ -1101,7 +1118,7 @@ div.fld{display:flex;flex-direction:column;gap:.3em;font-size:.86em;color:var(--
 .game[data-lay=tall] .opts .ic{width:1.7em;height:1.7em;margin:.5em 0}
 .say{display:flex;gap:.9em;align-items:flex-start;margin:.7em 0 .2em}
 .say p,.fb p.say{margin:0;padding:.6em .9em;border-radius:.3em 1em 1em 1em;background:#fffdf5;border:1px solid rgba(74,52,24,.28);color:#2b2317;line-height:1.42}
-.say b{display:block;font-family:var(--display);font-weight:600;font-size:.76em;letter-spacing:.09em;text-transform:uppercase;color:#7a4a17}
+.say b{display:block;font-family:var(--display);font-weight:600;font-size:max(11px,.76em);letter-spacing:.09em;text-transform:uppercase;color:#7a4a17}
 .fb p{margin:.6em 0 0}
 .fb.miss .say p{color:#2b2317}
 .hunt{display:flex;align-items:center;gap:.9em;margin:1em 0 0;padding:.7em .9em;background:#fff2c9;border:1px solid #d9a53a;border-radius:calc(var(--u)*.8);max-width:80ch}
@@ -1121,7 +1138,15 @@ div.fld{display:flex;flex-direction:column;gap:.3em;font-size:.86em;color:var(--
 .tr-n{display:flex;align-items:center;gap:.5em;margin:.8em 0 0!important;font-weight:600;color:#2a6837}
 .tr-n .ic{width:1.25em;height:1.25em;flex:none}
 .tr-n.dn{color:#a03420}
+.game[data-lay=tall] .mono{white-space:normal}
 .f-hint{color:var(--ink2);font-weight:600;font-size:.92em;white-space:nowrap}
+/* a narrow phone: the board's date in one line, and its two buttons and the hint in one row */
+.game[data-lay=tall] .j-ph{display:none}
+.game[data-lay=tall] .j-foot{gap:.6em}
+.game[data-lay=tall] .j-foot .btn{padding-left:.9em;padding-right:.9em;white-space:nowrap;letter-spacing:.04em}
+.game[data-lay=tall] .j-foot .btn.primary{white-space:normal}
+.game[data-lay=tall] .j-foot .f-hint{flex:1 1 0;min-width:0;white-space:normal;line-height:1.15;text-align:center}
+.game[data-lay=tall] .j-foot:has(.f-hint) .sp{display:none}
 .t-first{margin:1em 0 0}
 .rc-h{font-family:var(--display);font-weight:600;font-size:.88em;letter-spacing:.11em;text-transform:uppercase;color:#2a6837;margin:0 0 .3em}
 .rc{list-style:none;margin:0 0 1em;padding:0}
@@ -1156,15 +1181,23 @@ div.fld{display:flex;flex-direction:column;gap:.3em;font-size:.86em;color:var(--
 .play .s-bins:has(button){flex:1 1 auto;max-height:26em;min-height:12em}
 .play .s-bins button.s-name{flex:none}
 .s-tip{color:var(--ink2);border-color:var(--line)!important;background:none!important}
-.play .s-fb{min-height:4.7em}
+.play .s-fb{min-height:4.7em;flex:none}
+/* during the game the newest paper lies on top of its column. On a short phone the older ones fade out below it; the end screen shows them all */
+.play .s-bins:has(button) .s-bin ul{display:flex;flex-direction:column-reverse;justify-content:flex-end;min-height:0;overflow:hidden}
+.play .s-bins:has(button) .s-bin ul>li{flex:none}
+.game[data-lay=tall] .play .s-bins:has(button) .s-bin ul{padding-bottom:1.5em;-webkit-mask-image:linear-gradient(#000 calc(100% - 1.6em),transparent);mask-image:linear-gradient(#000 calc(100% - 1.6em),transparent)}
+.game[data-lay=tall] .s-bin ul>li{overflow-wrap:anywhere;hyphens:auto}
+.game[data-lay=tall] .creek ul{padding-left:.35em;padding-right:.25em}.game[data-lay=tall] .creek ul>li{gap:.3em;font-size:clamp(11px,3.1vw,1em)}.game[data-lay=tall] .creek li .ic{width:.95em;height:.95em;flex:none}
 .s-bins.n2{grid-template-columns:repeat(2,minmax(0,1fr))}
-@supports (grid-template-rows:subgrid){ .s-bins:not(.creek){grid-template-rows:auto 1fr;row-gap:0} .s-bins:not(.creek) .s-bin{display:grid;grid-row:span 2;grid-template-rows:subgrid;row-gap:0} .s-bins:not(.creek) .s-name{align-content:center} } /* the headers share one height */
+@supports (grid-template-rows:subgrid){ .s-bins:not(.creek){grid-template-rows:auto 1fr;row-gap:0} .s-bins:not(.creek) .s-bin{display:grid;grid-template-columns:minmax(0,1fr);grid-row:span 2;grid-template-rows:subgrid;row-gap:0} .s-bins:not(.creek) .s-name{align-content:center} } /* the headers share one height */
 .s-bin{display:flex;flex-direction:column;min-width:0;background:#f4ead0;border:1px solid var(--line);border-radius:calc(var(--u)*1.2);overflow:hidden}
 .s-name{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.5em;width:100%;min-height:5.2em;padding:.8em .6em;border:0;background:linear-gradient(180deg,#ffe58f,#f3c443);color:#3b2407;text-align:center;border-bottom:1px solid rgba(74,52,24,.35)}
 div.s-name{background:#efe0b8}
 button.s-name:hover{filter:brightness(1.05)}
 button.s-name:active{transform:translateY(1px)}
 .s-name b{font-family:var(--display);font-weight:600;font-size:1.04em;line-height:1.2}
+.game[data-lay=tall] .s-bins.n3 .s-name{padding-left:.25em;padding-right:.25em}.game[data-lay=tall] .s-bins.n3 .s-name b{font-size:clamp(10.5px,3.15vw,1.04em)} /* Pennsylvania fits its column on the narrowest phone */
+.game[data-lay=tall] .s-bins.n3 ul{padding:.4em .35em .6em}.game[data-lay=tall] .s-bins.n3 ul>li{gap:.25em;font-size:clamp(11px,3.05vw,1em);overflow-wrap:anywhere;hyphens:auto}.game[data-lay=tall] .s-bins.n3 li .ic{width:.95em;height:.95em;flex:none}
 .b-ic{display:grid;place-items:center;width:2.6em;height:2.6em;border-radius:50%;background:#55351c;color:#ffd45e}
 .b-ic .ic{width:1.4em;height:1.4em}
 .s-bin ul{list-style:none;margin:0;padding:.5em .7em .7em;min-height:3.2em;font-size:.92em}
@@ -1197,6 +1230,8 @@ button.s-name:active{transform:translateY(1px)}
 /* the clause behind the puddle, marked up for the answer just given */
 .game[data-lay=wide] .enc.red{width:calc((100% - var(--sx)*2)*.74)}
 .game[data-lay=wide]:has(.enc.red)[data-scr=trap] .toast{left:calc(var(--sx) + (100% - var(--sx)*2)*.125);max-width:23%;white-space:normal;text-align:center;font-size:calc(var(--u)*2.6)}
+/* a right answer after a wrong one: the panel goes back to the question alone while she is in the air, so it never covers her */
+.game[data-lay=wide].leaping .enc.red{width:calc((100% - var(--sx)*2)*.47)}.game[data-lay=wide].leaping .enc.red .e-body{display:block}.game[data-lay=wide].leaping .enc.red :is(.fb,.rl){display:none}
 .game[data-lay=mid] .enc.red{max-height:70%}
 .game[data-lay=tall] .enc.red{max-height:76%}
 .red .e-body{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);grid-template-rows:auto 1fr;gap:0 calc(var(--u)*2.6);align-items:start}
@@ -1355,6 +1390,10 @@ button.s-name:active{transform:translateY(1px)}
 .j-body::-webkit-scrollbar-thumb:hover,.g-read::-webkit-scrollbar-thumb:hover,.s-body::-webkit-scrollbar-thumb:hover{background-color:rgba(74,52,24,.55)}
 .scroll{overscroll-behavior-x:contain;scrollbar-width:thin;scrollbar-color:rgba(74,52,24,.4) transparent}
 .j-body:focus-visible,.g-read:focus-visible,.e-body:focus-visible,.dd-body:focus-visible{outline-offset:-3px}
+/* in a very low window the page itself has to scroll too, or the buttons under a board stay out of reach */
+@media (max-height:470px){.j-body,.s-body,.e-body,.g-read,.g-index,.dd-body{overscroll-behavior:auto}}
+/* where the device picks the colors (Windows high contrast), a chosen thing keeps an outline */
+@media (forced-colors:active){.seg input:checked+span,.j-tabs button[aria-selected=true],.choices .right,.opts .right{outline:3px solid Highlight;outline-offset:-3px}}
 
 /* ---------- the trail guide is one page: index on the side, the reading glides ---------- */
 .s-body.g{position:relative}
@@ -1435,15 +1474,18 @@ button.s-name:active{transform:translateY(1px)}
 .pc-note{font-size:.86em;color:#6a5d46;margin:0!important}
 .pswp__cap strong{color:#2a6837}
 .pswp__counter{display:none}
+/* a form picture is white: its buttons carry their own dark ground */
+.pswp .pswp__button--close,.pswp .pswp__button--zoom{background:rgba(28,20,10,.74);border-radius:14px;opacity:1}
+.pswp .pswp__button--arrow .pswp__icn{background:rgba(28,20,10,.62);border-radius:50%}
 @media (min-width:860px){.pswp__button--arrow--next{right:calc(min(400px,32vw) + 30px)}}
 @media (max-width:859px){.pswp__cap{left:0;right:0;top:auto;bottom:0;width:auto;max-height:min(250px,36vh);border-radius:14px 14px 0 0;font-size:14.5px}.pc-in{padding:14px 16px}}
 
 /* ---------- sample documents: the mini in the list, the page in a pop-out ---------- */
-.d-list.dm li{grid-template-columns:auto minmax(0,1fr) auto;gap:.1em 1.1em;padding:.8em 0}
+.d-list.dm>li{grid-template-columns:auto minmax(0,1fr) auto;gap:.1em 1.1em;padding:.8em 0}
 .d-list.dm .dmini{grid-column:1;grid-row:1 / span 2}
-.d-list.dm b,.d-list.dm span{grid-column:2}
-.d-list.dm b{align-self:end}.d-list.dm li>span{align-self:start}
-.d-list.dm button[data-rel],.d-list.dm em{grid-column:3}
+.d-list.dm>li>b,.d-list.dm>li>span{grid-column:2}
+.d-list.dm>li>b{align-self:end}.d-list.dm>li>span{align-self:start}
+.d-list.dm>li>button[data-rel],.d-list.dm>li>em{grid-column:3}
 .d-hint{margin:0 0 .3em}
 .dmini{position:relative;width:86px;height:110px;flex:none}
 .dm-page{position:absolute;inset:0;overflow:hidden;border-radius:5px;background:#fffefa;border:1px solid rgba(74,52,24,.35);box-shadow:0 1px 0 #fff inset,0 5px 12px -4px rgba(74,52,24,.45);transition:transform .18s,box-shadow .18s}
@@ -1458,7 +1500,7 @@ button.s-name:active{transform:translateY(1px)}
 .paper{position:relative;box-sizing:border-box;width:100%;max-width:760px;min-height:60vh;margin:0 auto;padding:64px 64px 52px;background:#fffefa;color:#1f1a12;border:1px solid rgba(74,52,24,.3);border-radius:3px;box-shadow:0 14px 40px -10px rgba(40,26,6,.5);font:15.5px/1.55 Georgia,"Times New Roman",Times,serif;text-align:left;overflow:hidden}
 .paper.k-form,.paper.k-memo,.paper.k-record,.paper.k-state{font-family:"Source Sans 3","Segoe UI",system-ui,sans-serif}
 .paper .p-band{position:absolute;left:0;right:0;top:0;padding:7px 64px;background:#eaf2e6;color:#2a6837;border-bottom:1px solid rgba(42,104,55,.28);font:700 10.5px/1.3 "Source Sans 3","Segoe UI",system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase}
-.paper .p-stamp{position:absolute;right:30px;top:52px;transform:rotate(7deg);padding:.3em .7em;border:3px double currentColor;border-radius:6px;font:700 13.5px/1.2 Fredoka,"Trebuchet MS",sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#25713c;opacity:.82;background:rgba(255,254,250,.7)}
+.paper .p-stamp{position:absolute;right:30px;top:52px;transform:rotate(7deg);padding:.3em .7em;border:3px double currentColor;border-radius:6px;font:700 13.5px/1.2 Fredoka,"Trebuchet MS",sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#25713c;background:rgba(255,254,250,.7)}
 .paper .p-stamp.draft{color:#a4530f}.paper .p-stamp.client{color:#1b6a8f}
 .paper h1{margin:.6em 0 .2em;font-size:1.42em;line-height:1.2;letter-spacing:.05em;text-transform:uppercase;text-align:center;font-weight:700;padding:0 4.5em}
 .paper.k-form h1,.paper.k-memo h1,.paper.k-record h1,.paper.k-state h1{text-align:left;padding:0 6em 0 0;letter-spacing:.02em;text-transform:none;font-family:Fredoka,"Trebuchet MS",sans-serif;font-weight:600;color:#2b2317}
@@ -1496,7 +1538,6 @@ button.s-name:active{transform:translateY(1px)}
 .paper .p-cno{display:flex;justify-content:space-between;font:700 .76em/1.3 "Source Sans 3","Segoe UI",system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#7d5c1c}
 .paper .p-cno b{display:block;font:600 1.9em/1.2 Fredoka,"Trebuchet MS",sans-serif;letter-spacing:.03em;color:#2b2317}
 .paper .p-cbody{text-align:center;max-width:34em;margin:0 auto .8em}
-.paper .p-cbody.small{font-size:.86em;color:#5a4f3d}
 .paper .p-cert .p-sig{text-align:left;margin-top:2.6em}
 /* the mini: the same page, with its title and stamp drawn large enough to read */
 .paper.pm{padding:52px 44px 40px;font-size:15px}
@@ -1515,6 +1556,7 @@ button.s-name:active{transform:translateY(1px)}
 @keyframes dd{from{opacity:0;transform:translateY(10px) scale(.985)}}
 .docdlg::backdrop{background:rgba(20,14,6,.62);-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px)}
 .docdlg :focus-visible{outline:3px solid #2a6837;outline-offset:2px}
+.dd-head :focus-visible{outline-color:#fff}
 .dd-head{display:flex;align-items:center;gap:1em;padding:12px 16px;background:linear-gradient(180deg,var(--wood),var(--wood2));color:#fbf1d8;border-bottom:1px solid var(--wood-edge)}
 .dd-title{flex:1;min-width:0}
 .dd-title small{display:block;color:#e8d9b4;font-size:.82em;line-height:1.3}
@@ -1533,6 +1575,7 @@ button.s-name:active{transform:translateY(1px)}
 .dw-names{flex:1 1 16em}
 .dw-names summary{cursor:pointer;font-weight:700;color:var(--ink)}
 .dw-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(12em,1fr));gap:.5em .8em;margin-top:.6em}
+.dw-n{margin:.6em 0 0;font-size:.88em;color:var(--ink2)}
 .dw-grid label{display:flex;flex-direction:column;gap:.2em;font-size:.92em}
 .dw-grid input{font:inherit;padding:.35em .5em;border:1px solid var(--line2);border-radius:8px;background:#fffdf5;color:var(--ink)}
 .rv-card{margin:1em 0;padding:1em 1.1em;background:var(--card);border:1px solid var(--line);border-radius:calc(var(--u)*1)}
@@ -1626,7 +1669,7 @@ a.cite:hover{color:var(--gold);background:rgba(42,104,55,.1);text-decoration-col
         <g id="waypoints"></g>
         <g id="runner"><ellipse cx="0" cy="3" rx="17" ry="4" fill="#1c2a0c" opacity=".35"/><g id="rflip"><svg x="-28" y="-33" width="56" height="37.6" viewBox="0 0 131 88" overflow="hidden"><image class="sheet" href="img/wilma12-map.webp" width="786" height="88"/></svg></g></g>
         <text class="maplabel" x="16" y="150">KEYSTONE MEADOW · PA</text>
-        <text class="maplabel" x="800" y="402">DIAMOND GROVE · DE</text>
+        <text class="maplabel" x="800" y="402">DIAMOND MEADOW · DE</text>
       </svg>
   </div>
   <p class="maphint">Pick a trail stop to walk there. <i>The dashed ring</i> is where the trail clock says you should be today.</p>
@@ -1685,7 +1728,7 @@ a.cite:hover{color:var(--gold);background:rgba(42,104,55,.1);text-decoration-col
     <div class="st-col">
       <div class="st-kicker">Three short walks with Wilma · 14 trail stops</div>
       <h1>The Conversion Trail</h1>
-      <p class="st-mission">You are the clinician, and Wilma the black Lab knows the way. Walk <i>Acme, LLC</i>, a PA LLC, down the park trail and bring it out the far side as <i>Acme, Corp.</i>, a DE Corporation.</p>
+      <p class="st-mission">You are the clinician, and Wilma the black Lab knows the way. Walk <i>Acme, LLC</i>, a Pennsylvania LLC, down the park trail and bring it out the far side as <i>Acme, Corp.</i>, a Delaware corporation.</p>
       <ol class="st-loop" aria-label="What you do at every trail stop">
         <li><b>1</b><span>Jump the puddle</span></li>
         <li><b>2</b><span>Work the notice board</span></li>
@@ -1696,7 +1739,7 @@ a.cite:hover{color:var(--gold);background:rgba(42,104,55,.1);text-decoration-col
         <div class="seg"><label><input type="radio" name="mc" value="1"><span>One</span></label><label><input type="radio" name="mc" value="2"><span>Two</span></label><label><input type="radio" name="mc" value="3" checked><span>Three</span></label><label><input type="radio" name="mc" value="more"><span>More</span></label></div>
         <div class="stepn" id="memStep" hidden><button type="button" data-mstep="-1" aria-label="One member fewer"><svg class="ic" aria-hidden="true"><use href="#i-minus"/></svg></button><output id="memN" aria-live="polite">4</output><button type="button" data-mstep="1" aria-label="One member more"><svg class="ic" aria-hidden="true"><use href="#i-plus"/></svg></button></div></fieldset>
       <p class="st-memnote" id="memNote" hidden></p>
-      <label class="startdate" for="startDate"><span>Your start date</span><input type="date" id="startDate"><small>The day the intake form arrives. The whole trail follows these two answers.</small></label>
+      <label class="startdate" for="startDate"><span>Your start date</span><input type="date" id="startDate"><small id="dayNote">The day the intake form arrives. The whole trail follows these two answers.</small></label>
       <div class="st-actions">
         <button class="btn primary lg" id="startBtn" type="button" data-act="start"><svg class="ic" aria-hidden="true"><use href="#i-play"/></svg><span id="startLbl">Start the walk</span></button>
         <button class="btn lg" id="newBtn" type="button" data-act="new" hidden><svg class="ic" aria-hidden="true"><use href="#i-reset"/></svg><span id="newLbl">Start a new walk</span></button>
@@ -1710,28 +1753,29 @@ a.cite:hover{color:var(--gold);background:rgba(42,104,55,.1);text-decoration-col
 
 <template id="aboutTpl">
   <div class="read">
-    <p class="notice"><strong>Hypothetical for teaching.</strong> Acme and its members are invented, and the dates are computed from the start date you enter. The route follows a completed clinic conversion, the clinic syllabus and templates, and another clinician's screenshots of Pennsylvania's online filing, with client details removed or replaced. Not legal advice. Confirm fees and statutes against the sources below. The trail rules in the menu come from the clinic syllabus and clinic practice.</p>
+    <p class="notice"><strong>Hypothetical for teaching.</strong> Acme and its members are invented, and the dates are computed from the start date you enter. The route follows Pennsylvania and Delaware law and one law school clinic's syllabus, templates and practice. Not legal advice. Confirm fees and statutes against the sources below. The trail rules in the menu come from the clinic syllabus and clinic practice.</p>
+    <p><strong>Found a mistake?</strong> <a href="https://github.com/enzoescalante/the-conversion-trail/issues/new/choose">Say so on the trail's GitHub page</a>. You need a free GitHub account. Please leave out anything about a real client.</p>
     <h3>How to read the tags</h3>
     <div class="legend">
-      <div class="item"><span class="b v">Verified</span><span>checked against the official or statutory source, Dec. 10 and 11, 2026</span></div>
-      <div class="item"><span class="b f">Clinic file</span><span>from the completed matter, syllabus, deck, templates or screenshots</span></div>
+      <div class="item"><span class="b v">Verified</span><span>checked against the official or statutory source in December 2026</span></div>
+      <div class="item"><span class="b f">Clinic file</span><span>from one clinic's practice and teaching materials</span></div>
       <div class="item"><span class="b i">Inferred</span><span>not checked against a primary source</span></div>
     </div>
     <h3>Sources</h3>
-    <p class="small">Official and statutory sources checked on Dec. 10, 2026. Statute text was read on public code sites, which can lag the official code.</p>
+    <p class="small">Official and statutory sources checked in December 2026. Statute text was read on public code sites, which can lag the official code.</p>
     <ul class="src">
       <li>Delaware Division of Corporations: <a href="https://corp.delaware.gov/fee/">fee schedules</a>, <a href="https://corpfiles.delaware.gov/Fee_Schedule/AugustFee2026.pdf">corporate fee schedule revised Aug. 1, 2026</a>, <a href="https://corp.delaware.gov/frtaxcalc/">franchise tax calculation</a>, <a href="https://corp.delaware.gov/?p=188">annual report and tax instructions</a>, <a href="https://corp.delaware.gov/conversions09/">conversion forms</a>, <a href="https://corp.delaware.gov/agents/">registered agent list</a>, <a href="https://corp.delaware.gov/document-upload-service-information/">Document Upload Service</a></li>
       <li><a href="https://law.justia.com/codes/delaware/title-8/chapter-1/subchapter-ix/section-265">8 Del. C. § 265</a>, <a href="https://law.justia.com/codes/delaware/title-8/chapter-1/subchapter-i/section-103">§ 103</a>, <a href="https://law.justia.com/codes/delaware/title-8/chapter-1/subchapter-v/section-158">§ 158</a>; official code at <a href="https://delcode.delaware.gov/title8/c001/sc09/">delcode.delaware.gov</a></li>
       <li>Pennsylvania Department of State: <a href="https://www.pa.gov/agencies/dos/programs/business/fees-and-payments">fees and payments</a>, <a href="https://www.pa.gov/agencies/dos/programs/business/types-of-filings-and-registrations/foreign-associations">foreign associations</a>, <a href="https://pa.gov/content/dam/copapwp-pagov/en/dos/resources/business/graphics/annual-reports-one-pager.pdf">annual reports one-pager</a>, <a href="https://file.dos.pa.gov/">online business filing</a></li>
       <li>15 Pa.C.S. <a href="https://law.justia.com/codes/pennsylvania/title-15/chapter-3/section-325/">§ 325</a>, <a href="https://law.justia.com/codes/pennsylvania/title-15/chapter-3/section-351/">§ 351</a>, <a href="https://law.justia.com/codes/pennsylvania/title-15/chapter-3/section-352/">§ 352</a>, <a href="https://law.justia.com/codes/pennsylvania/title-15/chapter-3/section-353/">§ 353</a>, <a href="https://law.justia.com/codes/pennsylvania/title-15/chapter-3/section-355/">§ 355</a>, <a href="https://law.justia.com/codes/pennsylvania/title-15/chapter-3/section-356/">§ 356</a>, <a href="https://law.onecle.com/pennsylvania/title-15/139.html">§ 139</a>, <a href="https://law.justia.com/codes/pennsylvania/2022/title-15/chapter-4/section-411/">§ 411</a>, <a href="https://law.onecle.com/pennsylvania/title-15/412.html">§ 412</a></li>
       <li>IRS, <a href="https://www.irs.gov/businesses/small-businesses-self-employed/when-to-get-a-new-ein">When to get a new EIN</a></li>
-      <li>Stock and vesting tools, checked Dec. 11, 2026: 8 Del. C. <a href="https://delcode.delaware.gov/title8/c001/sc001/">§ 102(a)(4)</a> and <a href="https://delcode.delaware.gov/title8/c001/sc005/index.html">§§ 151(a), 151(g), 153(a), 161</a>; <a href="https://www.law.cornell.edu/uscode/text/26/83">26 U.S.C. § 83(b)</a></li>
-      <li>Clinic materials: a completed Pennsylvania LLC to Delaware corporation matter and its emails, the clinic syllabus and intake procedures, the clinic email templates, the fall class presentation on conversions, the clinic's conversion templates, and a fellow clinician's screenshots of the Pennsylvania online Statement of Conversion. Names, numbers and addresses in the screenshots were replaced with Acme placeholders, and sample emails were rewritten for Acme.</li>
+      <li>Stock and vesting tools, checked in December 2026: 8 Del. C. <a href="https://delcode.delaware.gov/title8/c001/sc001/">§ 102(a)(4)</a> and <a href="https://delcode.delaware.gov/title8/c001/sc005/index.html">§§ 151(a), 151(g), 153(a), 161</a>; <a href="https://www.law.cornell.edu/uscode/text/26/83">26 U.S.C. § 83(b)</a></li>
+      <li>Clinic materials: one law school clinic's syllabus, procedures, templates and class materials, and pictures of the Pennsylvania online Statement of Conversion. Names, numbers and addresses in the pictures were replaced with Acme placeholders, and the sample emails were written for Acme.</li>
     </ul>
-    <p class="small"><strong>Not checked against a primary source:</strong> 8 Del. C. §§ 102(b)(7) and 141(f), the planned windows in the trail clock, the general descriptions of vesting, reserved shares, common stock and par value in the stock tools, the federal tax points at stop 12, first-year due dates in the date planner, the text of 15 Pa.C.S. § 4124(b) itself (confirmed in force and cross-referenced; the two-newspaper rule is from Department of State guidance), and the Pennsylvania portal screens, which are screenshots from one filing and may have changed.</p>
+    <p class="small"><strong>Not checked against a primary source:</strong> 8 Del. C. §§ 102(b)(7) and 141(f), the planned windows in the trail clock, the general descriptions of vesting, reserved shares, common stock and par value in the stock tools, the federal tax points at stop 12, first-year due dates in the date planner, the text of 15 Pa.C.S. § 4124(b) itself (confirmed in force and cross-referenced; the two-newspaper rule is from Department of State guidance), and the Pennsylvania portal screens, which may have changed since the pictures were taken.</p>
     <p class="small">Wilma, the five people, the park, the trail signs and the map are original illustration generated with Higgsfield for this page, and eight of the landmarks along the way were modeled in <a href="https://www.blender.org/">Blender</a>. The walk is a picture of a legal change, not a move: nothing travels, and Acme can stay in Pennsylvania and register there as a foreign corporation. Your walk is saved in this browser only.</p>
-    <h3>Credits and licences</h3>
-    <p class="small">The park is drawn with <a href="https://pixijs.com/">PixiJS</a> and PixiJS Filters (MIT licence), and the boards move with <a href="https://gsap.com/">GSAP</a> (GreenSock standard licence). The tool charts are drawn with <a href="https://echarts.apache.org/">Apache ECharts</a> (Apache License 2.0) and the full-view pop-out is <a href="https://photoswipe.com/">PhotoSwipe</a> (MIT licence). The typefaces are Fredoka and Source Sans 3 (SIL Open Font License 1.1). The licence texts travel with the page files. The bark is a generated sound effect; every other sound is made in the page.</p>
+    <h3>Credits and licenses</h3>
+    <p class="small">The park is drawn with <a href="https://pixijs.com/">PixiJS</a> and PixiJS Filters (MIT license), and the boards move with <a href="https://gsap.com/">GSAP</a> (GreenSock standard license). The tool charts are drawn with <a href="https://echarts.apache.org/">Apache ECharts</a> (Apache License 2.0) and the full-view pop-out is <a href="https://photoswipe.com/">PhotoSwipe</a> (MIT license). The typefaces are Fredoka and Source Sans 3 (SIL Open Font License 1.1). The tour is <a href="https://driverjs.com/">Driver.js</a>, the puddle review runs on <a href="https://github.com/open-spaced-repetition/ts-fsrs">ts-fsrs</a>, the Word copies are filled by <a href="https://github.com/alonrbar/easy-template-x">easy-template-x</a> with <a href="https://stuk.github.io/jszip/">JSZip</a>, and <a href="https://github.com/GoogleChrome/workbox">Workbox</a> keeps the trail working offline (all MIT license). The license texts travel with the page files. The bark is a generated sound effect; every other sound is made in the page.</p>
   </div>
 </template>
 
@@ -1783,10 +1827,10 @@ var WHO={c:'CLIENT',a:'ATTORNEY',p:'CLINIC PARTNER',s:'YOURSELF'};
   var s=STOPS[9];
   s.title='The filing meeting: Pennsylvania online';
   s.lede='Pennsylvania\'s online system turns the paper forms into one guided filing with ten sections. Walk the client through it on a shared screen, section by section. After this stop the trail crosses the creek by the footbridge on the effective date.';
-  s.clinic=['Prepare a field map ahead of time: a worksheet with exactly what to type in each section.','Hold the meeting on Zoom or in person with both of you looking at the screen. The client logs in, types and pays. You guide.','Use the screen-by-screen walkthrough below. The form has a Save Draft button if the meeting runs out of time.','Stop at the Confirm section and read it together, line by line, before signing.','Afterward, watch My Work Queue for the state\'s decision, save the confirmation, and leave a '+CASE+' note the same day.','If a screen does not match what you expected, call the Department of State. The clinic found this online route by phone the day before filing.'];
+  s.clinic=['Prepare a field map ahead of time: a worksheet with exactly what to type in each section.','Hold the meeting on Zoom or in person with both of you looking at the screen. The client logs in, types and pays. You guide.','Use the screen-by-screen walkthrough below. The form has a Save Draft button if the meeting runs out of time.','Stop at the Confirm section and read it together, line by line, before signing.','Afterward, watch My Work Queue for the state\'s decision, save the confirmation, and leave a '+CASE+' note the same day.','If a screen does not match what you expected, call the Department of State.'];
   s.matter=['<strong>Where it lives.</strong> Business Filing Services, then search the LLC, open it, File Amendment, Statement of Conversion. '+F,'<strong>Fees.</strong> The entry screen says $70, plus $250 for the Foreign Registration Statement when a domestic entity converts to a foreign one. '+F+' Both match the state fee page. '+V,'<strong>Nonrefundable.</strong> The fee screen says fees are not refunded on rejected filings. Check every section before paying. '+F,'<strong>What it states.</strong> Both entities\' names, types and jurisdictions, any delayed effective date, and that the plan was approved under Chapter 3. '+V,'<strong>Tax clearance.</strong> Converting into an unregistered foreign entity requires clearance certificates. They are not required when the new entity registers to do business at the same time, which is what this filing does. '+V,'<strong>Leaving entirely is different.</strong> The form\'s own note sends a business that will no longer be registered in Pennsylvania to a separate Statement of Conversion (Out) form. Acme is staying. '+F];
   s.pack=[['Field map for the online form','Prepared'],['Statement of Conversion with docketing statement','Filed, submitted'],['Foreign registration','Filed, submitted'],['Payment receipt and work queue confirmation','Saved to file']];
-  s.hazard='The name field. The screenshots show the form carrying the old LLC name into the business name boxes. Type the new corporate name, "Acme, Corp.", in both. A wrong name here goes on the public record, and the fee is not refunded.';
+  s.hazard='The name field. The form can carry the old LLC name into the business name boxes. Type the new corporate name, "Acme, Corp.", in both. A wrong name here goes on the public record, and the fee is not refunded.';
   s.dos=true;
 })();
 
@@ -1795,15 +1839,15 @@ var DOS=[
  {t:'Search for the LLC',d:'Search the current business name. Check the status column reads Active before going further.',a:'Search "acme". One result: Acme, LLC, Domestic Limited Liability Company, Active.',img:[[2,'Business Search results']]},
  {t:'Open the record and choose File Amendment',d:'Press the blue button with the company name. A side panel opens with the record. Compare it to your file, then press File Amendment.',a:'Check the filing date, registered office and listed officers against the operating agreement.',img:[[3,'Entity side panel']]},
  {t:'Pick Statement of Conversion',d:'Scroll the amendment list to Statement of Conversion. The description gives the fees: $70, plus $250 for the Foreign Registration Statement when converting from a domestic to a foreign entity.',a:'Expect $320 in Pennsylvania fees.',img:[[4,'File Amendment list']]},
- {t:'Section 1: Converting entity information',d:'File number, name, original file date, type and jurisdiction come in prefilled. Fill in the statutory reference, confirm the registered office, and tick the box that the plan was approved under 15 Pa.C.S. Chapter 3, Subchapter E.',a:'The statutory reference is the law the LLC was formed under. Tick the approval box only after the members have signed the plan.',img:[[5,'Converting record information'],[6,'Statutory reference, registered office, approval']]},
+ {t:'Section 1: Converting entity information',d:'File number, name, original file date, type and jurisdiction come in prefilled. Fill in the statutory reference, confirm the registered office, and check the box that says the plan was approved under 15 Pa.C.S. Chapter 3, Subchapter E.',a:'The statutory reference is the law the LLC was formed under. Check the approval box only after the members have signed the plan.',img:[[5,'Converting record information'],[6,'Statutory reference, registered office, approval']]},
  {t:'Section 2: Converted entity information',d:'Choose the converted association type. For a move to Delaware it is Foreign Business Corporation, then United States, then the state. The domestic choices bring up Pennsylvania subtypes, which are not this deal. Then set the effective date and the email for state notices.',a:'Foreign Business Corporation. United States. Delaware. Effective "on a future specific date": {EFFY}. Opt in to email notices.',img:[[7,'Type dropdown'],[10,'Foreign Business Corporation: jurisdiction'],[11,'Effective date and email notices'],[8,'Not this: domestic corporation subtypes'],[9,'Not this: same-type conversion is blocked']]},
- {t:'Section 3: Converted name',d:'A corporation needs a designator such as corporation, incorporated, limited, company, or an abbreviation. Say whether a reserved name is being used, type the new name twice, and answer the consent-to-use-name question.',a:'No reserved name. Business name: Acme, Corp. Consent is not required because the name is available.',img:[[12,'Name section'],[13,'No reserved name: type the name and answer consent'],[14,'If a name was reserved']]},
- {t:'Section 4: Converted addresses',d:'Keep or change the Pennsylvania registered office. It is either a street address in the Commonwealth or a commercial registered office provider.',a:'Acme keeps its existing Pennsylvania address as the registered office.',img:[[15,'New registered office']]},
- {t:'Section 5: Docketing statement',d:'The docketing statement is built in. The description of business activity must be specific. The form says "any and all lawful purposes" is not sufficient. Then the person responsible for initial tax reports, the EIN, and the fiscal year end.',a:'A one-sentence description of what Acme sells. Member A as tax responsible party. The corporation\'s EIN. Fiscal year end 12 / 31.',img:[[16,'Business description and tax responsible party'],[17,'EIN and fiscal year end']]},
+ {t:'Section 3: Converted name',d:'A corporation needs a designator such as corporation, incorporated, limited, company, or an abbreviation. Say whether a reserved name is being used, type the new name twice, and answer the consent-to-use-name question.',a:'No reserved name. Business name: Acme, Corp. Consent is not required because the name is available. The pictures come from a different kind of filing, so follow the words here.',img:[[12,'Name section'],[13,'No reserved name: type the name and answer consent'],[14,'If a name was reserved']]},
+ {t:'Section 4: Converted addresses',d:'Keep or change the Pennsylvania registered office. It is either a street address in the Commonwealth or a commercial registered office provider.',a:'Acme keeps its existing Pennsylvania address as the registered office. The picture shows the other choice, so follow the words here.',img:[[15,'New registered office']]},
+ {t:'Section 5: Docketing statement',d:'The docketing statement is built in. The description of business activity must be specific. The form says "any and all lawful purposes" is not sufficient. Then the person responsible for initial tax reports, the EIN, and the fiscal year end.',a:'A one-sentence description of what Acme sells. Member A as tax responsible party. Fiscal year end 12 / 31. The EIN: ask your supervising attorney before the meeting. A corporation that does not exist yet cannot have its own number.',img:[[16,'Business description and tax responsible party'],[17,'EIN and fiscal year end']]},
  {t:'Section 6: Other information',d:'Stock. Choose stock share basis and enter the aggregate number of shares authorized.',a:'Stock basis. 10,000,000 shares authorized, matching the Certificate of Incorporation.',img:[[18,'Stock']]},
  {t:'Section 7: Attachments',d:'Both uploads are optional. One is for other provisions. The other lets a signed plan of conversion be filed in place of the statement. The clinic keeps the plan in the company records and does not upload it.',a:'No attachments.',img:[[19,'Attachments']]},
  {t:'Section 8: Processing fees',d:'The fee screen shows the amount due and the service options: standard, same day ($100), three hour ($300), one hour ($1,000). Fees are nonrefundable on accepted and rejected filings. Visa or Mastercard.',a:'Standard processing. The screenshot shows $70 because that sample run was not a foreign conversion.',img:[[20,'Processing fee and service option']]},
- {t:'Sections 9 and 10: Confirm, then sign and file',d:'Review the summary exactly as it will appear on the state\'s records. Then check the three declarations, enter the signer\'s capacity, typed signature and date, choose File Online and pay. The state reviews before accepting. Track it in My Work Queue.',a:'Member A signs as President. Read the name, the state and the effective date aloud before pressing File Online.',img:[[21,'Confirm'],[22,'Electronic signature and File Online']]}
+ {t:'Sections 9 and 10: Confirm, then sign and file',d:'Review the summary exactly as it will appear on the state\'s records. Then check the three declarations, enter the signer\'s capacity, typed signature and date, choose File Online and pay. The state reviews before accepting. Track it in My Work Queue.',a:'Member A signs for Acme, LLC, the company that is converting, so the capacity is Member, not President. Read the name, the state and the effective date aloud before pressing File Online.',img:[[21,'Confirm'],[22,'Electronic signature and File Online']]}
 ];
 
 /* ---------- one to ten members ----------
@@ -1850,7 +1894,14 @@ var $=function(id){return document.getElementById(id);};
 var KEY='acme-wilma-v1', cur=1, dosAt=0, tab=0, scr='', guideAt=1, st;
 function blank(){ return {started:0,seen:{},trap:{},rel:{},ask:{},act:{},rev:{},names:{},slip:{},play:{},back:{},clr:{},rest:{},mc:3,v:2}; }
 try{ st=JSON.parse(localStorage.getItem(KEY)||'null')||blank(); }catch(e){ st=blank(); }
+if(typeof st!=='object'||Array.isArray(st)) st=blank();
 ['seen','trap','rel','ask','act','rev','names','slip','play','back','clr','rest'].forEach(function(k){ if(!st[k]||typeof st[k]!=='object') st[k]={}; });
+/* a saved walk is text from this browser: a date has to be a date and a number a number before the page uses it */
+if(st.start&&!okDay(st.start)) delete st.start;
+Object.keys(st.act).forEach(function(k){ if(!okDay(st.act[k])) delete st.act[k]; });
+if(st.calc&&!(Array.isArray(st.calc.mem)&&st.calc.mem.every(function(x){ return typeof x==='number'&&isFinite(x); }))) delete st.calc;
+['trap','slip','play','back','rev'].forEach(function(k){ Object.keys(st[k]).forEach(function(n){ if(!st[k][n]||typeof st[k][n]!=='object') delete st[k][n]; }); });
+['trap','play','back'].forEach(function(k){ Object.keys(st[k]).forEach(function(n){ var o=st[k][n]; ['tried','r','found','no'].forEach(function(x){ if(x in o&&!Array.isArray(o[x])) delete o[x]; }); if(k==='back'&&!o.tried) o.tried=[]; }); });
 function save(){ try{ localStorage.setItem(KEY,JSON.stringify(st)); }catch(e){} }
 var STEPS=['Brief','Moves','Ask','Send','Trap'];
 function seenCount(n){ var a=st.seen[n]||{}, c=0; for(var i=0;i<5;i++) if(a[i]) c++; return c; }
@@ -1858,18 +1909,21 @@ function seenCount(n){ var a=st.seen[n]||{}, c=0; for(var i=0;i<5;i++) if(a[i]) 
 function isDone(n){ return !!st.clr[n]||(trapOK(n)&&tabLeft(n)<0&&!playOpen(n)&&!relLeft(n)); }
 if(!st.v){ STOPS.forEach(function(s){ var t=st.trap[s.n]; if(seenCount(s.n)===5&&t&&t.ok) st.clr[s.n]=1; }); st.v=2; }
 function score(){
-  var x=Object.keys(st.rel).length*10;
+  var x=gotPapers()*10;
   Object.keys(st.trap).forEach(function(n){ if(st.trap[n].ok) x+= st.trap[n].miss?25:50; });
   Object.keys(st.ask).forEach(function(k){ var q=k.split('-'); if(ASK[q[0]]&&ASK[q[0]][q[1]]&&ASK[q[0]][q[1]][0]===st.ask[k]) x+=5; });
   return x+playScore();
 }
 function toast(t,bad){ var e=$('toast'); e.textContent=t; e.className='toast'+(bad?' bad':''); void e.offsetWidth; e.className='toast on'+(bad?' bad':''); }
-function hop(cls){ if(cls==='jump') SND.play('jump'); pov.hop={cls:cls,t0:null,k2:0,ms:0}; kick(); var r=$('runner'); r.setAttribute('class',cls); setTimeout(function(){ if(r.getAttribute('class')===cls) r.setAttribute('class',''); },650); }
+/* d is how far ahead a jump should bring her, when there is somewhere to go: over the puddle, or up to the papers on the line */
+function hop(cls,d,run){ if(pov.hop&&pov.hop.air) return; /* a leap is always finished */ var mv=cls==='jump'&&pov.running&&pov.t0!==null&&!pov.xing&&MO.walk&&run>60&&!!IM.spring; pov.hop={cls:cls,t0:null,k2:0,ms:0,v0:mv?pov.spd||0:0,late:pov.hop&&pov.hop.late||0}; if(mv){ pov.running=false; pov.hop.late=1; } if(cls==='jump'&&((pov.running&&!mv)||!leapGo(pov.hop,d||0,run||0))) SND.play('jump'); kick(); var r=$('runner'); r.setAttribute('class',cls); setTimeout(function(){ if(r.getAttribute('class')===cls) r.setAttribute('class',''); },650); }
 var TRAPS=window.TRAIL_CONTENT.traps; /* from content/puddles/*.ink */
 var toolState={mem:[500,300,200],uS:1000000,vAuto:1,eff:'2027-04-01',pages:3,deSpeed:'0',paSpeed:'0',vWho:'0',vShares:'',vIssue:'',vStart:'',vMonths:'48',vCliff:'12',vFreq:'1',vAsOf:'',sCommon:7000000,sPref:3000000,sRes:0,sPar:0.0001};
 var fmt=function(n){return n.toLocaleString('en-US');}, money=function(n){return '$'+n.toLocaleString('en-US');};
 var TOTAL_RELICS=0;
 function countPapers(){ TOTAL_RELICS=STOPS.reduce(function(a,s){return a+s.pack.length;},0); }
+/* papers fetched that are still on a line: a walk saved for a company of another size can hold more */
+function gotPapers(){ return Object.keys(st.rel).filter(function(k){ var q=k.split('-'), s=STOPS[q[0]-1]; return !!s&&!!s.pack[q[1]]; }).length; }
 countPapers();
 
 /* the company in this walk: how many members it has. Asked on the start page, and fixed once the walk begins */
@@ -1879,7 +1933,7 @@ function by(one,two,three,more){ return MC===1?one:(MC===2?two:(MC>3&&more!==und
 function nMembers(){ return NUMW[MC]+(MC===1?' member':' members'); }
 function setMembers(k){
   var i, n, r, x;
-  MC=k>=1&&k<=TOPM&&k===Math.floor(k)?k:3; st.mc=MC;
+  MC=k>=1&&k<=TOPM&&k===Math.floor(k)?k:3; st.mc=MC; SLIPS=null; /* the emails change with the company, so look for their wrong line again */
   MEMS=UNITS[MC].map(function(u,j){ return 'Member '+ABC.charAt(j); }); UN=UNITS[MC].map(commas); SH=UNITS[MC].map(function(u){ return commas(u*1000); }); PCT=UNITS[MC].map(function(u){ return u/10+'%'; });
   if(!TALK) TALK=JSON.stringify({radio:RADIO,need:NEED,dos:DOS});
   for(i=0;i<STOPS.length;i++){ n=i+1; r=stopFor(n,MC); for(x in STOPS[i]) delete STOPS[i][x]; for(x in r.stop) STOPS[i][x]=r.stop[x]; ASK[n]=r.ask; TRAPS[n]=r.trap; }
@@ -1893,7 +1947,7 @@ function setMembers(k){
 var DAY=86400000;
 var MS=['Jan.','Feb.','Mar.','Apr.','May','June','July','Aug.','Sept.','Oct.','Nov.','Dec.'];
 var ML=['January','February','March','April','May','June','July','August','September','October','November','December'];
-var SCHED={1:[0,0,'day 0'],2:[3,7,''],3:[14,21,''],4:[25,35,''],5:[32,42,''],6:[39,49,''],7:[46,62,''],8:[63,63,'signing day'],9:[66,66,'filing meeting, part 1'],10:[66,66,'filing meeting, part 2'],11:[80,80,'effective date'],12:[80,101,'weeks after closing'],13:[80,170,'and every year after'],14:[84,84,'trail\'s end']};
+var SCHED={1:[0,0,'day 0'],2:[3,7,''],3:[14,21,''],4:[25,35,''],5:[32,42,''],6:[39,49,''],7:[46,62,''],8:[63,63,'signing day'],9:[66,66,'filing meeting, part 1'],10:[66,66,'filing meeting, part 2'],11:[80,80,'effective date'],12:[80,101,'after the effective date'],13:[80,170,'and every year after'],14:[84,84,'trail\'s end']};
 var WAITS={
  2:['Client','Every member signed the engagement letter'],
  3:['Client','The client returned the questionnaire and documents'],
@@ -1905,10 +1959,12 @@ var WAITS={
  9:['Client','The client filed in Delaware'],
  10:['Client','The client filed in Pennsylvania'],
  11:['Client','The effective date of the conversion'],
- 12:['Client','The client has the new EIN and updated the bank'],
+ 12:['Client','The client has the right EIN and has updated the bank'],
  13:['Client','The client placed both newspaper notices'],
  14:['You','You sent the close-out email']
 };
+/* a company with one member reads differently on three of these */
+function waitOf(n){ var one=MC===1&&{2:'Member A signed the engagement letter',8:'Member A signed bucket 1'}[n]; return one?[WAITS[n][0],one]:WAITS[n]; }
 function pd(s){ var m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(s||''); return m?Date.UTC(+m[1],+m[2]-1,+m[3]):null; }
 function iso(t){ return new Date(t).toISOString().slice(0,10); }
 function todayT(){ var d=new Date(); return Date.UTC(d.getFullYear(),d.getMonth(),d.getDate()); }
@@ -1925,8 +1981,11 @@ function plan(n){
   if(n===1) return [startT(),startT()];
   var base=startT(), k, a;
   for(k=Math.min(n-1,11);k>=2;k--){ a=pd(st.act[k]); if(a!==null){ base=a-SCHED[k][1]*DAY; break; } }
-  return [base+SCHED[n][0]*DAY, base+SCHED[n][1]*DAY];
+  a=base+SCHED[n][0]*DAY; if(SCHED[n][0]===SCHED[n][1]){ a=workDay(a); return [a,a]; }
+  return [n>11?Math.max(a,effT()):a, base+SCHED[n][1]*DAY]; /* tax and notices wait for the effective date, also when that day moved to a Monday */
 }
+/* a step planned for a single day (signing, the filing meeting, the effective date, close-out) is never planned for a Saturday or a Sunday: it moves to the Monday */
+function workDay(t){ var d=new Date(t).getUTCDay(); return t+(d===6?2:(d===0?1:0))*DAY; }
 function doneT(n){ return n===1?startT():pd(st.act[n]); }
 function effT(){ var a=pd(st.act[11]); return a===null?plan(11)[0]:a; }
 function signT(){ var a=pd(st.act[8]); return a===null?plan(8)[0]:a; }
@@ -1950,7 +2009,7 @@ function paceText(){
   return s;
 }
 function clockStrip(n){
-  var w=WAITS[n], a=st.act[n]||'', p=plan(n), late=doneT(n)===null&&st.start&&plan(n)[1]<todayT()&&lateStop()===n;
+  var w=waitOf(n), a=st.act[n]||'', p=plan(n), late=doneT(n)===null&&st.start&&plan(n)[1]<todayT()&&lateStop()===n;
   var h='<div class="clockstrip'+(late?' late':'')+'"><span><b>'+(n===1?'Start':'Planned')+'</b> '+dRange(p[0],p[1])+'</span>';
   if(n===1) h+='<label><span>Your start date</span><input type="date" data-start="1" value="'+(st.start||'')+'"></label>';
   if(w) h+='<label><span><i>'+w[0]+'.</i> '+w[1]+' on</span><input type="date" data-log="'+n+'" value="'+a+'"></label>';
@@ -1961,7 +2020,7 @@ function clockStrip(n){
 function clockHTML(){
   var t=todayT(), p=paceN();
   var rows=STOPS.map(function(s){
-    var n=s.n, w=WAITS[n], pl=plan(n), a=doneT(n), cls=(n===p?'pace ':'')+(a===null&&st.start&&pl[1]<t?'late':''), note='';
+    var n=s.n, w=waitOf(n), pl=plan(n), a=doneT(n), cls=(n===p?'pace ':'')+(a===null&&st.start&&pl[1]<t?'late':''), note='';
     if(a!==null&&n>1){ var d=Math.round((a-pl[1])/DAY); note=d===0?'on plan':(d>0?d+(d===1?' day':' days')+' later than planned':(-d)+(d===-1?' day':' days')+' earlier than planned'); }
     return '<tr class="'+cls+'"><td class="num-r">'+n+'</td><td><b>'+s.label+'</b>'+(n===p?' <span class="paceflag">you should be here</span>':'')+'</td><td>'+dRange(pl[0],pl[1])+'</td><td>'+(w?'<i class="who">'+w[0]+'.</i> '+w[1]:'Your start date')+'</td><td>'+(n===1?dShort(startT()):'<input type="date" data-log="'+n+'" value="'+(st.act[n]||'')+'" aria-label="Date logged for stop '+n+'">')+(note?'<div class="small">'+note+'</div>':'')+'</td></tr>';
   }).join('');
@@ -2109,13 +2168,14 @@ function paintMap(){
   Array.prototype.forEach.call(document.querySelectorAll('.wp'),function(w){
     var n=+w.getAttribute('data-n');
     w.setAttribute('class','wp'+(isDone(n)?' done':'')+(n===cur?' cur':'')+(n===pace?' pace':''));
+    w.setAttribute('aria-label',n+' '+STOPS[n-1].label+'. Stop '+n+' of '+STOPS.length+': '+STOPS[n-1].title+(isDone(n)?', cleared':'')+(n===cur?', you are here':''));
   });
   runTo(LEN*frac(cur-1));
   $('hNum').textContent=cur;
   $('hLabel').textContent=STOPS[cur-1].label;
   $('hLeg').textContent='Walk '+(walkOf(cur)+1)+' of '+WALKS.length+' · stop '+cur+' of '+STOPS.length;
   countTo($('hScore'),score()); paintTrust();
-  $('hRelics').textContent=Object.keys(st.rel).length+' / '+TOTAL_RELICS;
+  $('hRelics').textContent=gotPapers()+' / '+TOTAL_RELICS;
   $('prev').disabled=cur===1; $('next').disabled=cur===STOPS.length;
   paintVital(); paintMini();
 }
@@ -2125,21 +2185,21 @@ var WHOT={c:'Client',a:'Attorney',p:'Clinic partner',s:'Yourself'};
 function askHTML(n){ return '<ul class="orders">'+ASK[n].map(function(q){ return '<li><b>'+WHOT[q[0]]+'</b><span>'+q[1]+'</span></li>'; }).join('')+'</ul>'; }
 function dosHTML(){
   var s=DOS[dosAt];
-  return fill('<div class="dos" id="dos"><div class="doshead"><h4>Screen by screen: Pennsylvania\'s online Statement of Conversion</h4><p class="small">From a fellow clinician\'s screenshots of the live form. Names, numbers and addresses were replaced with Acme placeholders. Screens can change, so trust the live form over these pictures. '+F+'</p></div>'
+  return fill('<div class="dos" id="dos"><div class="doshead"><h4>Screen by screen: Pennsylvania\'s online Statement of Conversion</h4><p class="small">Pictures of the online form. Names, numbers and addresses were replaced with Acme placeholders. Screens can change, so trust the live form over these pictures. '+F+'</p></div>'
    +'<div class="dosnav" role="group" aria-label="Screens"><button class="btn sm" type="button" data-dos="'+(dosAt-1)+'" aria-label="Previous screen"'+(dosAt===0?' disabled':'')+'>'+IC('left')+'</button>'
    +DOS.map(function(x,i){ return '<button class="n" type="button" data-dos="'+i+'" aria-label="Screen '+(i+1)+': '+x.t+'"'+(i===dosAt?' aria-current="true"':'')+'>'+(i+1)+'</button>'; }).join('')
    +'<button class="btn sm" type="button" data-dos="'+(dosAt+1)+'" aria-label="Next screen"'+(dosAt===DOS.length-1?' disabled':'')+'>'+IC('right')+'</button></div>'
    +'<div class="dosbody"><div><div class="when">Screen '+(dosAt+1)+' of '+DOS.length+'</div><h3>'+s.t+'</h3><p>'+s.d+'</p><div class="acme"><strong>For Acme.</strong> '+s.a+'</div>'
    +'<button class="btn sm full" type="button" data-zoom="'+s.img[0][0]+'">'+IC('zoom')+'<span>Open the full view</span></button></div>'
    +'<div class="shots'+(s.img.length>1?' many':'')+'">'+s.img.map(function(im){ var f=('0'+im[0]).slice(-2), dm=DOSDIM[f]||[1280,800]; return '<figure><div class="bar"><i></i><i></i><i></i><span>Pennsylvania online filing · sample screen with Acme placeholders</span></div>'
-     +'<button type="button" class="zoom" data-zoom="'+im[0]+'" aria-label="Open the full view: '+im[1]+'"><img src="img/dos-'+f+'.webp?v=6" width="'+dm[0]+'" height="'+dm[1]+'" alt="Screenshot: '+im[1]+'" loading="lazy"><span class="zb">'+IC('zoom')+'Full view</span></button><figcaption>'+im[1]+'</figcaption></figure>'; }).join('')+'</div></div></div>');
+     +'<button type="button" class="zoom" data-zoom="'+im[0]+'" aria-label="Open the full view: '+im[1]+'"><img src="img/dos-'+f+'.webp?v=7" width="'+dm[0]+'" height="'+dm[1]+'" alt="Screenshot: '+im[1]+'" loading="lazy"><span class="zb">'+IC('zoom')+'Full view</span></button><figcaption>'+im[1]+'</figcaption></figure>'; }).join('')+'</div></div></div>');
 }
 function toolsHTML(s){ return [].concat(s.tool||[]).map(toolHTML).join(''); }
 function toolHTML(k){
   if(k==='units') return '<div class="tool"><h4>Units to shares: the conversion table</h4><p class="small">Acme has '+nMembers()+'. Add or remove members and change the units or the share count to model your own matter and see how a pro rata conversion resolves to whole shares.</p><div class="row" id="memRow"></div>'
     +'<div class="u-wrap"><div class="chart ch-unit" id="uChart"></div><div class="scroll"><table><thead><tr><th>Member</th><th class="num-r">LLC units</th><th class="num-r">Percentage</th><th class="num-r">Shares of common stock</th></tr></thead><tbody id="unitBody"></tbody></table></div></div><p class="small" id="unitNote"></p></div>';
   if(k==='dates') return '<div class="tool"><h4>Date planner: the creek and the two buckets</h4><div class="row"><label class="fld" for="eff">Effective date<input type="date" id="eff"></label></div>'
-    +'<div class="buckets"><div class="side"><h4>Bucket 1: dated before</h4><ul>'+by('<li>Written consent of the only member</li><li>Plan of conversion (the member, plan only)</li>','<li>Members\' unanimous consent (every member)</li><li>Plan of conversion (every member, plan only)</li>','<li>Members\' unanimous consent (every member)</li><li>Plan of conversion (every member, plan only)</li>')+'<li>Certificate of Conversion (one authorized person)</li><li>Certificate of Incorporation (incorporator only)</li></ul></div>'
+    +'<div class="buckets"><div class="side"><h4>Bucket 1: dated before</h4><ul>'+by('<li>Written consent of the only member</li><li>Plan of Conversion (the member, plan only)</li>','<li>Members\' unanimous consent (every member)</li><li>Plan of Conversion (every member, plan only)</li>','<li>Members\' unanimous consent (every member)</li><li>Plan of Conversion (every member, plan only)</li>')+'<li>Certificate of Conversion (one authorized person)</li><li>Certificate of Incorporation (incorporator only)</li><li>Foreign Registration Statement (Member A alone, as President)</li></ul></div>'
     +'<div class="mid">Effective date<b id="effOut"></b></div>'
     +'<div class="side"><h4>Bucket 2: dated on or after</h4><ul><li>Organizational board consent (every director)</li><li>Stock certificates (two authorized officers)</li>'+by('','<li>Stockholders\' agreement (company and every stockholder)</li>','<li>Stockholders\' agreement (company and every stockholder)</li>')+'<li>Any license or contract in the corporation\'s name</li></ul></div></div>'
     +'<div class="chart ch-date" id="dChart"></div><ul class="ch-key"><li class="k-win">Filing window: Delaware takes the filing up to 90 days before the effective date</li><li class="k-corp">From the effective date Acme is a corporation, and bucket 2 is dated from here</li></ul>'
@@ -2179,7 +2239,7 @@ function toolHTML(k){
     +'<div><dt><i class="key c-res"></i>Reserved</dt><dd>Unissued shares the board has set aside for a purpose, such as an equity plan or a third party owed equity. They stay unissued until granted. '+I+'</dd></div>'
     +'<div><dt><i class="key c-common"></i>Common stock</dt><dd>Ordinary ownership: the vote, and whatever is left after everyone with a prior claim is paid. '+I+' It is what '+by('Member A receives for the','the members receive for their','the members receive for their')+' units. '+F+'</dd></div>'
     +'<div><dt><i class="key c-pref"></i>Preferred stock</dt><dd>A separate class that can carry preferences over the common, such as being paid first. A charter may create classes and series with their own powers and preferences. <span class="mono">§ 151(a)</span> '+V+'</dd></div>'
-    +'<div><dt><i class="key c-pref"></i>Blank check preferred</dt><dd>Preferred that the charter authorizes with the terms left open. The charter expressly lets the board fix those terms later by resolution, and a certificate of designations is then filed in Delaware. <span class="mono">§§ 102(a)(4), 151(a), 151(g)</span> '+V+' It is how a company leaves room for investors without rewriting the charter first. '+I+'</dd></div>'
+    +'<div><dt><i class="key c-pref"></i>Blank-check preferred</dt><dd>Preferred that the charter authorizes with the terms left open. The charter expressly lets the board fix those terms later by resolution, and a certificate of designations is then filed in Delaware. <span class="mono">§§ 102(a)(4), 151(a), 151(g)</span> '+V+' It is how a company leaves room for investors without rewriting the charter first. '+I+'</dd></div>'
     +'<div><dt>Par value</dt><dd>A nominal amount per share stated in the charter. It is not what the stock is worth. It sets a floor on the issue price and feeds Delaware\'s franchise tax math, which is why Acme uses $0.0001. '+I+'</dd></div>'
     +'</dl></div>';
   return '';
@@ -2634,7 +2694,8 @@ function drawGL(){
     if(!REDUCE) for(i=0;i<FLY.length*(hi?2:1);i++){ o=FLY[i%FLY.length]; var fa2=(o.a+i*0.41)%1, fxx=(((o.c+i*0.29)%1*LW*1.4+Math.sin(T*0.5+fa2*7)*46-cam*0.9)%(LW+60)+LW+60)%(LW+60)-30, fyy=GY-40-((o.d+i*0.23)%1)*190+Math.sin(T*0.8+o.b*8+i)*22+oy, fa=dusk*Math.max(0,Math.sin(T*1.7+fa2*20));
       sp=GL.blob('glow','dot',fxx,fyy,11,11,0xdcff78,fa); sp.blendMode='add'; }
     /* the marker for this stop stays readable after dark */
-    if(curSign){ sp=GL.spr('text',signTex(cur)); sp.position.set(curSign[0]-curSign[2]/2,curSign[1]+oy); sp.scale.set(0.5,0.5); sp.alpha=dusk*0.8; } }
+    pov.sgn=pov.hop&&pov.hop.air?0:Math.min(1,(pov.sgn===undefined?1:pov.sgn)+0.05);
+    if(curSign&&pov.sgn>0){ sp=GL.spr('text',signTex(cur)); sp.position.set(curSign[0]-curSign[2]/2,curSign[1]+oy); sp.scale.set(0.5,0.5); sp.alpha=dusk*0.8*pov.sgn; } }
   cues(T,fxp,base,sx); cheerFx(T); crossFx(T,sx);
   GL.end();
   if(got!==pov.got){ if(got>pov.got&&pov.got>=0&&pov.running) SND.play('treat'); pov.got=got; $('hCoins').textContent=got+' / '+PC.length; }
@@ -2644,7 +2705,7 @@ function wilmaGL(x,T,sun,hi){ var A=wilmaNow(T); wilmaDrawGL(x,T,sun,hi,A); fetc
 function wilmaDrawGL(x,T,sun,hi,A){
   var hp=pov.hop, ps=WS/PD, pw=x+(SIT.sit.paw-IM.sit.width/2)*ps, gy=GY+7, i, u, sp, t, f=A.f, jy=A.jy, rot=A.rot, kx=A.sx, ky=A.sy, dx=A.dx, px, py, cr=Math.cos(rot), srn=Math.sin(rot); if(!IM.sit) return;
   if(A.dust) for(i=0;i<5;i++){ var dp=((pov.pos/150+i/5)%1+1)%1; GL.blob('actors','dot',x-A.w*0.30-dp*56,GY+1-dp*13,8+dp*17,5+dp*10,0xe2cca0,(1-dp)*0.5*A.dust); }
-  u=(T-pov.landAt)/0.42; if(!REDUCE&&u>=0&&u<1) for(i=-1;i<=1;i+=2){ GL.blob('actors','dot',x+dx+i*(34+u*56),GY+2-u*10,12+u*20,7+u*10,0xe2cca0,(1-u)*0.6); GL.blob('actors','dot',x+dx+i*(18+u*30),GY+4-u*4,8+u*12,5+u*6,0xe2cca0,(1-u)*0.45); }
+  u=(T-pov.landAt)/0.42; if(!REDUCE&&u>=0&&u<1) for(i=-1;i<=1;i+=2){ GL.blob('actors','dot',x+dx+(pov.landX||0)+i*(34+u*56),GY+2-u*10,12+u*20,7+u*10,0xe2cca0,(1-u)*0.6); GL.blob('actors','dot',x+dx+(pov.landX||0)+i*(18+u*30),GY+4-u*4,8+u*12,5+u*6,0xe2cca0,(1-u)*0.45); }
   /* the shadow under her slides from pose to pose too, and thins while she is in the air */
   GL.blob('shadow','blob',x+A.cx+dx,GY+5,A.w*0.46*(1-0.35*A.air),8,0x263412,0.75-0.3*A.air);
   if(f){ /* a picture from a strip, hung on the spot where her front paws stand */
@@ -2679,7 +2740,7 @@ var SIDE=0, LH=640, LW=1138, GY=486, HY=316, SEG=1500, SIGN=330, PUD=205, WS=0.9
 /* PD: the still poses are painted at twice the size they are drawn, so she stays sharp on a dense screen. SIT and the eye are in those pixels. */
 function P(n){ return (n-1)*SEG; }
 var CRK=P(10)+SEG*0.58, BRW=480, BR0=CRK-BRW/2, BR1=CRK+BRW/2;
-var pov={pos:0,from:0,to:0,t0:null,dur:0,running:false,fx:.5,oy:0,time:0,hop:null,fade:null,got:-1,mp:null,pose:'',fxUntil:0,joyUntil:0,sitUntil:0,happyUntil:0,landAt:-9,barks:null,xing:false,xAt:-9,xB:false,path:null,still:false,goAt:null,dt:0.0167};
+var pov={pos:0,from:0,to:0,t0:null,dur:0,running:false,fx:.5,oy:0,time:0,hop:null,fade:null,got:-1,mp:null,pose:'',fxUntil:0,joyUntil:0,sitUntil:0,happyUntil:0,landAt:-9,barks:null,xing:false,xAt:-9,xB:false,path:null,still:false,goAt:null,dt:0.0167,camTo:null,camV:0,cg:null,spd:0};
 var OBJ=[], FGO=[], TREES=[], PC=[], LEAF=[], BF=[], HOT=[], FLY=[], BRANCH=[], LAMPS=[], SPK=[], hoverK='';
 (function(){
   var seed=23; function rnd(){ seed=(seed*16807)%2147483647; return seed/2147483647; }
@@ -2743,9 +2804,15 @@ function drawPapers(T,base,cam){ var box=[1e9,1e9,-1e9,-1e9], dh=IM.doc?DOCW*IM.
 /* ---------- the fetch ----------
    The papers come off the line and roll up as they fly to her, she leaps and catches the roll, lands with it in her mouth, tosses it over her shoulder, and
    it settles under the handle of her harness. FT holds the times in milliseconds since the button. Reduced motion shows only the empty line. */
+/* how far a leap takes her at this stop: from the near edge of the puddle to well past it. The papers hang right over the puddle, so she catches them on the way. Once she is across it is 0 */
+function overRun(){ var d=P(cur)-52-pov.pos; return d>60?d:0; }
+function overD(){ return P(cur)+OVER-pov.pos-overRun(); }
+function past(){ return view==='run'&&!pov.running&&pov.pos-P(cur)>60; }
+/* what is still to do at the line or at the puddle starts from in front of it: she goes back there under a board that covers the park, or when its panel opens */
+function toLine(k){ if(past()&&!pov.fetch&&(k==='trap'?!trapOK(cur):relLeft(cur)>0||(k!=='docs'&&!trapOK(cur)))) povGo(cur,true); }
 var FT={go:60,step:45,got:440,toss:1010,in:1430,stay:2150,end:2420};
 function fetchGo(list){ if(REDUCE||!IM.roll||view!=='run') return; var a=docSpots(pov.time,P(cur)).filter(function(d){ return list.indexOf(d.j)>=0; }); if(!a.length) return;
-  pov.fetch={t0:null,ms:0,list:a,n:cur,snd:0}; pov.fxUntil=Math.max(pov.fxUntil,pov.time+2.2); kick(); }
+  pov.fetch={t0:null,ms:0,list:a,n:cur,snd:0,up:1}; pov.fxUntil=Math.max(pov.fxUntil,pov.time+2.2); kick(); }
 /* where the handle of her harness and her mouth are right now, on the screen */
 function kitNow(x,A){ var ps=WS/PD, k=A.f?A.f.slice(8):(GEAR[A.still]||GEAR.sit), px=(A.f||SIT[A.still]?x+(SIT.sit.paw-IM.sit.width/2)*ps:x)+A.dx, py=GY+7+A.jy, c=Math.cos(A.rot), s=Math.sin(A.rot);
   function at(lx,ly){ return [px+(lx*c-ly*s)*ps,py+(lx*s+ly*c)*ps]; }
@@ -2758,7 +2825,7 @@ function fetchFx(x,T,A){
   /* off the line and rolling up */
   if(ms<FT.got) f.list.forEach(function(d,q){ var t0=FT.go+q*FT.step*Math.min(1,4/n), v=Math.max(0,Math.min(1,(ms-t0)/(FT.got-t0))), z=v*v*(3-2*v), sx0=d.x-cam+pov.fx*LW, sy0=d.y+dh*0.45, cl=Math.max(0,Math.min(1,(v-0.18)/0.5));
     px=sx0+(K.m[0]-sx0)*z; py=sy0+(K.m[1]-sy0)*z-Math.sin(Math.PI*v)*(34+q*5); r=d.r*(1-z)+Math.sin(v*Math.PI)*0.5-0.12*z;
-    if(cl<1) put('doc',px,py,DOCW*(1-0.15*cl),dh*(1-0.74*cl),r,0.5,0.5,1-Math.max(0,cl-0.72)/0.28); if(cl>0.6) put('roll',px,py,rw,rh,r,0.5,0.5,(cl-0.6)/0.4); });
+    if(v<=0) put('peg',sx0+1,d.y-8,7.4,18,d.r*0.6,0.5,0); if(cl<1) put('doc',px,py,DOCW*(1-0.15*cl),dh*(1-0.74*cl),r,0.5,0.5,1-Math.max(0,cl-0.72)/0.28); if(cl>0.6) put('roll',px,py,rw,rh,r,0.5,0.5,(cl-0.6)/0.4); });
   /* in her mouth, then over her shoulder */
   if(ms>=FT.got&&ms<FT.in){
     if(ms<FT.toss){ px=K.m[0]+3; py=K.m[1]-3; r=A.rot-0.10+Math.sin(Math.min(1,(ms-FT.got)/220)*Math.PI)*0.12; w=1; f.fr=[px,py,r]; }
@@ -2767,14 +2834,19 @@ function fetchFx(x,T,A){
   else if(ms>=FT.in&&ms<FT.end){ u=Math.min(1,(ms-FT.in)/260); op=Math.max(0,Math.min(1,(FT.end-ms)/(FT.end-FT.stay))); e=back(0,-7-7*Math.sin(Math.PI*u)*(1-u)+6*(1-op)); w=0.88*(0.8+0.2*op);
     put('roll',e[0]+1,e[1]+2.5,rw*w,rh*w,K.r,0.5,0.5,0.28*op,0x281806); put('roll',e[0],e[1],rw*w,rh*w,K.r,0.5,0.5,op); }
   sparks(K.m[0]+10,K.m[1]-4,(ms-FT.got)/380,6,34); e=back(0,-9); sparks(e[0],e[1],(ms-FT.in-60)/480,8,44);
+  if(!f.off&&ms>=FT.go){ f.off=1; SND.play('paper'); }
   if(f.snd<1&&ms>=FT.got){ f.snd=1; SND.play('treat'); } if(f.snd<2&&ms>=FT.in+40){ f.snd=2; SND.play('paper'); }
 }
 /* how much of something overhead shows: it fades out as it comes over the marker of the stop being read */
 function clearOf(x,w,sgx){ var d=Math.abs(x-sgx)-w/2-120; return d>=120?1:(d<=0?0:d/120); }
 function isEnc(){ return scr==='trap'||scr==='ahead'||scr==='docs'||scr==='fin'||scr==='back'||scr==='rest'; }
 function isSys(){ return scr==='menu'||scr==='clock'||scr==='guide'||scr==='about'||scr==='review'; }
-/* where Wilma stands in the frame: left of centre so the marker ahead of her is in view, further left beside a wide panel */
-function fxTarget(){
+/* where Wilma stands in the frame: left of centre so the marker ahead of her is in view, further left beside a wide panel. Once she has leapt past the marker she stands
+   further in, so the marker behind her still shows: on a wide screen it has to clear the small map */
+function fxTarget(){ var f=fxBase(), x; if(!st.started||pov.running||view!=='run'||(LAY==='wide'&&isEnc())) return f; x=(pov.hop&&pov.hop.d?pov.hop.from+pov.hop.run+pov.hop.d:(pov.camTo!==null?pov.camTo:pov.pos))-P(cur)-SIGN; return x<60||x>400?f:Math.max(f,Math.min(0.54,(x+(LAY==='wide'?mapEdge()+104:88))/LW)); }
+/* the right edge of the small map in the park's own units, 0 when it isn't shown; measured a few times a second at most */
+function mapEdge(){ var t=performance.now(), m, c; if(!(t-pov.meT<300)){ pov.meT=t; m=$('mini').getBoundingClientRect(); c=cv.getBoundingClientRect(); pov.me=m.width&&c.width?(m.right-c.left)*LW/c.width:0; } return pov.me; }
+function fxBase(){
   if(!st.started) return 0.5;
   if(pov.running&&pov.xing&&pov.pos<CRK+430) return 0.5;   /* the first crossing: the bridge comes to the middle */
   if(LAY==='wide') return SIDE+(1-2*SIDE)*(isEnc()&&view==='run'?0.12:0.30);
@@ -2784,8 +2856,10 @@ function fxTarget(){
 /* a panel that covers the lower frame lifts the trail above it */
 function oyTarget(){
   if(view!=='run'||!isEnc()||LAY==='wide') return 0;
-  return -(GY-0.36*LH);
+  return Math.min(0,Math.max(0.36*LH,encEdge()-70)-GY); /* the path stays just above a small panel, so there is sky over her for a leap */
 }
+/* where the open panel begins, in the park's own units; measured a few times a second at most */
+function encEdge(){ var t=performance.now(), e; if(!(t-pov.eeT<250)){ pov.eeT=t; e=$('enc'); pov.ee=stage.clientWidth?e.offsetTop*LW/stage.clientWidth:0; } return pov.ee||0; }
 function tile(im,scroll,y,w,h){
   if(!im) return;
   var k=Math.floor(scroll/w), x;
@@ -2804,7 +2878,7 @@ function bent2D(im,x,base,h,flip,n,bend){ if(!im) return; var w=h*im.width/im.he
   for(i=0;i<n;i++){ b=bend((i+1)/n); g.save(); g.transform(1,0,(a-b)/bh,1,x+a,base-i*bh); if(flip) g.scale(-1,1); var ov=i?4:0; g.drawImage(im,0,im.height-(i+1)*sh,im.width,sh+ov,-w/2,-bh,w,bh*(1+ov/sh)); g.restore(); a=b; } }
 function shadow(x,y,rx,ry,a){ g.fillStyle='rgba(38,52,18,'+a+')'; g.beginPath(); g.ellipse(x,y,rx,ry,0,0,7); g.fill(); }
 function signText(n,x,top,w,h){
-  var ok=isDone(n), bx=w*0.40, y1=top+h*0.170, y2=top+h*0.292, f='Fredoka, "Trebuchet MS", sans-serif';
+  var ok=isDone(n), bx=w*0.40, y1=top+h*0.186, /* clear of the sign's painted top screw */ y2=top+h*0.292, f='Fredoka, "Trebuchet MS", sans-serif';
   g.textAlign='center'; g.textBaseline='middle';
   g.font='600 '+(h*0.058)+'px '+f; g.fillStyle='rgba(28,14,4,.55)'; g.fillText('TRAIL STOP '+n,x,y1+h*0.006,bx*2);
   g.fillStyle=ok?'#bfe8a8':'#f4e6c2'; g.fillText('TRAIL STOP '+n,x,y1,bx*2);
@@ -2970,7 +3044,7 @@ function draw(){
       var fg=g.createRadialGradient(fxx,fyy,0,fxx,fyy,11); fg.addColorStop(0,'rgba(226,255,130,'+fa.toFixed(3)+')'); fg.addColorStop(.25,'rgba(210,255,110,'+(fa*0.5).toFixed(3)+')'); fg.addColorStop(1,'rgba(200,255,100,0)'); g.fillStyle=fg; g.fillRect(fxx-11,fyy-11,22,22); }
     g.globalCompositeOperation='source-over'; }
   /* the marker for this stop stays readable after dark */
-  if(dusk>0&&curSign){ g.save(); g.translate(0,oy); g.globalAlpha=dusk*0.8; signText(cur,curSign[0],curSign[1],curSign[2],curSign[3]); g.restore(); g.globalAlpha=1; }
+  if(dusk>0&&curSign&&!(pov.hop&&pov.hop.air)){ g.save(); g.translate(0,oy); g.globalAlpha=dusk*0.8; signText(cur,curSign[0],curSign[1],curSign[2],curSign[3]); g.restore(); g.globalAlpha=1; }
   /* cues and the cleared-stop burst sit above the light of the day */
   g.save(); g.translate(0,oy); cues(T,fxp,base,sx); cheerFx(T); crossFx(T,sx); g.restore();
   var vg=g.createRadialGradient(LW/2,LH*0.5,LH*0.5,LW/2,LH*0.5,Math.max(LW,LH)*0.8); vg.addColorStop(0,'rgba(40,30,0,0)'); vg.addColorStop(1,'rgba(40,30,0,.26)'); g.fillStyle=vg; g.fillRect(0,0,LW,LH);
@@ -2997,9 +3071,9 @@ function hotLabel(k){
   if(k==='docs') return 'Fetch the documents';
   return '';
 }
-function pill(tx,x,y,strong){
+function pill(tx,x,y,strong,left){
   var f='600 '+(strong?15:13.5)+'px Fredoka, "Trebuchet MS", sans-serif', w, h=strong?30:26;
-  g.font=f; tx=tx.toUpperCase(); w=Math.min(g.measureText(tx).width+26,LW-16); x=Math.max(w/2+8,Math.min(LW-w/2-8,x));
+  g.font=f; tx=tx.toUpperCase(); w=Math.min(g.measureText(tx).width+26,LW-16); x=Math.max((left||0)+w/2+8,Math.min(LW-w/2-8,x));
   g.fillStyle='rgba(24,12,2,.35)'; rr(x-w/2+1,y-h/2+3,w,h,h/2); g.fill();
   g.fillStyle=strong?'#ffd45e':'#3f2411'; rr(x-w/2,y-h/2,w,h,h/2); g.fill();
   g.strokeStyle=strong?'#7a4d12':'#f1dfb4'; g.lineWidth=1.4; rr(x-w/2,y-h/2,w,h,h/2); g.stroke();
@@ -3009,19 +3083,23 @@ function pill(tx,x,y,strong){
 function cues(T,fxp,base,sx){
   if(scr!==''||pov.running||view!=='run'||!st.started||pov.hop||$('tcard').className!=='tcard') return;
   var want=cueOf(), i, o, hit=null, hov=null, pu=0.5+0.5*Math.sin(T*4.2), bob=Math.sin(T*4.2)*5;
-  if(want==='go'){ var gx=Math.min(LW-70,sx(base+SIGN)+210); HOT.push({k:'go',x:gx-60,y:GY-74,w:120,h:96,cx:gx,top:GY-74}); }
+  if(want==='go'){ var gx=Math.min(LW-(LAY==='tall'?52:70),Math.max(sx(base+SIGN)+210,fxp+(LAY==='tall'?170:225))); HOT.push({k:'go',x:gx-60,y:GY-74,w:120,h:96,cx:gx,top:GY-74}); }
   for(i=0;i<HOT.length;i++){ if(HOT[i].k===want) hit=HOT[i]; if(HOT[i].k===hoverK) hov=HOT[i]; }
   if(hit){ o=hit; g.save();
     if(o.k==='go'){ g.translate(o.cx+bob*1.4,GY-22); g.fillStyle='rgba(24,12,2,.3)'; arrow(2,3); g.fill(); g.fillStyle='#ffd45e'; arrow(0,0); g.fill(); g.strokeStyle='#7a4d12'; g.lineWidth=2; g.stroke(); }
     else { g.strokeStyle='rgba(255,212,94,'+(0.45+0.5*pu).toFixed(3)+')'; g.lineWidth=3+pu*2; g.shadowColor='rgba(255,220,120,.9)'; g.shadowBlur=14+pu*10;
       if(o.ell){ g.beginPath(); g.ellipse(o.x+o.w/2,o.y+o.h/2,o.w/2,o.h/2,0,0,7); g.stroke(); } else { rr(o.x-5,o.y-5,o.w+10,o.h+10,14); g.stroke(); } }
     g.restore();
-    var py=o.top-30+(o.k==='go'?0:bob), pxx=pill(hotLabel(o.k),o.cx,py,true);
-    if(o.k!=='go'){ g.fillStyle='#ffd45e'; g.strokeStyle='#7a4d12'; g.lineWidth=1.4; g.beginPath(); g.moveTo(pxx-8,py+14); g.lineTo(pxx+8,py+14); g.lineTo(pxx,py+24); g.closePath(); g.fill(); g.stroke(); } }
+    var py=o.k==='go'?(underTasks(o.cx,o.top-30)?GY+30:o.top-30):o.top-30+bob, pxx=pill(hotLabel(o.k),o.cx,py,true,mapSide(o.cx,py)), off=Math.abs(pxx-o.cx)>Math.max(20,o.w/2-10);
+    if(o.k!=='go'&&!off){ g.fillStyle='#ffd45e'; g.strokeStyle='#7a4d12'; g.lineWidth=1.4; g.beginPath(); g.moveTo(pxx-8,py+14); g.lineTo(pxx+8,py+14); g.lineTo(pxx,py+24); g.closePath(); g.fill(); g.stroke(); } }
   if(hov&&hov!==hit){ o=hov; g.save(); g.strokeStyle='rgba(255,248,230,.9)'; g.lineWidth=2.5;
     if(o.ell){ g.beginPath(); g.ellipse(o.x+o.w/2,o.y+o.h/2,o.w/2,o.h/2,0,0,7); g.stroke(); } else if(o.k!=='wilma'){ rr(o.x-4,o.y-4,o.w+8,o.h+8,12); g.stroke(); }
     g.restore(); pill(hotLabel(o.k),o.cx,o.top-22,false); }
 }
+/* beside the park the task list can reach down to the words over the arrow: then they go under the arrow */
+function underTasks(x,y){ var q=$('quest').getBoundingClientRect(), c=cv.getBoundingClientRect(), k; if(LAY==='tall'||!q.width||!c.width) return false; k=LW/c.width; return y+pov.oy+20>(q.top-c.top)*k&&y+pov.oy-20<(q.bottom-c.top)*k&&x+95>(q.left-c.left)*k; }
+/* the small map lies over the park: a pill that would sit under it starts at the map's right edge. Answers that edge in the park's own units, or 0 */
+function mapSide(x,y){ var m=$('mini').getBoundingClientRect(), c=cv.getBoundingClientRect(), k; if(!m.width||!c.width) return 0; k=LW/c.width; return y+pov.oy-18<(m.bottom-c.top)*k&&x-90<(m.right-c.left)*k?(m.right-c.left)*k:0; }
 function arrow(ox,oy2){ g.beginPath(); g.moveTo(ox-34,oy2-11); g.lineTo(ox+4,oy2-11); g.lineTo(ox+4,oy2-26); g.lineTo(ox+38,oy2); g.lineTo(ox+4,oy2+26); g.lineTo(ox+4,oy2+11); g.lineTo(ox-34,oy2+11); g.closePath(); }
 /* a stop cleared: gold stars and leaves off the marker */
 function cheer(){ SND.play('cheer'); if(REDUCE) return; barkNow(0.57); pov.cheer={t0:null,k:0}; kick(); }
@@ -3083,7 +3161,7 @@ function poseOf(T){
    and the head tilt, the bark and the happy face start from sitting. Between two places lies a strip of in-between pictures (tools/wilma-moves), and she always
    goes by the strips, forward or back, from wherever she is. So she never jumps from one picture to another, even when she is called away halfway through a move.
    MV lists the pictures: where each lies on its sheet (x, y, w, h), then its left and top edge from her front paws and its size, in the pixels of the still pictures, and last where the handle of her harness is (x, y, lean) and where her mouth is. */
-var MV={"walk":[[0,0,595,435,-462,-438,595,435,-149,-298,-10,93,-312],[597,0,598,434,-466,-437,598,434,-149,-298,-10,93,-313],[1197,0,603,434,-470,-437,603,434,-149,-298,-10,92,-313],[1802,0,602,433,-470,-436,602,433,-149,-297,-10,93,-312],[2406,0,603,434,-470,-436,603,434,-149,-297,-10,92,-310],[3011,0,598,431,-466,-434,598,431,-149,-295,-10,93,-309],[0,437,595,431,-462,-433,595,431,-149,-294,-10,92,-308],[597,437,589,429,-456,-431,589,429,-149,-292,-11,94,-306],[1188,437,590,429,-456,-431,590,429,-148,-291,-12,93,-304],[1780,437,591,426,-457,-429,591,426,-148,-289,-12,93,-304],[2373,437,594,425,-459,-428,594,425,-148,-288,-13,93,-302],[2969,437,595,424,-460,-427,595,424,-147,-287,-14,93,-301],[0,870,597,423,-461,-426,597,423,-147,-287,-14,93,-299],[599,870,595,422,-459,-425,595,422,-147,-286,-15,94,-298],[1196,870,594,423,-457,-426,594,423,-146,-286,-15,94,-298],[1792,870,590,423,-454,-426,590,423,-146,-287,-15,95,-299],[2384,870,588,424,-451,-427,588,424,-146,-287,-16,94,-299],[2974,870,583,425,-447,-427,583,425,-146,-288,-16,93,-301],[0,1297,579,427,-443,-429,579,427,-147,-289,-16,92,-302],[581,1297,576,427,-441,-429,576,427,-147,-290,-15,94,-302],[1159,1297,574,430,-439,-431,574,430,-147,-291,-15,94,-303],[1735,1297,572,429,-438,-431,572,429,-148,-292,-15,93,-306],[2309,1297,571,432,-437,-433,571,432,-148,-293,-14,93,-307],[2882,1297,569,433,-436,-434,569,433,-148,-294,-14,93,-308],[3453,1297,571,434,-438,-435,571,434,-148,-295,-13,92,-309],[0,1733,578,433,-446,-435,578,433,-149,-296,-12,93,-311],[580,1733,588,434,-456,-437,588,434,-149,-297,-12,92,-312],[1170,1733,591,434,-459,-437,591,434,-149,-298,-11,93,-313]],"down":[[0,0,439,340,-464,-456,585,454,-147,-309,-5,89,-342],[441,0,464,340,-486,-455,619,453,-140,-310,-9,98,-337],[907,0,494,338,-511,-453,658,451,-131,-311,-15,108,-330],[1403,0,510,338,-521,-451,680,450,-120,-313,-21,118,-323],[1915,0,502,338,-497,-451,669,450,-111,-316,-24,127,-318],[2419,0,470,338,-444,-452,627,450,-104,-318,-26,134,-314],[2891,0,473,338,-448,-452,631,450,-100,-318,-29,137,-315],[3366,0,476,338,-451,-452,634,450,-98,-316,-31,136,-317],[0,342,478,338,-455,-453,638,451,-98,-314,-34,136,-317],[480,342,478,338,-457,-453,638,451,-100,-311,-36,134,-320],[960,342,478,340,-459,-455,638,453,-101,-309,-38,132,-321],[1440,342,476,340,-460,-455,634,453,-104,-306,-40,129,-324],[1918,342,472,341,-460,-457,630,455,-107,-303,-42,125,-326],[2392,342,461,342,-454,-458,615,456,-111,-299,-45,119,-330],[2855,342,460,344,-460,-460,614,458,-116,-295,-49,112,-334],[3317,342,453,344,-461,-461,604,459,-121,-291,-52,104,-337],[0,688,449,346,-466,-463,599,461,-128,-287,-55,96,-340],[451,688,443,345,-469,-462,591,460,-134,-283,-58,87,-343],[896,688,440,346,-473,-463,586,461,-140,-279,-59,78,-344],[1338,688,430,345,-470,-462,574,460,-146,-276,-60,72,-346],[1770,688,426,345,-471,-462,568,460,-152,-275,-61,64,-346],[2198,688,406,349,-453,-467,541,465,-157,-275,-60,57,-349],[2606,688,380,353,-427,-473,507,471,-162,-275,-59,50,-350],[2988,688,366,356,-414,-478,488,475,-166,-277,-58,45,-350]],"go":[[3356,688,424,332,-449,-450,565,442,-155,-301,-2,84,-336],[0,1046,437,322,-454,-435,583,430,-149,-291,-11,92,-311]],"tilt":[[439,1046,267,358,-290,-481,356,478,-174,-279,-56,37,-352],[708,1046,263,358,-289,-480,351,477,-174,-278,-56,28,-357],[973,1046,260,366,-289,-490,346,488,-174,-277,-55,0,0],[1235,1046,255,374,-288,-500,340,498,-175,-275,-55,0,0],[1492,1046,251,380,-288,-508,335,506,-176,-274,-54,0,0]],"bark":[[1745,1046,257,362,-282,-486,343,483,-173,-278,-58,36,-365],[2004,1046,244,368,-274,-493,325,490,-173,-275,-60,12,-386]],"happy":[[0,0,264,359,-286,-482,352,479,-174,-278,-58,39,-354],[266,0,255,360,-280,-483,340,480,-175,-276,-59,36,-358],[523,0,248,361,-275,-484,331,481,-177,-274,-60,33,-362]],"sniff":[[773,0,423,331,-445,-442,564,441,-159,-303,3,84,-310],[1198,0,428,326,-444,-436,570,435,-158,-299,4,85,-256],[1628,0,429,321,-443,-429,572,428,-158,-294,4,79,-193],[2059,0,427,316,-442,-423,569,422,-149,-287,7,0,0],[2488,0,422,312,-441,-417,562,416,-141,-278,4,0,0],[2912,0,416,308,-441,-412,555,411,-129,-272,2,0,0]],"bow":[[3330,0,410,334,-439,-446,546,445,-163,-291,4,78,-324],[0,363,398,332,-430,-444,530,443,-172,-274,12,70,-295],[400,363,388,331,-426,-442,518,441,-179,-256,23,63,-260],[790,363,385,328,-429,-439,513,438,-182,-236,31,55,-227],[1177,363,389,326,-432,-435,519,434,-188,-218,41,48,-193]],"leap":[[1568,363,417,331,-443,-442,556,441,-159,-291,-4,83,-328],[1987,363,424,317,-451,-424,565,423,-163,-275,-9,83,-307],[2413,363,438,318,-468,-409,584,424,-164,-259,-14,84,-287],[2853,363,470,310,-483,-401,626,413,-166,-245,-20,85,-268],[3325,363,491,300,-495,-395,655,400,-167,-234,-23,84,-254]]};
+var MV={"walk":[[0,0,595,435,-462,-438,595,435,-149,-298,-10,93,-312],[597,0,598,434,-466,-437,598,434,-149,-298,-10,93,-313],[1197,0,603,434,-470,-437,603,434,-149,-298,-10,92,-313],[1802,0,602,433,-470,-436,602,433,-149,-297,-10,93,-312],[2406,0,603,434,-470,-436,603,434,-149,-297,-10,92,-310],[3011,0,598,431,-466,-434,598,431,-149,-295,-10,93,-309],[0,437,595,431,-462,-433,595,431,-149,-294,-10,92,-308],[597,437,589,429,-456,-431,589,429,-149,-292,-11,94,-306],[1188,437,590,429,-456,-431,590,429,-148,-291,-12,93,-304],[1780,437,591,426,-457,-429,591,426,-148,-289,-12,93,-304],[2373,437,594,425,-459,-428,594,425,-148,-288,-13,93,-302],[2969,437,595,424,-460,-427,595,424,-147,-287,-14,93,-301],[0,870,597,423,-461,-426,597,423,-147,-287,-14,93,-299],[599,870,595,422,-459,-425,595,422,-147,-286,-15,94,-298],[1196,870,594,423,-457,-426,594,423,-146,-286,-15,94,-298],[1792,870,590,423,-454,-426,590,423,-146,-287,-15,95,-299],[2384,870,588,424,-451,-427,588,424,-146,-287,-16,94,-299],[2974,870,583,425,-447,-427,583,425,-146,-288,-16,93,-301],[0,1297,579,427,-443,-429,579,427,-147,-289,-16,92,-302],[581,1297,576,427,-441,-429,576,427,-147,-290,-15,94,-302],[1159,1297,574,430,-439,-431,574,430,-147,-291,-15,94,-303],[1735,1297,572,429,-438,-431,572,429,-148,-292,-15,93,-306],[2309,1297,571,432,-437,-433,571,432,-148,-293,-14,93,-307],[2882,1297,569,433,-436,-434,569,433,-148,-294,-14,93,-308],[3453,1297,571,434,-438,-435,571,434,-148,-295,-13,92,-309],[0,1733,578,433,-446,-435,578,433,-149,-296,-12,93,-311],[580,1733,588,434,-456,-437,588,434,-149,-297,-12,92,-312],[1170,1733,591,434,-459,-437,591,434,-149,-298,-11,93,-313]],"down":[[0,0,439,340,-464,-456,585,454,-147,-309,-5,89,-342],[441,0,464,340,-486,-455,619,453,-140,-310,-9,98,-337],[907,0,494,338,-511,-453,658,451,-131,-311,-15,108,-330],[1403,0,510,338,-521,-451,680,450,-120,-313,-21,118,-323],[1915,0,502,338,-497,-451,669,450,-111,-316,-24,127,-318],[2419,0,470,338,-444,-452,627,450,-104,-318,-26,134,-314],[2891,0,473,338,-448,-452,631,450,-100,-318,-29,137,-315],[3366,0,476,338,-451,-452,634,450,-98,-316,-31,136,-317],[0,342,478,338,-455,-453,638,451,-98,-314,-34,136,-317],[480,342,478,338,-457,-453,638,451,-100,-311,-36,134,-320],[960,342,478,340,-459,-455,638,453,-101,-309,-38,132,-321],[1440,342,476,340,-460,-455,634,453,-104,-306,-40,129,-324],[1918,342,472,341,-460,-457,630,455,-107,-303,-42,125,-326],[2392,342,461,342,-454,-458,615,456,-111,-299,-45,119,-330],[2855,342,460,344,-460,-460,614,458,-116,-295,-49,112,-334],[3317,342,453,344,-461,-461,604,459,-121,-291,-52,104,-337],[0,688,449,346,-466,-463,599,461,-128,-287,-55,96,-340],[451,688,443,345,-469,-462,591,460,-134,-283,-58,87,-343],[896,688,440,346,-473,-463,586,461,-140,-279,-59,78,-344],[1338,688,430,345,-470,-462,574,460,-146,-276,-60,72,-346],[1770,688,426,345,-471,-462,568,460,-152,-275,-61,64,-346],[2198,688,406,349,-453,-467,541,465,-157,-275,-60,57,-349],[2606,688,380,353,-427,-473,507,471,-162,-275,-59,50,-350],[2988,688,366,356,-414,-478,488,475,-166,-277,-58,45,-350]],"go":[[3356,688,424,332,-449,-450,565,442,-155,-301,-2,84,-336],[0,1046,437,322,-454,-435,583,430,-149,-291,-11,92,-311]],"tilt":[[439,1046,267,358,-290,-481,356,478,-174,-279,-56,37,-352],[708,1046,263,358,-289,-480,351,477,-174,-278,-56,28,-357],[973,1046,260,366,-289,-490,346,488,-174,-277,-55,0,0],[1235,1046,255,374,-288,-500,340,498,-175,-275,-55,0,0],[1492,1046,251,380,-288,-508,335,506,-176,-274,-54,0,0]],"bark":[[1745,1046,257,362,-282,-486,343,483,-173,-278,-58,36,-365],[2004,1046,244,368,-274,-493,325,490,-173,-275,-60,12,-386]],"happy":[[0,0,264,359,-286,-482,352,479,-174,-278,-58,39,-354],[266,0,255,360,-280,-483,340,480,-175,-276,-59,36,-358],[523,0,248,361,-275,-484,331,481,-177,-274,-60,33,-362]],"sniff":[[773,0,423,331,-445,-442,564,441,-159,-303,3,84,-310],[1198,0,428,326,-444,-436,570,435,-158,-299,4,85,-256],[1628,0,429,321,-443,-429,572,428,-158,-294,4,79,-193],[2059,0,427,316,-442,-423,569,422,-149,-287,7,0,0],[2488,0,422,312,-441,-417,562,416,-141,-278,4,0,0],[2912,0,416,308,-441,-412,555,411,-129,-272,2,0,0]],"bow":[[3330,0,410,334,-439,-446,546,445,-163,-291,4,78,-324],[0,363,398,332,-430,-444,530,443,-172,-274,12,70,-295],[400,363,388,331,-426,-442,518,441,-179,-256,23,63,-260],[790,363,385,328,-429,-439,513,438,-182,-236,31,55,-227],[1177,363,389,326,-432,-435,519,434,-188,-218,41,48,-193]],"leap":[[1568,363,417,331,-443,-442,556,441,-159,-291,-4,83,-328],[1987,363,424,317,-451,-424,565,423,-163,-275,-9,83,-307],[2413,363,438,318,-468,-409,584,424,-164,-259,-14,84,-287],[2853,363,470,310,-483,-401,626,413,-166,-245,-20,85,-268],[3325,363,491,300,-495,-395,655,400,-167,-234,-23,84,-254]],"spring":[[0,0,464,354,-450,-468,618,472,-99,-319,-36,148,-361,-16,33],[466,0,446,362,-441,-481,595,483,-105,-320,-41,137,-382,-15,39],[914,0,429,370,-432,-490,572,493,-113,-316,-45,125,-395,-13,45],[1345,0,415,378,-424,-501,553,504,-119,-316,-48,115,-405,-8,41],[1762,0,407,391,-419,-520,543,521,-123,-327,-48,109,-422,-3,22],[2171,0,422,409,-427,-555,563,545,-119,-345,-48,111,-444,10,-5],[2595,0,446,424,-421,-577,594,566,-102,-367,-48,127,-469,33,-32],[3043,0,468,436,-397,-593,624,582,-71,-383,-47,157,-488,66,-51],[3513,0,480,441,-361,-598,640,588,-36,-389,-47,192,-497,102,-58],[0,443,488,439,-366,-591,651,585,-41,-386,-45,188,-490,95,-55],[490,443,496,429,-369,-583,661,572,-46,-381,-43,186,-479,88,-52],[988,443,502,412,-370,-574,670,549,-50,-376,-39,186,-465,80,-48],[1492,443,501,392,-368,-566,668,522,-54,-371,-36,186,-449,73,-45],[1995,443,491,372,-361,-556,655,496,-58,-366,-33,184,-433,66,-42],[2488,443,494,350,-372,-544,658,466,-62,-360,-29,183,-415,59,-38],[2984,443,499,326,-388,-532,665,434,-67,-354,-26,182,-395,52,-35],[3485,443,502,303,-401,-518,669,404,-71,-348,-22,179,-374,45,-32],[0,884,503,289,-412,-505,671,385,-76,-342,-18,176,-354,38,-29],[505,884,502,284,-422,-491,670,378,-80,-335,-14,171,-333,30,-25],[1009,884,496,288,-429,-481,661,384,-84,-328,-10,166,-311,23,-22],[1507,884,485,307,-433,-487,647,409,-90,-321,-6,159,-292,16,-19],[1994,884,472,322,-431,-481,629,429,-92,-316,-4,154,-279,9,-15],[2468,884,461,323,-418,-461,615,431,-87,-313,-4,156,-275,2,-12],[2931,884,487,320,-450,-440,649,426,-79,-311,-6,162,-275,-5,-9],[3420,884,509,300,-483,-406,679,400,-73,-311,-8,167,-278,-12,-5],[0,1209,524,307,-505,-408,698,409,-76,-312,-10,165,-283,-20,-2],[526,1209,527,315,-493,-418,703,420,-61,-315,-14,183,-294,-2,2],[1055,1209,524,319,-482,-421,698,425,-57,-308,-19,189,-297,6,18],[1581,1209,514,321,-476,-422,686,428,-67,-301,-23,182,-295,0,31],[2097,1209,505,322,-469,-423,673,430,-75,-297,-26,176,-293,-5,40],[2604,1209,499,324,-465,-425,665,432,-79,-297,-27,172,-296,-7,42],[3105,1209,492,327,-460,-430,656,436,-82,-300,-28,169,-302,-9,41],[3599,1209,487,331,-457,-437,649,441,-86,-304,-29,165,-311,-12,38],[0,1542,482,335,-456,-445,643,447,-89,-311,-30,162,-323,-14,32]]};
 /* the same five for each still picture: the handle of the harness on her back (x, y, how it leans in degrees) and her mouth, all from her front paws */
 var GEAR={"sit":[-174,-279,-55,42,-351],"stand":[11,-306,-1,250,-348],"tilt":[-176,-274,-53,0,0],"bark":[-173,-274,-60,5,-398],"happy":[-179,-272,-59,29,-367],"bow":[-25,-202,48,207,-161],"sniff":[58,-269,5,0,0],"leap":[-1,-228,-24,250,-244]};
 var MO=(function(){
@@ -3095,10 +3173,14 @@ var MO=(function(){
   function len(e){ return IM[SHEET[CL[e]]]?MV[CL[e]].length:0; }
   function above(a,g){ while(g){ if(g===a) return true; g=PAR[g]; } return false; }
   me.reset=function(n){ me.n=n||'sit'; me.e=''; me.p=0; me.at=pov.time; me.busy=false; me.walk=me.n==='walk'; };
-  me.ready=function(){ return !me.on()||me.e==='walk'||me.n==='walk'&&!me.e; };
+  me.ready=function(){ if((pov.hop&&pov.hop.air)||pov.camTo!==null) return false; return !me.on()||me.e==='walk'||me.n==='walk'&&!me.e; };
+  /* how far down she is on the way from standing (0) to sitting (24); any sitting pose counts as sitting */
+  me.low=function(){ return me.e==='sit'?Math.round(me.p):(me.e?(PAR[me.e]==='sit'?len('sit'):0):(me.n==='sit'||PAR[me.n]==='sit'?len('sit'):0)); };
+  me.put=function(p){ me.n='stand'; me.e='sit'; me.p=p; me.at=pov.time; };
   /* what she has a mind to do now */
   me.goal=function(T){ var hp=pov.hop, g=poseOf(T);
     if(pov.force) return PAR[pov.force]||pov.force==='stand'?pov.force:'sit';
+    if(hp&&hp.air) return pov.fetch&&pov.fetch.ms<FT.in?'stand':(hp.ms<hp.t3+240?'stand':'sit'); if(pov.fetch&&pov.fetch.up&&pov.fetch.ms<FT.in) return 'stand';
     if(hp&&hp.cls==='jump') return hp.ms<600?'leap':(hp.ms<790?'stand':'sit');
     if(g==='sitdown'||g==='crouch') return 'sit';
     return PAR[g]||g==='stand'?g:'sit'; };
@@ -3123,8 +3205,42 @@ var MO=(function(){
   return me;
 })();
 /* a clean jump: how high she is and how far she is tipped, by the time since she was asked */
+/* ---------- the leap ----------
+   She gathers herself on her haunches, pushes off with her hind legs, flies in a curve at full stretch, comes down on her front paws and brings her hind legs in after them.
+   The pictures are the strip "spring": 9 for the push, 16 for the flight, 9 for the landing (tools/wilma-moves/spring). Gathering and rising again use the strip for sitting down,
+   from wherever she is on it. LEAP holds the times in milliseconds; a longer leap stays up a little longer and flies a little higher. The park follows her a moment later, as a
+   camera would. With nowhere to go (d under 90) she rears up on her hind legs to catch, and settles again. */
+var LEAP={up:215,down:230,settle:300,low:10}, OVER=430, VRUN=640;
+function leapGo(hp,d,run){ if(REDUCE||view!=='run'||!IM.spring||!MO.on()) return false; var a; hp.d=d>=90?d:0; hp.from=pov.pos; hp.run=run>60?run:0; hp.up0=hp.run&&!hp.v0?Math.max(80,MO.low()*11):0; hp.t9=hp.run?hp.up0+2000*hp.run/(hp.v0+VRUN):0; pov.cg=hp.run&&hp.d&&!isEnc()?{a:hp.from+hp.run,d:hp.d,w:hp.t9/1000,s:null,T:2.6*hp.d/VRUN}:null; hp.low0=MO.low(); hp.low=hp.run?0:hp.low0; hp.u0=hp.run?0.3:0; hp.sl=hp.run?88:(hp.d?-26:0); hp.get=hp.t9+(hp.run?60:Math.max(80,Math.min(190,Math.abs(hp.low-LEAP.low)*13))); if(hp.run) hp.low=6; hp.t1=hp.get+LEAP.up*(1-hp.u0); hp.said=0;
+  hp.air=hp.d?400+0.27*hp.d:170; hp.h=hp.d?Math.min(62+0.036*hp.d,LAY!=='wide'&&isEnc()?Math.max(26,GY+oyTarget()-227):999):0; /* lower where a panel leaves little sky over her */ hp.t2=hp.t1+hp.air; hp.t3=hp.t2+(hp.d?LEAP.down:LEAP.up*0.7); hp.end=hp.t3+LEAP.settle;
+  FT.go=hp.d?Math.max(60,hp.t1-150):60; FT.got=hp.d?hp.t1+hp.air*0.50:hp.t1+40; FT.toss=hp.t3+170; FT.in=FT.toss+430; FT.stay=FT.in+720; FT.end=FT.stay+270; return true; }
+/* out of a run her paws still travel while she pushes off; from a standstill they dig back a little */
+function slide(hp,p,u){ if(hp.run) return hp.sl*(1-Math.pow(1-p,1.6)); u=Math.max(0,(u-0.5)*2); return hp.sl*u*u; }
+/* the run-up gathers speed evenly, from a stand or from the trot she is in; u in seconds */
+function runAt(hp,u){ var T=(hp.t9-hp.up0)/1000; u=Math.max(0,Math.min(T,u)); return hp.v0*u+(VRUN-hp.v0)*u*u/(2*T); }
+/* which picture she is in at this moment of the leap, how far she has come and how high she is */
+function leapAt(hp){ var t=hp.ms-(hp.t9||0), S=MV.spring, o={f:null,sheet:'spring',dx:0,y:0,sy:1,air:0,at:'leap'}, u, i, sk; if(!hp||!hp.air) return null; var get=hp.get-hp.t9, t1=hp.t1-hp.t9, t2=hp.t2-hp.t9, t3=hp.t3-hp.t9;
+  if(t<0){ /* a run-up: on her feet first, then a trot that gathers speed */
+    if(hp.ms<hp.up0){ i=Math.round(hp.low0*(1-hp.ms/hp.up0)); if(i<1){ o.f=null; o.still='stand'; } else { o.f=MV.down[Math.min(MV.down.length-1,i-1)]; o.sheet='moves'; } return o; }
+    u=(hp.ms-hp.up0)/1000; o.dx=runAt(hp,u); o.f=MV.walk[((Math.floor((hp.from+o.dx)/(SEG/280)+14.001)%28)+28)%28]; o.sheet='walk'; o.at='walk'; return o; }
+  if(t<get){ u=t/get; u=u*u*(3-2*u); i=Math.round(hp.low+(LEAP.low-hp.low)*u); o.f=MV.down[Math.max(0,Math.min(MV.down.length-1,i-1))]; o.sheet='moves'; o.dx=hp.run+slide(hp,t/t1,0); return o; }
+  if(!hp.d){ /* up on her hind legs and down again */
+    u=t<t1?(t-get)/LEAP.up:(t<t2?1:1-(t-t2)/(t3-t2)); if(u<0) return null; u=u*u*(3-2*u); o.f=S[Math.min(4,Math.floor(u*4.99))]; return o; }
+  sk=Math.min(18,hp.d*0.1);
+  if(t<t1){ u=hp.u0+(t-get)/LEAP.up; o.f=S[Math.max(0,Math.min(8,Math.round(u*9-1)))]; o.dx=hp.run+slide(hp,t/t1,u); return glide(o,u*9-1,u<0.45?0:0.8); }
+  if(t<t2){ u=(t-t1)/hp.air; o.f=S[Math.max(9,Math.min(24,Math.round(8+u*17)))]; o.dx=hp.run+hp.sl+(hp.d-hp.sl-sk)*u; o.y=-4*u*(1-u)*hp.h; o.air=Math.sin(Math.PI*u); return glide(o,8+u*17,1); }
+  o.dx=hp.run+hp.d-sk*Math.exp(-(t-t2)/75); u=(t-t2)/(t3-t2); if(u<1){ o.f=S[25+Math.min(8,Math.round(u*9))]; o.sy=1-0.05*Math.sin(Math.PI*Math.min(1,u*1.25)); return glide(o,25+u*9,0.6); }
+  o.f=null; return o; }
+/* her pictures change some forty times a second and the screen draws sixty: the last two numbers of each picture say where the middle of her body is, so she can glide between two of them */
+function glide(o,q,k){ var S=MV.spring, n=S.length-1, i=Math.max(0,Math.min(n,Math.floor(q))), a=S[i], b=S[Math.min(n,i+1)], c=o.f, u=q-i, ps=WS/PD; if(!c||c.length<15) return o; o.dx+=(a[13]+(b[13]-a[13])*u-c[13])*ps*k; o.y+=(a[14]+(b[14]-a[14])*u-c[14])*ps*k; return o; }
+/* the park catches up with her */
+function leapCam(hp){ var t=hp.ms, u, to, c, w, x, e, q; if(hp){ if(t<hp.t9) u=runAt(hp,(t-hp.up0)/1000); else u=hp.run+hp.d*(hp.run?Math.min(1,(t-hp.t9)/(hp.t2-hp.t9)):Math.max(0,Math.min(1,(t-hp.get-LEAP.up*0.5)/(hp.t2-hp.get-LEAP.up*0.5)))); pov.camTo=hp.from+u; } }
+function camStep(){ var to=pov.camTo, G=pov.cg, v;
+  /* out of a run the park keeps pace with her up to the leap, and then slows gently to a stop while she flies ahead of it */
+  if(G){ if(G.s===null) G.s=pov.time-(pov.hop?pov.hop.ms/1000:0)+G.w; v=(pov.time-G.s)/G.T; if(v<0) pov.pos=to; else if(v<1) pov.pos=G.a+G.d*(1-Math.pow(1-v,2.6)); else { pov.pos=G.a+G.d; pov.camTo=null; pov.cg=null; pov.camV=0; } return; }
+  var w=2/(isEnc()?(LAY!=='wide'?0.3:($('enc').classList.contains('red')?0.09:0.26)):Math.min(0.42,LW*0.22/VRUN)), dt=Math.min(0.05,pov.dt), x=w*dt, e=1/(1+x+0.48*x*x+0.235*x*x*x), c=pov.pos-to, q=(pov.camV+w*c)*dt; pov.camV=(pov.camV-w*q)*e; pov.pos=to+(c+q)*e; if(!pov.hop&&Math.abs(to-pov.pos)<0.4&&Math.abs(pov.camV)<4){ pov.pos=to; pov.camTo=null; pov.camV=0; } }
 var HOPT=940, HOPA=200, HOPB=700;
-function airOf(hp){ if(!hp||hp.cls!=='jump'||REDUCE||!(hp.ms>HOPA)||hp.ms>=HOPB) return null; var u=(hp.ms-HOPA)/(HOPB-HOPA); return {u:u,y:-4*u*(1-u)*84,r:(u-0.5)*0.42}; }
+function airOf(hp){ if(!hp||hp.cls!=='jump'||hp.air||REDUCE||!(hp.ms>HOPA)||hp.ms>=HOPB) return null; var u=(hp.ms-HOPA)/(HOPB-HOPA); return {u:u,y:-4*u*(1-u)*84,r:(u-0.5)*0.42}; }
 /* a wind that crosses the park in slow gusts: 0 is still air, 1 the top of a gust. Everything that bends asks it, so the trees, the shrubs and the grass answer one after another */
 function gust(x,T){ var a=Math.sin(T*0.42-x*0.0017), b=Math.sin(T*0.17-x*0.0006+1.3); return 0.34+0.33*a*a*(0.6+0.4*b)+0.33*Math.max(0,b); }
 /* the park eases by the clock, not by the picture, so a fast screen and a slow one see the same move */
@@ -3137,17 +3253,23 @@ function breath(v,T){ var b=REDUCE?0:Math.sin(T*2.2), c=Math.exp(-Math.pow((v-0.
 function blinking(T){ return !REDUCE&&((T%4.3)<0.12||((T%12.9)>6.3&&(T%12.9)<6.42)); }
 /* where Wilma is in her moves right now, for both ways of drawing her */
 function wilmaNow(T){
-  var hp=pov.hop, r=MO.on()?MO.step(T):null, A={f:null,sheet:'',tail:null,still:'sit',jy:0,rot:0,sx:1,sy:1,dx:0,off:0,air:0,dust:0,w:230,cx:-4}, a=airOf(hp), m, im, bk, pose;
+  var hp=pov.hop, lp=hp&&hp.air?leapAt(hp):null, r=MO.on()?(lp&&lp.f?{f:lp.f,sheet:lp.sheet,tail:null,still:'',at:'leap'}:MO.step(T)):null, A={f:null,sheet:'',tail:null,still:'sit',jy:0,rot:0,sx:1,sy:1,dx:0,off:0,air:0,dust:0,w:230,cx:-4}, a=airOf(hp), m, im, bk, pose;
   if(r){ A.f=r.f; A.sheet=r.sheet; A.tail=r.tail; A.still=r.still||'sit'; pose=r.at; }
   else { pose=poseOf(T); if(!IM[pose]||pose==='walk') pose='sit'; A.still=pose; }
   pov.pose=r&&r.sheet==='walk'?'walk':pose;
-  if(a){ A.jy=a.y; A.rot=a.r; A.air=Math.sin(Math.PI*a.u); pov.inAir=true; } else if(pov.inAir){ pov.inAir=false; pov.landAt=T; }
+  if(!lp&&pov.camTo!==null) A.dx=pov.camTo-pov.pos;
+  if(lp){ A.jy=lp.y; A.sy=lp.sy; A.sx=2-lp.sy; A.air=lp.air; A.dx=hp.from+lp.dx-pov.pos;
+    if(lp.sheet==='walk') A.dust=1; if(lp.air>0) hp.up=1; else if(hp.up===1){ hp.up=2; pov.landAt=T; pov.landX=66; SND.play('step'); if(hp.late){ hp.late=0; if(!pov.running) arrive(); } }
+    if(!hp.said&&hp.ms>hp.get+LEAP.up*0.45){ hp.said=1; SND.play('jump'); } if(!lp.f&&!lp.still&&!hp.back){ hp.back=1; MO.put(LEAP.low); r=MO.step(T); if(r){ A.f=r.f; A.sheet=r.sheet; A.still=r.still||'sit'; } } }
+  if(a){ pov.landX=0; A.jy=a.y; A.rot=a.r; A.air=Math.sin(Math.PI*a.u); pov.inAir=true; } else if(pov.inAir){ pov.inAir=false; pov.landAt=T; }
   if(hp&&hp.cls!=='jump'&&!REDUCE){ A.rot=Math.sin(hp.k2*Math.PI*4)*0.07*(1-hp.k2); A.dx=Math.sin(hp.k2*Math.PI*5)*5*(1-hp.k2); }
+  /* she leans into the stop, then stands easy */
+  if(pov.running) pov.brake=T; else if(!lp&&!REDUCE&&MO.on()&&(bk=(T-(pov.brake||-9))/0.5)<1){ bk=Math.sin(Math.PI*Math.min(1,bk*1.15))*(1-bk); if(bk>0){ A.rot+=0.045*bk; A.sy*=1-0.012*bk; } }
   bk=barking(T); if(bk>=0&&!REDUCE){ A.jy-=4*Math.sin(bk*Math.PI); A.rot-=0.035*Math.sin(bk*Math.PI); }
-  if(A.f){ A.w=A.f[6]*WS/PD; A.cx=(SIT.sit.paw-IM.sit.width/2+A.f[4]+A.f[6]/2)*WS/PD; if(A.sheet==='walk'){ A.w*=0.86; A.cx+=6; A.dust=pov.to>pov.from&&pov.running?1:0; } if(A.tail) { A.w*=1.25; A.cx-=20; } }
+  if(A.f){ A.w=A.f[6]*WS/PD; A.cx=(SIT.sit.paw-IM.sit.width/2+A.f[4]+A.f[6]/2)*WS/PD; if(A.sheet==='spring') A.w=Math.min(A.w,262); if(A.sheet==='walk'){ A.w*=0.86; A.cx+=6; A.dust=pov.to>pov.from&&pov.running?1:0; } if(A.tail) { A.w*=1.25; A.cx-=20; } }
   else { im=IM[A.still]; m=SIT[A.still]; A.w=im.width*WS/PD*(m&&m.s||1); if(m) A.off=((SIT.sit.paw-IM.sit.width/2)-(m.paw-im.width/2)*(m.s||1))*WS/PD; A.cx=A.off-4; }
   /* a footfall for every half stride */
-  if(A.sheet==='walk'){ var sn=Math.floor(pov.pos/150+0.2); if(sn!==pov.sn){ pov.sn=sn; if(pov.running&&pov.t0!==null) SND.play(Math.abs(pov.pos-CRK)<BRW/2?'plank':'step'); } }
+  if(A.sheet==='walk'){ var sn=Math.floor((lp?hp.from+lp.dx:pov.pos)/150+0.2); if(sn!==pov.sn){ pov.sn=sn; if(lp||(pov.running&&pov.t0!==null)) SND.play(Math.abs(pov.pos-CRK)<BRW/2?'plank':'step'); } }
   return A;
 }
 function wilma(x,T){ var A=wilmaNow(T); wilmaDraw(x,T,A); fetchFx(x,T,A); }
@@ -3156,7 +3278,7 @@ function wilmaDraw(x,T,A){
   shadow(x+A.cx+A.dx,GY+5,A.w*0.44*(1-0.35*A.air),7,0.26-0.1*A.air);
   if(A.dust) for(i=0;i<3;i++){ var dp=((pov.pos/150+i/3)%1+1)%1; g.fillStyle='rgba(226,204,160,'+((1-dp)*0.42).toFixed(3)+')'; g.beginPath(); g.ellipse(x-A.w*0.30-dp*46,GY+2-dp*10,5+dp*11,3+dp*6,0,0,7); g.fill(); }
   /* a puff of trail dust where she lands */
-  u=(T-pov.landAt)/0.42; if(!REDUCE&&u>=0&&u<1){ g.fillStyle='rgba(226,204,160,'+((1-u)*0.5).toFixed(3)+')'; for(i=-1;i<=1;i+=2){ g.beginPath(); g.ellipse(x+A.dx+i*(34+u*52),GY+3-u*9,7+u*13,4+u*6,0,0,7); g.fill(); } }
+  u=(T-pov.landAt)/0.42; if(!REDUCE&&u>=0&&u<1){ g.fillStyle='rgba(226,204,160,'+((1-u)*0.5).toFixed(3)+')'; for(i=-1;i<=1;i+=2){ g.beginPath(); g.ellipse(x+A.dx+(pov.landX||0)+i*(34+u*52),GY+3-u*9,7+u*13,4+u*6,0,0,7); g.fill(); } }
   if(f){ g.save(); g.translate(pw+A.dx,gy+A.jy);
     if(A.tail){ var st=SIT.sit; g.save(); g.translate(A.tail[0]*ps,A.tail[1]*ps); g.rotate(wagOf(T)); g.scale(ps,ps); g.drawImage(PART.sit.tail,-st.px,-st.py); g.restore(); }
     g.rotate(A.rot); g.scale(ps*A.sx,ps*A.sy); g.drawImage(IM[A.sheet],f[0],f[1],f[2],f[3],f[4],f[5],f[6],f[7]); g.restore(); return; }
@@ -3174,24 +3296,25 @@ function wilmaDraw(x,T,A){
 window.__mo=function(k){ if(k==='jump'||k==='stumble') hop(k); else if(k==='cheer') cheer(); else if(k==='bark') barkNow(0); else if(k==='sitdown'){ MO.reset('stand'); kick(); } else if(k&&k.indexOf('pose:')===0){ pov.force=k.slice(5)||null; kick(); } return {move:MO.e,at:MO.n,pose:pov.pose,parts:Object.keys(PART),wag:+wagOf(pov.time).toFixed(3),running:pov.running}; };
 var povRaf=0, povTm=0;
 function covered(){ return stage.classList.contains('prestart')||scr==='journal'||scr==='play'||isSys(); }
-function arrive(){ stage.classList.remove('moving','crossing'); showCard(); SND.play('jingle'); if(!REDUCE){ pov.sitUntil=pov.time+SDT; pov.joyUntil=pov.time+SDT+1.5; pov.fxUntil=Math.max(pov.fxUntil,pov.time+SDT+0.5); } }
+function arrive(){ stage.classList.remove('moving','crossing'); var b=!scr&&view==='run'&&document.activeElement===document.body&&$('quest').querySelector('.btn'); if(b) b.focus({preventScroll:true}); /* the task list was hidden while she walked */ showCard(); SND.play('jingle'); if(!REDUCE){ pov.sitUntil=pov.time+SDT; pov.joyUntil=pov.time+SDT+1.5; pov.fxUntil=Math.max(pov.fxUntil,pov.time+SDT+0.5); } }
 /* The first walk over the footbridge takes a second or so longer than the others: she slows under the gate, then trots on.
    A list of times, one for each small step along the way. Any later crossing, either way, keeps the usual pace. A tap ends the walk at once, and the arrow walks on, as everywhere */
 function crossPlan(a,b){ var n=180, d=(b-a)/n, t=[0], i, x, u, v; for(i=1;i<=n;i++){ x=a+d*(i-0.5); u=Math.min(1,Math.abs(x-CRK-35)/360); u=u*u*(3-2*u); v=(140+510*u)*Math.min(1,0.14+Math.min(x-a,b-x)/150); t.push(t[i-1]+d/v*1000); } return t; }
 function tick(ts){
   povRaf=0; pov.dt=Math.min(0.1,Math.max(0.001,ts/1000-pov.time)); pov.time=ts/1000; var busy=false, ft, ot, u0;
   /* she gets to her feet first, and the park starts to move with her first step */
-  if(pov.running&&pov.t0===null&&!pov.still){ if(pov.goAt===null) pov.goAt=ts; if(MO.ready()||ts-pov.goAt>1300) pov.t0=ts; else busy=true; }
+  if(pov.running&&pov.t0===null&&!pov.still){ if(pov.goAt===null) pov.goAt=ts; if(MO.ready()||ts-pov.goAt>2600){ pov.t0=ts; pov.from=pov.pos; } else busy=true; }
   if(pov.running&&(pov.t0!==null||pov.still)){ if(pov.t0===null) pov.t0=ts; var k=Math.min(1,(ts-pov.t0)/pov.dur), e=trot(k,Math.min(0.4,400/pov.dur)), was=pov.pos;
     if(pov.path){ var pt=pov.path, ms=k*pov.dur, lo=0, hh=pt.length-1, md; while(hh-lo>1){ md=(lo+hh)>>1; if(pt[md]<=ms) lo=md; else hh=md; } e=(lo+(ms-pt[lo])/(pt[hh]-pt[lo]))/(pt.length-1); }
     if(!pov.still) pov.pos=pov.from+(pov.to-pov.from)*e;
-    if(pov.xing&&!pov.still&&was<CRK&&pov.pos>=CRK&&k<1){ pov.xAt=pov.time; pov.xB=true; pov.fxUntil=Math.max(pov.fxUntil,pov.time+2.3); SND.play('cross'); } if(k>=1){ pov.running=false; pov.pos=pov.to; arrive(); } busy=true; }
-  ft=fxTarget(); if(Math.abs(pov.fx-ft)>0.002){ pov.fx+=(ft-pov.fx)*easeBy(pov.xing&&pov.running?0.045:0.12); busy=true; } else pov.fx=ft;
-  ot=oyTarget(); if(Math.abs(pov.oy-ot)>0.6){ pov.oy+=(ot-pov.oy)*easeBy(0.14); busy=true; } else pov.oy=ot;
-  if(pov.hop){ if(pov.hop.t0===null) pov.hop.t0=ts; pov.hop.ms=ts-pov.hop.t0; pov.hop.k2=pov.hop.ms/(pov.hop.cls==='jump'&&MO.on()?HOPT:640); if(pov.hop.k2>=1){ if(pov.hop.cls==='jump'&&!REDUCE){ u0=pov.fetch?0.75:0; pov.happyFrom=pov.time+u0; pov.happyUntil=pov.time+1.7+u0; pov.joyUntil=pov.time+2.9+u0; } pov.hop=null; } else busy=true; }
+    if(pov.xing&&!pov.still&&was<CRK&&pov.pos>=CRK&&k<1){ pov.xAt=pov.time; pov.xB=true; pov.fxUntil=Math.max(pov.fxUntil,pov.time+2.3); SND.play('cross'); } pov.spd=(pov.pos-was)/pov.dt; if(k>=1){ pov.running=false; pov.pos=pov.to; arrive(); } busy=true; }
+  ft=fxTarget(); if(!REDUCE&&Math.abs(pov.fx-ft)>0.0003){ pov.fx+=(ft-pov.fx)*easeBy(pov.xing&&pov.running?0.045:0.12); busy=true; } else pov.fx=ft;
+  ot=oyTarget(); if(!REDUCE&&Math.abs(pov.oy-ot)>0.6){ pov.oy+=(ot-pov.oy)*easeBy(0.14); busy=true; } else pov.oy=ot;
+  if(pov.hop){ if(pov.hop.t0===null) pov.hop.t0=ts-Math.min(17,pov.dt*1000); pov.hop.ms=ts-pov.hop.t0; pov.hop.k2=pov.hop.ms/(pov.hop.air?pov.hop.end:(pov.hop.cls==='jump'&&MO.on()?HOPT:640)); if(pov.hop.d&&!pov.running) leapCam(pov.hop); if(pov.hop.k2>=1){ if(pov.hop.late&&!pov.running) arrive(); if(pov.hop.cls==='jump'&&!REDUCE){ u0=pov.fetch?(pov.hop.air?Math.max(0,FT.in-pov.hop.ms)/1000+0.2:0.75):0; pov.happyFrom=pov.time+u0; pov.happyUntil=pov.time+1.7+u0; pov.joyUntil=pov.time+2.9+u0; } pov.hop=null; } else busy=true; }
+  if(pov.camTo!==null){ if(pov.running&&pov.t0!==null){ pov.camTo=null; pov.cg=null; pov.camV=0; } else { camStep(); busy=true; } }
   if(pov.fetch){ if(pov.fetch.t0===null) pov.fetch.t0=ts; pov.fetch.ms=ts-pov.fetch.t0; if(pov.fetch.ms>=FT.end||pov.fetch.n!==cur||pov.running) pov.fetch=null; else busy=true; }
   if(pov.cheer){ if(pov.cheer.t0===null) pov.cheer.t0=ts; pov.cheer.k=(ts-pov.cheer.t0)/1300; if(pov.cheer.k>=1) pov.cheer=null; else busy=true; }
-  if(pov.fade){ if(pov.fade.t0===null) pov.fade.t0=ts; pov.fade.k=(ts-pov.fade.t0)/700; if(pov.fade.k>=1) pov.fade=null; else busy=true; }
+  if(pov.fade){ if(pov.fade.t0===null) pov.fade.t0=ts; pov.fade.k=Math.max(0,ts-pov.fade.t0-(pov.fade.wait||0))/700; if(pov.fade.k>=1) pov.fade=null; else busy=true; }
   var sm=scr==='ahead'?1:0; if((pov.sum||0)!==sm){ pov.sum=REDUCE?sm:Math.max(0,Math.min(1,(pov.sum||0)+(sm?1:-1)*pov.dt/1.2)); busy=true; }
   var shown=view==='run'&&!document.hidden&&!covered();
   if(shown||busy) draw();
@@ -3212,7 +3335,7 @@ function povGo(n,instant){
     draw(); kick(); return;
   }
   if(instant||REDUCE||!povOK||dist<0||dist>SEG*2.2||view!=='run'){
-    pov.running=false; pov.pos=to; MO.reset(); stage.classList.remove('moving','crossing'); pov.fx=fxTarget();
+    pov.running=false; pov.hop=null; pov.camTo=null; pov.cg=null; pov.pos=to; MO.reset(); stage.classList.remove('moving','crossing'); pov.fx=fxTarget();
     cv.classList.remove('warp'); void cv.offsetWidth; cv.classList.add('warp'); GL.warp(); draw(); kick();
     if(!instant) showCard(); return;
   }
@@ -3224,7 +3347,7 @@ function setView(v,keep){
   var was=view; view=v; stage.classList.toggle('mapview',v==='map'); if(was!==v&&st.started) FX.map(v==='map');
   var b=$('viewBtn'); b.setAttribute('aria-pressed',v==='map'?'true':'false'); b.innerHTML=IC(v==='map'?'trail':'map')+'<span>'+(v==='map'?'Trail':'Map')+'</span>';
   if(v==='map') centerMap();
-  if(v==='run'&&!keep){ pov.running=false; pov.pos=P(cur); MO.reset(); stage.classList.remove('moving','crossing'); }
+  if(v==='run'&&!keep){ pov.running=false; pov.hop=null; pov.camTo=null; pov.cg=null; pov.pos=P(cur); MO.reset(); stage.classList.remove('moving','crossing'); }
   draw(); kick();
 }
 /* the frame: one scale unit (--u) and one of three layouts, picked from the frame's own shape */
@@ -3239,7 +3362,7 @@ function fit(){
   var dpr=Math.min(window.devicePixelRatio||1,2), ch=Math.round(Math.min(GL.on?(lay==='tall'?1800:1620):(lay==='tall'?1600:1080),H*dpr)), cw; if(ch*ch*a>5.2e6) ch=Math.round(Math.sqrt(5.2e6/a)); cw=Math.round(ch*a);   /* no more than about five million pixels, however wide */
   if(cv.width!==cw||cv.height!==ch){ cv.width=cw; cv.height=ch; }
   GL.resize(cw,ch);
-  pov.fx=fxTarget(); pov.oy=oyTarget(); artFit();
+  pov.eeT=pov.meT=undefined; pov.fx=fxTarget(); pov.oy=oyTarget(); artFit();
   draw(); if(view==='map') centerMap();
   if(was!==lay&&radioMode==='status') radioStatus(true);
 }
@@ -3271,7 +3394,7 @@ window.__hot=function(k){ var r=cv.getBoundingClientRect(), i, o; for(i=0;i<HOT.
 cv.addEventListener('pointermove',function(e){ var k=pov.running?'':hotAt(e); if(k!==hoverK){ hoverK=k; cv.style.cursor=k?'pointer':''; kick(); } });
 cv.addEventListener('pointerleave',function(){ if(hoverK){ hoverK=''; cv.style.cursor=''; } });
 cv.addEventListener('click',function(e){
-  if(pov.running){ pov.t0=(pov.t0===null?performance.now():pov.t0)-pov.dur; return; }
+  if(pov.running){ pov.hop=null; pov.camTo=null; pov.cg=null; pov.t0=(pov.t0===null?performance.now():pov.t0)-pov.dur; return; }
   var k=hotAt(e), na; if(!k) return; na=nextAct(cur); hoverK='';
   if(k==='sign'){ if(na.k==='fin') openScr('fin'); else openTab(na.k==='journal'?na.tab:0); }
   else if(k==='trap') openScr('trap');
@@ -3279,27 +3402,46 @@ cv.addEventListener('click',function(e){
   else doAct('next');
 });
 if(window.ResizeObserver){ new ResizeObserver(function(){ fit(); }).observe(stage); new ResizeObserver(function(){ artFit(); }).observe(document.querySelector('.st-col')); } else window.addEventListener('resize',fit);
+var kept={}, moreArt=function(){};
 (function(){ var src={am1:'img/sky-am1.webp',am2:'img/sky-am2.webp',ground:'img/ground.webp',lawn:'img/lawn.webp',groundG:'img/ground-green.webp',lawnG:'img/lawn-green.webp',creek:'img/creek.webp',pm1:'img/sky-pm1.webp',pm2:'img/sky-pm2.webp',gate:'img/gate.webp',platePA:'img/plate-pa.webp',plateDE:'img/plate-de.webp',arch:'img/lm-arch.webp',hut:'img/lm-hut.webp',picnic:'img/lm-picnic.webp',postbox:'img/lm-postbox.webp',pavilion:'img/lm-pavilion.webp',fountain:'img/lm-fountain.webp',library:'img/lm-library.webp',well:'img/lm-well.webp',viewer:'img/lm-viewer.webp',easel:'img/lm-easel.webp',hives:'img/lm-hives.webp',clock:'img/lm-clock.webp',cart:'img/lm-cart.webp',kiosk:'img/lm-kiosk.webp',branch:'img/branch.webp',rail:'img/rail.webp',sign:'img/sign.webp',lamp:'img/lamp.webp',bench:'img/bench.webp',
     tree0:'img/tree0.webp',tree1:'img/tree1.webp',tree2:'img/tree2.webp',tree3:'img/tree3.webp',tree4:'img/tree4.webp',tree5:'img/tree5.webp',tree6:'img/tree6.webp',tree7:'img/tree7.webp',tree8:'img/tree8.webp',tree9:'img/tree9.webp',shrub0:'img/shrub0.webp',shrub1:'img/shrub1.webp',
     puddle:'img/puddle.webp',biscuit:'img/biscuit.webp',doc:'img/doc.webp',peg:'img/fetch-peg.webp',post:'img/fetch-post.webp',roll:'img/fetch-roll.webp',daisy:'img/daisy.webp',aster:'img/aster.webp',leaves:'img/leaves.webp',grass:'img/grass.webp',rock:'img/rock.webp',
-    walk:'img/wilma12-walk.webp',moves:'img/wilma12-down.webp',play:'img/wilma12-play.webp',sit:'img/wilma12-sit.webp',tilt:'img/wilma12-tilt.webp',leap:'img/wilma12-leap.webp',sniff:'img/wilma12-sniff.webp',bark:'img/wilma12-bark.webp',happy:'img/wilma12-happy.webp',bow:'img/wilma12-bow.webp',stand:'img/wilma12-stand.webp'}, ks, later, left;
-  /* What the first steps need comes first. Landmarks more than a stop away, the evening sky and the poses she takes later follow while the
-     start page is being read, so the bar fills sooner on a phone. A walk that is picked up further along asks for its own part of the trail. */
-  var at=st.started?Math.max(1,+st.cur||1):1, hm=/^#stop-(\d+)$/.exec(location.hash||''), GAP={gate:10,platePA:10,plateDE:10,arch:0,library:1,well:2,hut:3,viewer:4,easel:5,picnic:6,hives:7,clock:8,postbox:9,creek:10,rail:10,cart:11,fountain:12,kiosk:13,pavilion:14}; if(hm) at=+hm[1];
-  function soon(k){ if(k==='pm1'||k==='pm2') return at>=10; if(k==='am1') return at<=11; if(k==='am2') return at<=11&&(at>=3||stage.clientWidth>stage.clientHeight*1.8); if(/^tree[5-9]$/.test(k)||k==='bow'||k==='bark'||k==='happy'||k==='leap'||k==='sniff'||k==='play'||k==='roll'||k==='groundG'||k==='lawnG') return false; return GAP[k]===undefined||(GAP[k]>=at-1&&GAP[k]<=at+1); }
+    walk:'img/wilma12-walk.webp',spring:'img/wilma13-leap.webp',moves:'img/wilma12-down.webp',play:'img/wilma12-play.webp',sit:'img/wilma12-sit.webp',tilt:'img/wilma12-tilt.webp',leap:'img/wilma12-leap.webp',sniff:'img/wilma12-sniff.webp',bark:'img/wilma12-bark.webp',happy:'img/wilma12-happy.webp',bow:'img/wilma12-bow.webp',stand:'img/wilma12-stand.webp'}, ks, later, left;
+  /* What the first steps need comes first, while the start page is being read. Landmarks more than a stop away, the evening sky, the poses she takes later
+     and the sharp trees follow once the walk begins, so someone who only looks at the start page downloads about half. A walk that is picked up further
+     along asks for its own part of the trail. */
+  var at=st.started?Math.max(1,+st.cur||1):1, hm=st.started&&/^#stop-(\d+)$/.exec(location.hash||''), GAP={gate:10,platePA:10,plateDE:10,arch:0,library:1,well:2,hut:3,viewer:4,easel:5,picnic:6,hives:7,clock:8,postbox:9,creek:10,rail:10,cart:11,fountain:12,kiosk:13,pavilion:14}; if(hm) at=+hm[1];
+  function soon(k){ if(k==='pm1'||k==='pm2') return at>=10; if(k==='am1') return at<=11; if(k==='am2') return at<=11&&(at>=3||stage.clientWidth>stage.clientHeight*1.8); if(/^tree[5-9]$/.test(k)||k==='bow'||k==='bark'||k==='happy'||k==='leap'||k==='sniff'||k==='play'||k==='spring'||k==='roll'||k==='groundG'||k==='lawnG') return false; return GAP[k]===undefined||(GAP[k]>=at-1&&GAP[k]<=at+1); }
   ks=Object.keys(src).filter(soon); later=Object.keys(src).filter(function(k){ return !soon(k); }); left=ks.length;
-  var bar=$('stLoad'), tot=ks.length; GL.init();
+  var bar=$('stLoad'), tot=ks.length, FIRST=['happy','play','roll','spring'], MADE={rail:['rail','deck'],platePA:['facePA'],plateDE:['faceDE']}; GL.init(); /* MADE: pieces put together from a picture are made again if it comes late */
   /* sharper copies: on a screen that draws the park at 1.4 times its art or more, the backdrops, ground, lawn and creek come from img/2x, sharpened at twice
-     the size with Real-ESRGAN (see "Sharp art for big screens" in README.md). Only pictures that are drawn by their shape, never by their pixel size, have such a copy, and GL.soft
+     the size with Real-ESRGAN (see "Sharp art for big screens" in docs/how-it-works.md). Only pictures that are drawn by their shape, never by their pixel size, have such a copy, and GL.soft
      scales its blur by the copy's factor, so the park looks the same, only crisper. A copy that fails to load falls back to the usual picture. */
   if(HI2X) ['am1','am2','pm1','pm2','ground','lawn','creek'].forEach(function(k){ src[k]=src[k].replace('img/','img/2x/'); });
-  function one(){ left--; if(bar) bar.firstChild.style.width=Math.round(100*(tot-left)/tot)+'%'; if(left===0){ splitTails(); povOK=true; if(bar) bar.classList.add('done'); GL.ready(); fit(); kick(); later.forEach(function(k){ get(k,function(){ if(SIT[k]) splitTails(k); kick(); }); }); sharpTrees(); } }
+  function one(){ left--; if(bar) bar.firstChild.style.width=Math.round(100*(tot-left)/tot)+'%'; if(left===0){ splitTails(); povOK=true; if(bar) bar.classList.add('done'); GL.ready(); fit(); kick(); if(!stage.classList.contains('prestart')) moreArt(); keepArt(); } }
+  moreArt=function(){ if(left||!later) return; var l=later, n=l.length; later=null; /* her leap and the papers come first: the first question is a minute away */
+    l.sort(function(a,b){ return FIRST.indexOf(b)-FIRST.indexOf(a); }).forEach(function(k){ get(k,function(){ if(SIT[k]) splitTails(k); (MADE[k]||[]).forEach(GL.unbake); kick(); if(--n===0) keepArt(); }); }); sharpTrees(); kit(); };
   /* the trees come at their usual size first, so the walk starts as soon as before; where the screen can show it, the sharp ones take their place while the start page is being read */
   function sharpTrees(){ if(!HI2X||(LAY==='tall'&&ARTX<1.8)) return; for(var i=0;i<10;i++) (function(k){ var im=new Image(); im.onload=function(){ im._k=2; IM[k]=im; GL.drop(k); kick(); }; im.src='img/2x/'+k+'.webp'; })('tree'+i); }
   function get(k,fn){ var im=new Image(), u=src[k], hi=u.indexOf('img/2x/')===0; im.onload=function(){ if(hi) im._k=2; if(!IM[k]) IM[k]=im; fn(); }; im.onerror=function(){ if(hi){ hi=false; im.src=u.replace('img/2x/','img/'); } else fn(); }; im.src=u; }
   ks.forEach(function(k){ get(k,one); });
   if(document.fonts&&document.fonts.load) document.fonts.load('700 20px Fredoka').then(function(){ draw(); },function(){});
 })();
+/* The offline helper keeps every picture that passes through it. Those that came before it took over are asked for once more, one after the other:
+   the browser answers from its own copy, nothing is downloaded twice, and the trail works offline from the first walk on. */
+function keepArt(){
+  var sw=navigator.serviceWorker, list; if(!sw||!sw.controller||!window.fetch||!performance.getEntriesByType) return;
+  list=performance.getEntriesByType('resource').filter(function(e){ return !e.workerStart; }).map(function(e){ return e.name; }).filter(function(u){ return /\/img\/.*\.webp/.test(u)&&!kept[u]&&(kept[u]=1); });
+  (function next(){ var u=list.shift(); if(u) fetch(u).then(function(r){ return r.blob(); }).then(next,next); })();
+}
+/* A new version of the trail takes over by itself. While the start page is still up and nothing has been pressed, show it at once instead of on the next visit. */
+if(navigator.serviceWorker) (function(){ var had=!!navigator.serviceWorker.controller, touched=false, t=function(){ touched=true; };
+  document.addEventListener('pointerdown',t,true); document.addEventListener('keydown',t,true);
+  navigator.serviceWorker.addEventListener('controllerchange',function(){ if(had&&!touched&&stage.classList.contains('prestart')) location.reload(); else { had=true; keepArt(); } });
+  /* the walk open in two tabs: the one left behind starts again from the newest save when you come back to it, so neither undoes the other */
+})();
+(function(){ var stale=false, back=function(){ if(stale&&!document.hidden) location.reload(); };
+  window.addEventListener('storage',function(e){ if(e.key===KEY) stale=true; }); document.addEventListener('visibilitychange',back); window.addEventListener('focus',back); })();
 
 /* ---------- life on the start page ----------
    The painting stays a painting, and a clear canvas over it carries what moves: Wilma blinks and wags, leaves come down and the creek glitters.
@@ -3468,7 +3610,7 @@ function dirs(){ return MC>3?MEMS.slice(0,3):MEMS; }
 function toAll(){ return by('Member A','Members A and B','Members A, B and C','Members A to '+ABC.charAt(MC-1)); }
 function cNos(){ return by('Stock certificate C-1','Stock certificates C-1 and C-2','Stock certificates C-1 to C-'+MC); }
 function certRows(f){ return MEMS.map(function(m,i){ return ['C-'+(i+1),m,SH[i]].concat(f?f(i):[]); }); }
-var PA_ADDR='[Street address], [City], Pennsylvania [ZIP]', DE_AGENT='[Registered agent\'s exact legal name]', DE_ADDR='[Street address], [City], Delaware [ZIP]';
+var PA_ADDR='[Street address], [City], Pennsylvania [ZIP]', DE_AGENT='[Registered agent\'s exact legal name]', DE_ADDR='[Street address], [City], [County], Delaware [ZIP]';
 /* small builders */
 function dH(t,sub){ return '<h1>'+t+'</h1>'+(sub?'<p class="p-sub">'+sub+'</p>':''); }
 function dP(t,c){ return '<p'+(c?' class="'+c+'"':'')+'>'+t+'</p>'; }
@@ -3515,7 +3657,7 @@ execsum:{k:'memo',t:'Internal executive summary',b:function(c){ var up=/Updated/
   +dF([['What we have',up?'Signed engagement letter. Completed questionnaire. Operating agreement. Full draft packet, reviewed by my clinic partner.':'Signed engagement letter. Operating agreement and amendments. Draft questionnaire, reviewed by my clinic partner.'],
   ['What is outstanding',up?'Attorney approval of the packet. Client signatures on bucket 1.':'Registered agent\'s exact name and address. Client\'s accountant conversation. The draft license.'],
   ['Filings and fees','Delaware: Certificate of Conversion and Certificate of Incorporation. Pennsylvania: Statement of Conversion and foreign registration. About $631 in state fees.'],
-  ['Open items for the call','Par value. Incorporator. Fiscal year. Vesting. Order of the license and the conversion.'],['My recommendation','Convert first. Sign the license afterward in the corporation\'s name.']])
+  ['Open items for the call',up?'Who signs stock certificates. EIN timing. Franchise tax notice.':'Par value. Incorporator. Fiscal year. Vesting. Order of the license and the conversion.'],['My recommendation','Convert first. Sign the license afterward in the corporation\'s name.']])
   +dP('Living document. Updated at each stop.','p-note'); }},
 tracker:{k:'form',t:'Open items tracker',b:function(c){ return dH('Open items tracker','Acme conversion · living document')
   +dT(['Item','Owner','Status'],[['Registered agent: exact legal name and Delaware address','Client','Waiting'],['Accountant conversation on the tax side','Client','Told in writing'],['Name checks, Delaware and Pennsylvania','Student','Done'],['Draft license: hold signing until after the conversion','Client','Agreed'],['Conversion table confirmed','Client','Waiting'],['Packet to clinic partner, then attorney','Student','Not started']])
@@ -3565,12 +3707,12 @@ boardc:{k:'legal',t:'Organizational board consent',b:function(c){ return dH('Wri
 certs:{k:'cert',t:'Stock certificate',b:function(c){ return '<div class="p-cert"><div class="p-cno"><span>Number<b>C-1</b></span><span>Shares<b>'+SH[0]+'</b></span></div>'
   +'<h1>Acme, Corp.</h1><p class="p-sub">Incorporated under the laws of the State of Delaware</p>'
   +'<p class="p-cbody">This certifies that <b>Member A</b> is the holder of record of <b>'+{1000:'one million',600:'six hundred thousand',500:'five hundred thousand',400:'four hundred thousand',300:'three hundred thousand',250:'two hundred fifty thousand',200:'two hundred thousand'}[UNITS[MC][0]]+' ('+SH[0]+')'+'</b> shares of Common Stock, $0.0001 par value, of Acme, Corp., transferable only on the books of the corporation.</p>'
-  +by('','<p class="p-cbody small">The shares are subject to a stockholders\' agreement that restricts transfer.</p>','<p class="p-cbody small">The shares are subject to a stockholders\' agreement that restricts transfer.</p>')+dS([['Member A','President'],['Member A','Secretary']],c.signed,c.eff)+'</div>'
+  +by('','<p class="p-cbody"><b>The shares are subject to a stockholders\' agreement that restricts transfer.</b></p>','<p class="p-cbody"><b>The shares are subject to a stockholders\' agreement that restricts transfer.</b></p>')+'<p class="p-cbody">The corporation will furnish without charge to each stockholder who so requests the powers, designations, preferences and relative, participating, optional or other special rights of each class of stock or series, and the qualifications, limitations or restrictions of those preferences or rights.</p>'+dS([['Member A','President'],['Member A','Secretary']],c.signed,c.eff)+'</div>'
   +dT(['Certificate','Holder','Shares'],certRows())
   +dP(by('Two officer signatures. Member A does not sign as holder.','Two officer signatures on each. Holders do not sign.','Two officer signatures on each. Holders do not sign.')+' Dated the effective date or later.','p-note'); }},
 packet:{k:'memo',t:'Entire packet',b:function(c){ return dMail('Supervising attorney','Acme conversion: full packet for your review',['Attached is the complete packet. My clinic partner has reviewed every document. Each one is listed below with the drafting choices I most want a second view on.'])
   +dT(['Document','Status','Points for review'],[['Plan of Conversion','Draft V2','Names directors and officers and states the share issuance'],['Certificate of Incorporation','Draft V2','Blank-check preferred. Exculpation carve-out for officers'],['Bylaws','Draft V1','Two officers sign stock certificates'],
-  ['Certificate of Conversion','Draft V1','Plan-approval statement added'],[by('Written consent of the only member','Members\' unanimous consent','Members\' unanimous consent'),'Draft V1','Approves plan, charter, bylaws, directors and officers']].concat(MC>1?[['Stockholders\' agreement','Draft V1','Short form']]:[],[['Organizational board consent','Draft V1','Signed after the effective date'],[cNos(),'Draft V1','Dated the effective date']]))
+  ['Certificate of Conversion','Draft V1','Plan-approval statement added'],[by('Written consent of the only member','Members\' unanimous consent','Members\' unanimous consent'),'Draft V1','Approves plan, charter, bylaws, directors and officers']].concat(MC>1?[['Stockholders\' agreement','Draft V1','Short form']]:[],[['Organizational board consent','Draft V1','Signed on or after the effective date'],[cNos(),'Draft V1','Dated the effective date']]))
   +dP('State fees rechecked against the live schedules: about $631.')+dP('When approved, each file is renamed COMPLETED ATTY APPROVED.','p-note'); }},
 fees:{k:'form',t:'Fee estimate',b:function(c){ return dH('Fee estimate','State filing fees to close')
   +dT(['Item','State','Amount'],[['Certificate of Conversion, one page','Delaware','$184'],['Certificate of Incorporation, three pages ($109 + $9 for each added page)','Delaware','$127'],['Statement of Conversion, DSCB:15-355','Pennsylvania','$70'],['Foreign Registration Statement, DSCB:15-412','Pennsylvania','$250']],['State filing fees to close','','$631'])
@@ -3590,45 +3732,45 @@ frs:{k:'state',t:'Foreign Registration Statement',b:function(c){ return dH('Fore
   +dP('Filed in the same sitting as the Statement of Conversion. With the docketing statement, which asks for the EIN and the fiscal year end.','p-note')+dS([['Member A','President']],c.signed,c.sign); }},
 deconf:{k:'state',t:'Delaware confirmation',b:function(c){ return dH('Submission confirmation','Delaware Document Upload Service')
   +dF([['Submitted',c.file],['Documents','Certificate of Conversion · Certificate of Incorporation'],['Entity name','Acme, Corp.'],['Requested effective date',c.eff],['Service','Regular'],['Fees','$184 + $127'],['Reference','[confirmation number]']])
-  +dP('In the clinic\'s filing the card was not charged until Delaware reviewed and accepted the documents. Stamped copies follow.','p-note'); }},
+  +dP('In one filing, the card was not charged until Delaware reviewed and accepted the documents. Stamped copies follow.','p-note'); }},
 fieldmap:{k:'form',t:'Field map for the online form',b:function(c){ return dH('Field map','Pennsylvania online Statement of Conversion · what to type')
-  +dT(['Section','What to enter for Acme'],[['1 Converting entity','Prefilled. Add the statutory reference. Tick the approval box after '+by('Member A signs','the members sign','the members sign')+' the plan'],['2 Converted entity','Foreign Business Corporation · United States · Delaware · effective on a future date: '+c.eff],
-  ['3 Name','No reserved name. Acme, Corp. in both name boxes'],['4 Addresses','Keep the existing Pennsylvania registered office'],['5 Docketing statement','One sentence on what Acme sells. Member A. The EIN. Fiscal year end 12/31'],
-  ['6 Other information','Stock basis. 10,000,000 shares authorized'],['7 Attachments','None'],['8 Fees','Standard processing. $70 + $250'],['9 and 10 Confirm and sign','Member A, President. Read name, state and date aloud first']])
-  +dP('The form carries the old LLC name into the name boxes. Type the new name.','p-note'); }},
+  +dT(['Section','What to enter for Acme'],[['1 Converting entity','Prefilled. Add the statutory reference. Check the approval box after '+by('Member A signs','the members sign','the members sign')+' the plan'],['2 Converted entity','Foreign Business Corporation · United States · Delaware · effective on a future date: '+c.eff],
+  ['3 Name','No reserved name. Acme, Corp. in both name boxes'],['4 Addresses','Keep the existing Pennsylvania registered office'],['5 Docketing statement','One sentence on what Acme sells. Member A. Fiscal year end 12/31. The EIN: ask your supervising attorney before the meeting'],
+  ['6 Other information','Stock basis. 10,000,000 shares authorized'],['7 Attachments','None'],['8 Fees','Standard processing. $70 + $250'],['9 and 10 Confirm and sign','Member A, Member of Acme, LLC. Read name, state and date aloud first']])
+  +dP('The form can carry the old LLC name into the name boxes. Type the new name.','p-note'); }},
 pa355:{k:'state',t:'Statement of Conversion',b:function(c){ return dH('Statement of Conversion','Pennsylvania Department of State · filed online, with docketing statement')
   +dF([['Converting entity','Acme, LLC, a Pennsylvania limited liability company'],['Converted entity','Acme, Corp., a foreign business corporation'],['Jurisdiction','Delaware'],['Effective date',c.eff],['Plan approved under 15 Pa.C.S. Ch. 3, Subch. E','Yes'],['Registered office in Pennsylvania',PA_ADDR],
   ['Business activity','[One sentence on what Acme sells]'],['Tax responsible party','Member A'],['EIN and fiscal year end','[EIN] · 12/31'],['Shares authorized','10,000,000'],['Fee','$70']])
-  +dS([['Member A','President']],c.signed,c.file); }},
+  +dS([['Member A','Member, Acme, LLC']],c.signed,c.file); }},
 payrec:{k:'state',t:'Payment receipt and work queue',b:function(c){ return dH('Payment receipt','Pennsylvania Business Filing Services')
   +dT(['Filing','Fee'],[['Statement of Conversion','$70'],['Foreign Registration Statement','$250']],['Paid by card, standard processing','$320'])
   +dF([['Submitted',c.file],['My Work Queue status','Submitted, under review'],['Reference','[work order number]']])
   +dP('Fees are not refunded on rejected filings. Watch the queue for the state\'s decision and save the approval to the file.','p-note'); }},
 ledger:{k:'form',t:'Stock ledger',b:function(c){ return dH('Stock ledger','Acme, Corp. · Common Stock, $0.0001 par value')
   +dT(['Certificate','Holder','Shares','Issued','Notes'],certRows(function(i){ return [c.eff,'On conversion of '+UN[i]+' units']; }),['Issued','','1,000,000','','of 7,000,000 authorized'])
-  +dP('Licensor shares are not issued now. They issue from the authorized pool when the license is signed.','p-note'); }},
+  +dP('Licensor shares are not issued now. They issue from the authorized pool when the license is signed, after the board approves the issuance and the attorney confirms which securities exemption covers it.','p-note'); }},
 stamped:{k:'state',t:'Stamped state filings',b:function(c){ return dH('Stamped state filings','Index for the file')
   +dT(['Filing','State','Came back as'],[['Certificate of Conversion','Delaware','Stamped copy, file number [number]'],['Certificate of Incorporation','Delaware','Stamped copy'],['Statement of Conversion','Pennsylvania','Approved, in My Work Queue'],['Foreign Registration Statement','Pennsylvania','Approved']])
   +dP('Each file is renamed FILED, CONFIRMED when the stamped copy arrives.','p-note'); }},
 ein:{k:'state',t:'EIN confirmation letter',b:function(c){ return dH('Employer Identification Number assigned','Notice from the Internal Revenue Service · sample')
   +dF([['Name','Acme, Corp.'],['Employer Identification Number','[XX-XXXXXXX]'],['Date of this notice','[date]'],['Mailing address',PA_ADDR]])
-  +dP(by('This sample shows a newly assigned number. A one-member company may keep the EIN it already has, and then the letter on file is the one to bring.','The client applies for the number and keeps this letter with the corporate records.','The client applies for the number and keeps this letter with the corporate records.')+' The bank and the payment processor will ask for it.')+dP('Whether and when a new EIN is needed is on the IRS page linked at this stop.','p-note'); }},
+  +dP(by('This sample shows a newly assigned number. A one-member company may keep the EIN it already has, and then the letter on file is the one to bring.','This sample shows a newly assigned number. The client asks the accountant whether a new one is needed, and keeps this letter with the corporate records.','This sample shows a newly assigned number. The client asks the accountant whether a new one is needed, and keeps this letter with the corporate records.')+' The bank and the payment processor will ask for it.')+dP('Whether and when a new EIN is needed is on the IRS page linked at this stop.','p-note'); }},
 redline:{k:'legal',t:'License redline',b:function(c){ return dH('Technology license','Changes for the conversion · redline')
   +dT(['Clause','Change'],[['Parties','<del>Acme, LLC, a Pennsylvania limited liability company</del> <ins>Acme, Corp., a Delaware corporation</ins>'],['Equity term','<del>units of the Company</del> <ins>shares of common stock of the Company</ins>'],['Ownership table','<del>Members and units</del> <ins>Stockholder'+by('','s','s')+' and shares: '+SH.join('&nbsp;/ ')+'</ins>'],['Signature block','<del>Member</del> <ins>President</ins>']])
   +dP('The client sends this to the licensor. A review of the revised license comes back to the clinic as a new request.','p-note'); }},
 notices:{k:'legal',t:'Notice letter',b:function(c){ return dH('Notice of new name and form','To customers, vendors, landlord, lender and insurer')
   +dP('[Date]')+dP('Dear [Name]:')+dP('Effective '+c.eff+', Acme, LLC converted into a Delaware corporation named <b>Acme, Corp.</b>')
   +dP('It is the same company with a new name and form. Our agreements with you continue. Please update your records to the new name.')+dP('If you need anything else for your files, write to me at [email].')+dP('Sincerely,')
-  +dS([['Member A','President, Acme, Corp.']],c.signed,c.eff)+dP('A short notice is enough unless the contract says more.','p-note'); }},
+  +dS([['Member A','President, Acme, Corp.']],c.signed,c.eff)+dP('Reread each contract for consent, assignment or change of form terms before this letter goes out.','p-note'); }},
 proofs:{k:'state',t:'Proofs of publication',b:function(c){ return dH('Proof of publication','One of two')
   +dF([['Newspaper','[County legal journal]'],['Second proof','[Newspaper of general circulation in the county of the registered office]'],['Published on','[date]'],['Notice','[Notice of Acme, Corp.\'s registration to do business in Pennsylvania, in the form the newspaper prints]']])
   +dP('I certify that the notice above was published in this newspaper on the date stated.')+dS([['[Publisher\'s representative]','For the newspaper']],false,'')
   +dP('The client places both notices. The proofs stay with the minutes. They are not sent to the Department of State.','p-note'); }},
 reminders:{k:'form',t:'Annual deadline reminders',b:function(c){ return dH('Annual deadlines','For the company\'s calendar, every year')
-  +dT(['Due','What','Cost','If missed'],[['March 1','Delaware franchise tax and annual report','$50 report fee plus the tax. Usually the $400 minimum under the assumed par value capital method','$200 penalty plus 1.5% a month'],['June 30','Pennsylvania annual report','$7','Can cost the registration'],['[Agent\'s date]','Delaware registered agent\'s annual fee','[amount]','Loss of the agent']])
+  +dT(['Due','What','Cost','If missed'],[['March 1','Delaware franchise tax and annual report','$50 report fee plus the tax. $400 at the least under the assumed par value capital method','$200 for a missed report. Unpaid tax grows 1.5% a month'],['June 30','Pennsylvania annual report','$7','Can cost the registration'],['[Agent\'s date]','Delaware registered agent\'s annual fee','[amount]','Loss of the agent']])
   +dP('The first Delaware notice shows the authorized shares method. Look at the other method before paying.','p-note'); }},
 closeout:{k:'memo',t:'Close-out email with survey',b:function(c){ return dMail(toAll(),CLIN.clinicShort+': Acme, Corp., closing our file',
-  ['The conversion is complete and the final documents are attached. Thank you for working with the clinic.','Three items remain the company\'s job: the two newspaper notices, the annual reports due March 1 in Delaware and June 30 in Pennsylvania, and the amendment of the license.',
+  ['The conversion is complete and the final documents are attached. Thank you for working with the clinic.','Three items remain the company\'s job: the two newspaper notices, the annual reports due March 1 in Delaware and June 30 in Pennsylvania, and the updated license, naming Acme, Corp.',
   'With this email our representation ends. The file is closed and the clinic is no longer monitoring any deadline for the company.','If a new need comes up, such as review of the revised license, please reapply to the clinic.','Please take two minutes for the client satisfaction survey: [link].'])
   +dP('[Student], student clinician')+dP('From the clinic template. It does not need attorney review before it goes out.','p-note'); }},
 finalset:{k:'form',t:'Final document set',b:function(c){ return dH('Final document set','Delivered to the client with the close-out email')
@@ -3838,7 +3980,7 @@ function copyFrom(btn){
 /* ----- the filing screens as a full pop-out ----- */
 var SHOTS=null, pswp=null;
 function shotList(){ if(SHOTS) return SHOTS; SHOTS=[];
-  DOS.forEach(function(s,si){ s.img.forEach(function(im){ var f=('0'+im[0]).slice(-2), dm=DOSDIM[f]||[1280,800]; SHOTS.push({src:'img/dos-'+f+'.webp?v=6',width:dm[0],height:dm[1],alt:'Screenshot: '+im[1],cap:im[1],scr:si,num:im[0]}); }); });
+  DOS.forEach(function(s,si){ s.img.forEach(function(im){ var f=('0'+im[0]).slice(-2), dm=DOSDIM[f]||[1280,800]; SHOTS.push({src:'img/dos-'+f+'.webp?v=7',width:dm[0],height:dm[1],alt:'Screenshot: '+im[1],cap:im[1],scr:si,num:im[0]}); }); });
   return SHOTS; }
 function shotCap(d){ var s=DOS[d.scr], m=s.img.length, k=1, i; for(i=0;i<m;i++) if(s.img[i][0]===d.num) k=i+1;
   return fill('<div class="pc-in"><div class="pc-when">Screen '+(d.scr+1)+' of '+DOS.length+(m>1?' · picture '+k+' of '+m:'')+'</div><div class="pc-what">'+d.cap+'</div><h3>'+s.t+'</h3><p>'+s.d+'</p><p class="pc-acme"><strong>For Acme.</strong> '+s.a+'</p><p class="pc-note">Sample screen with Acme placeholders. Trust the live form over this picture.</p></div>'); }
@@ -3892,7 +4034,7 @@ function wordBar(key){ var w=docDlg().querySelector('.dd-word'); if(!w) return;
   var v=names();
   w.innerHTML='<details class="dw-names"><summary>Names on the Word copy</summary><div class="dw-grid">'
     +nameFields().map(function(f){ return '<label><span>'+f[1]+'</span><input type="text" data-name="'+f[0]+'" value="'+(st.names[f[0]]||'').replace(/"/g,'&quot;')+'" placeholder="'+f[2].replace(/"/g,'&quot;')+'" autocomplete="off"></label>'; }).join('')
-    +'</div></details><button type="button" class="btn sm primary" data-word="'+key+'">'+IC('doc')+'<span>Download a Word copy</span></button>';
+    +'</div><p class="dw-n">These names stay in this browser until you reset your walk. Nothing is sent anywhere.</p></details><button type="button" class="btn sm primary" data-word="'+key+'">'+IC('doc')+'<span>Download a Word copy</span></button>';
   w.hidden=false; }
 function wordData(){ var v=names(), C=window.TRAIL_CONTENT.clinic;
   v.homeState=C.homeState||'Pennsylvania'; v.targetState=C.targetState||'Delaware';
@@ -3912,7 +4054,7 @@ var J8='https://law.justia.com/codes/delaware/title-8/chapter-1/', J15='https://
 var SRC={
   de:{265:J8+'subchapter-ix/section-265',103:J8+'subchapter-i/section-103',158:J8+'subchapter-v/section-158',102:'https://delcode.delaware.gov/title8/c001/sc001/',151:DC5,153:DC5,161:DC5,174:DC5,202:'https://delcode.delaware.gov/title8/c001/sc06/index.html'},
   pa:{325:J15+'section-325/',351:J15+'section-351/',352:J15+'section-352/',353:J15+'section-353/',355:J15+'section-355/',356:J15+'section-356/',139:'https://law.onecle.com/pennsylvania/title-15/139.html',411:'https://law.justia.com/codes/pennsylvania/2022/title-15/chapter-4/section-411/',412:'https://law.onecle.com/pennsylvania/title-15/412.html'},
-  us:{83:'https://www.law.cornell.edu/uscode/text/26/83'}
+  us:{83:'https://www.law.cornell.edu/uscode/text/26/83',351:'https://www.law.cornell.edu/uscode/text/26/351'}
 };
 var CODE={de:'8 Del. C.',pa:'15 Pa.C.S.',us:'26 U.S.C.'};
 var WEB={
@@ -4003,7 +4145,7 @@ document.addEventListener('click',function(e){
 });
 document.addEventListener('input',function(e){ var k=e.target&&e.target.dataset&&e.target.dataset.name; if(k&&docDlg().contains(e.target)){ st.names[k]=e.target.value.slice(0,120); save(); } });
 document.addEventListener('keydown',function(e){ if(!docDlg().open||e.ctrlKey||e.metaKey||e.altKey) return; if(e.target&&e.target.tagName==='INPUT') return; if(e.key==='ArrowRight'){ docNav(1); e.preventDefault(); } else if(e.key==='ArrowLeft'){ docNav(-1); e.preventDefault(); } });
-setTimeout(function(){ kit(); },900);
+/* fetched when the walk begins (moreArt), or as soon as a chart asks for them */
 
 /* ---------- HUD, journal, encounters, menu ---------- */
 var lastKey='', armed=false, doneSeen={};
@@ -4048,7 +4190,7 @@ function countTo(e,v){
 function questHTML(n){
   var s=STOPS[n-1], na=nextAct(n), d=isDone(n);
   var asked=ASK[n].filter(function(q,i){return st.ask[n+'-'+i];}).length, got=s.pack.length-relLeft(n);
-  function row(attr,label,icon,done,status,next){ return '<li class="'+(done?'done':'')+(next?' next':'')+'"><button type="button" '+attr+'>'+IC(icon)+'<span>'+label+'</span><span class="s">'+(done?IC('check'):status)+'</span></button></li>'; }
+  function row(attr,label,icon,done,status,next){ return '<li class="'+(done?'done':'')+(next?' next':'')+'"><button type="button" '+attr+'>'+IC(icon)+'<span>'+label+'</span><span class="s">'+(done?IC('check')+'<span class="sr">done</span>':status)+'</span></button></li>'; }
   var h='<div class="q-head"><small>'+(d?'Cleared':'Walk '+(walkOf(n)+1)+' · Stop '+n+' of '+STOPS.length)+' · '+whenOf(n).split(' · ')[0]+'</small><b>'+s.title+'</b></div><ol class="q-list">'+row('data-act="trap"','Puddle','trap',trapOK(n),'',na.k==='trap');
   TABS.forEach(function(t,i){ h+=row('data-tab="'+i+'"',t[0],t[1],tabDone(n,i),i===2?asked+' / '+ASK[n].length:(i===3?'<span class="q-find">1 mistake</span>':''),na.k==='journal'&&na.tab===i); });
   if(playOf(n)) h+=row('data-act="play"','Challenge','game',playDone(n),playAt(n)+' / '+playSize(n),na.k==='play');
@@ -4073,8 +4215,8 @@ function journalHTML(n){
   if(tab===3&&open) foot+='<span class="f-hint">Press the wrong line</span><button class="btn" type="button" data-act="slipshow">Show me</button>';
   else if(tab<3&&!(tab===2&&tabDone(n,3)&&!open)) foot+=(open?'<span class="f-hint">'+left+' to answer</span>':'')+'<button class="btn'+(open?'':' primary')+'" type="button" data-tab="'+(tab+1)+'"><span>Next: '+TABS[tab+1][0]+'</span>'+IC('right')+'</button>';
   else foot+='<button class="btn primary" type="button" data-act="next">'+IC(na.ic)+'<span>'+na.label+'</span></button>';
-  return fill('<header class="j-head"><div class="badge" aria-hidden="true">'+n+'</div><div class="j-title"><small>Stop '+n+' · '+phaseOf(n).name+' · '+whenOf(n)+'</small><h2>'+s.title+'</h2></div><button class="btn sm" type="button" data-act="close">'+IC('x')+'<span>Trail</span></button></header>'
-    +'<nav class="j-tabs" aria-label="Journal sections"><div class="j-tl" role="tablist">'+TABS.map(function(t,i){ return '<button type="button" role="tab" id="jt'+i+'" aria-selected="'+(i===tab)+'" data-tab="'+i+'" class="'+(tabDone(n,i)?'seen':'')+'">'+IC(t[1])+'<span>'+t[0]+'</span>'+(i===2&&askLeft(n)?'<span class="s">'+(ASK[n].length-askLeft(n))+' / '+ASK[n].length+'</span>':IC('check','tick'))+'</button>'; }).join('')+'</div>'
+  return fill('<header class="j-head"><div class="badge" aria-hidden="true">'+n+'</div><div class="j-title"><small>Stop '+n+'<span class="j-ph"> · '+phaseOf(n).name+'</span> · '+whenOf(n).replace(' · ','<span class="j-ph"> · ')+'</span></small><h2>'+s.title+'</h2></div><button class="btn sm" type="button" data-act="close">'+IC('x')+'<span>Trail</span></button></header>'
+    +'<nav class="j-tabs" aria-label="Notice board sections"><div class="j-tl" role="tablist">'+TABS.map(function(t,i){ return '<button type="button" role="tab" id="jt'+i+'" aria-selected="'+(i===tab)+'" data-tab="'+i+'" class="'+(tabDone(n,i)?'seen':'')+'">'+IC(t[1])+'<span>'+t[0]+'</span>'+(i===2&&askLeft(n)?'<span class="s">'+(ASK[n].length-askLeft(n))+' / '+ASK[n].length+'</span>':IC('check','tick'))+'</button>'; }).join('')+'</div>'
     +'<div class="j-more"><small>On the trail</small><button type="button" data-act="trap" class="'+(trapOK(n)?'seen':'')+'">'+IC('trap')+'<span>Puddle</span>'+IC('check','tick')+'</button><button type="button" data-act="docs">'+IC('doc')+'<span>Documents</span><span class="s">'+(s.pack.length-relLeft(n))+' / '+s.pack.length+'</span></button></div></nav>'
     +'<div class="j-body read" role="tabpanel" aria-labelledby="jt'+tab+'" tabindex="0">'+stepBody(s)+'</div>'
     +'<footer class="j-foot">'+foot+'</footer>');
@@ -4087,8 +4229,8 @@ function encHTML(n){
     var now=tr.ok?(tried.length&&rlMine?tried[0]:t.a):last, R=redOf(n,now), Rm=R&&R.mean?'<p class="rl-m"><b>In plain English</b>'+R.mean+'</p>':'';
     if(R&&tr.ok&&tried.length&&redOf(n,tried[0])) Rm+='<button class="btn sm rl-sw" type="button" data-act="rlswap">'+IC('reset')+'<span>'+(rlMine?'Show the fix':'Show my answer')+'</span></button>';
     if(R) $('enc').classList.add('red');
-    h='<header class="e-head">'+IC('trap')+'<div><small>Mud puddle on the trail</small><p>'+t.q+'</p></div></header><div class="e-body"><div class="choices">'
-      +t.o.map(function(o,i){ var cls=tr.ok&&i===t.a?'right':(tried.indexOf(i)>=0?'wrong':''); return '<button type="button" data-trap="'+i+'" class="'+cls+'"'+((tr.ok||tried.indexOf(i)>=0)?' disabled':'')+'><kbd>'+'ABC'.charAt(i)+'</kbd><span>'+o+'</span></button>'; }).join('')+'</div>'+redHTML(n,now)
+    h='<header class="e-head">'+IC('trap')+'<div><small>Mud puddle on the trail</small><p role="heading" aria-level="2">'+t.q+'</p></div></header><div class="e-body"><div class="choices">'
+      +t.o.map(function(o,i){ var cls=tr.ok&&i===t.a?'right':(tried.indexOf(i)>=0?'wrong':''); return '<button type="button" data-trap="'+i+'" class="'+cls+'"'+((tr.ok||tried.indexOf(i)>=0)?' disabled':'')+'><kbd>'+'ABC'.charAt(i)+'</kbd><span>'+(cls?'<span class="sr">'+(cls==='right'?'Right answer: ':'Not this one: ')+'</span>':'')+o+'</span></button>'; }).join('')+'</div>'+redHTML(n,now)
       +(tr.ok?'<div class="fb"><strong>'+(tried.length?'You made it across.':'Clean jump.')+'</strong>'+say(t,now)+Rm+'<p class="fb-h"><b>The trap here:</b> '+s.hazard+'</p>'+(tried.length?'':trustNote(1))+'</div>':(tried.length?'<div class="fb miss"><strong>Splash.</strong> Here is what happens next.'+say(t,last)+Rm+trustNote(-1)+'<p>Try another answer.</p></div>':(n===1?'<p class="small t-first">Make your best call first. The brief comes right after, and a question you miss comes back later for another try.</p>':'')))+'</div>'
       +'<footer class="e-foot"><button class="btn sm" type="button" data-act="close">'+(tr.ok?'Stay here':'Step back')+'</button><span class="sp"></span>'+(tr.ok&&sceneOf(n,sceneMain(n))?'<button class="btn sm" type="button" data-act="ahead">'+IC('clock')+'<span>'+s.ahead.label+'</span></button>':'')
       +(tr.ok?'<button class="btn primary" type="button" data-act="next">'+IC(na.ic)+'<span>'+na.label+'</span></button>':(R&&LAY==='tall'?'<button class="btn" type="button" data-act="totop">'+IC('up')+'<span>Try another answer</span></button>':'<span class="keys">Keys <kbd>A</kbd> <kbd>B</kbd> <kbd>C</kbd></span>'))+'</footer>';
@@ -4102,7 +4244,7 @@ function encHTML(n){
     return '<header class="e-head">'+IC('doc')+'<div><small>Documents on the trail</small><p>What this stop adds to the file, and the state each one should be in when you leave.</p></div></header>'
       +'<div class="e-body"><p class="small d-hint">Press a page to see a sample of the document.</p><ul class="d-list dm">'+s.pack.map(function(p,i){ var k=n+'-'+i; return '<li>'+miniDoc(n,i,p[0])+'<b>'+p[0]+'</b><span>'+p[1]+'</span>'+(st.rel[k]?'<em>'+IC('check')+'Fetched</em>':'<button type="button" class="btn sm" data-rel="'+k+'">Fetch</button>')+'</li>'; }).join('')+'</ul></div>'
       +'<footer class="e-foot"><button class="btn sm" type="button" data-act="close">Stay here</button><span class="sp"></span>'
-      +(left?'<button class="btn primary" type="button" data-act="grab">'+IC('doc')+'<span>Fetch all '+left+'</span></button>':'<button class="btn primary" type="button" data-act="next">'+IC(na.ic)+'<span>'+na.label+'</span></button>')+'</footer>';
+      +(left?'<button class="btn primary" type="button" data-act="grab">'+IC('doc')+'<span>'+(left===1?'Fetch the last one':'Fetch all '+left)+'</span></button>':'<button class="btn primary" type="button" data-act="next">'+IC(na.ic)+'<span>'+na.label+'</span></button>')+'</footer>';
   }
   return finHTML();
 }
@@ -4117,7 +4259,7 @@ function sysHTML(){
     +'<button type="button" data-act="tour">'+IC('play')+'<span>Take the tour</span></button>'
     +'<button type="button" data-act="about">'+IC('info')+'<span>Sources and notes</span></button>'
     +'<button type="button" data-act="reset" class="danger'+(armed?' armed':'')+'">'+IC('reset')+'<span>'+(armed?'Press again to erase this walk':'Reset my walk')+'</span></button></nav>'
-    +'<div class="read"><h3>Your walk</h3><p>Stop '+cur+' of '+STOPS.length+': '+STOPS[cur-1].label+'. '+clearedCount()+' cleared, '+Object.keys(st.rel).length+' of '+TOTAL_RELICS+' documents, '+fmt(score())+' points.</p><p class="small">'+paceText()+'</p>'
+    +'<div class="read"><h3>Your walk</h3><p>Stop '+cur+' of '+STOPS.length+': '+STOPS[cur-1].label+'. '+clearedCount()+' cleared, '+gotPapers()+' of '+TOTAL_RELICS+' documents, '+fmt(score())+' points.</p><p class="small">'+paceText()+'</p>'
     +'<h3>Trail rules</h3><ul class="orders"><li><b>24 h</b><span>first contact with a new client</span></li><li><b>48 h</b><span>to answer any client email</span></li><li><b>Weekly</b><span>client status and a '+CASE+' comment</span></li><li><b>Clinic partner first</b><span>before any attorney review</span></li><li><b>All in '+CASE+'</b><span>time, emails, notes</span></li><li><b>Scope</b><span>only what the engagement letter says</span></li></ul>'
     +'<p class="small">From the clinic syllabus and clinic practice. '+F+'</p>'
     +'<p class="keys"><kbd>←</kbd> <kbd>→</kbd> travel &nbsp; <kbd>Enter</kbd> next step &nbsp; <kbd>M</kbd> map &nbsp; <kbd>Esc</kbd> menu</p></div></div></div>';
@@ -4145,6 +4287,7 @@ function showCard(){
   c.className='tcard'; void c.offsetWidth; c.className='tcard on'; FX.card(c);
 }
 function render(){
+  clearTimeout(landing); landing=0; stage.classList.remove('leaping'); pov.eeT=undefined;
   var n=cur, key=scr+'|'+n+'|'+tab+'|'+(scr==='guide'?0:guideAt), keep=key===lastKey, box=scrollBox(), top=keep&&box?box.scrollTop:0, sig=sigOf(document.activeElement);
   var J=$('stops'), E=$('enc'), S=$('sys'), P=$('play'), f;
   stage.setAttribute('data-scr',scr);
@@ -4168,16 +4311,25 @@ function render(){
   redLight(); aheadPlay();
   FX.after(key,lastKey); lastKey=key; kick();
 }
-function openScr(k){ if(k==='fin'&&scr!=='fin') count('trail-finished',{cleared:clearedCount()}); if(k!==scr) SND.play('page'); scr=k; armed=false; render(); }
-function closeScr(){ var was=scr; scr=''; armed=false; render(); var b=st.started?(was==='menu'?$('menuBtn'):$('quest').querySelector('.btn')):$('startBtn'); if(b) b.focus({preventScroll:true}); }
-function openTab(i){ SND.play('page'); tab=Math.min(3,Math.max(0,i)); scr='journal'; render(); }
+function openScr(k){ if(k==='trap'||k==='docs'||k==='play') toLine(k); if(k==='fin'&&scr!=='fin') count('trail-finished',{cleared:clearedCount()}); if(k!==scr) SND.play('page'); scr=k; armed=false; render(); }
+function closeScr(){ var was=scr; scr=''; armed=false; render(); var b=st.started&&!stage.classList.contains('prestart')?(was==='menu'?$('menuBtn'):$('quest').querySelector('.btn')):$('startBtn'); if(b) b.focus({preventScroll:true}); }
+function openTab(i){ toLine('journal'); SND.play('page'); tab=Math.min(3,Math.max(0,i)); scr='journal'; render(); }
 function answer(i){
   var n=cur, t=TRAPS[n], tr=st.trap[n]||(st.trap[n]={tried:[]}); if(!tr.tried) tr.tried=[];
   if(tr.ok||i<0||i>=t.o.length||tr.tried.indexOf(i)>=0) return;
   rlMine=false; rlLit='';
-  if(i===t.a){ tr.ok=1; toast(tr.miss?'Across +25':'Clean jump +50'); hop('jump'); SND.play('good'); pov.fade={n:n,t0:null,k:0}; }
+  if(i===t.a){ tr.ok=1; toast(tr.miss?'Across +25':'Clean jump +50'); hop('jump',overD(),overRun()); SND.play('good'); pov.fade={n:n,t0:null,k:0,wait:pov.hop&&pov.hop.air?pov.hop.t2:0}; }
   else { if(!tr.miss) count('puddle-missed',{stop:n}); tr.miss=1; tr.tried.push(i); if(!st.rev[n]&&window.FSRS) st.rev[n]=FSRS.missed(); toast('Splash! Try again',true); hop('stumble'); SND.play('splash'); }
-  save(); render(); showFb(); FX.answer(i,i===t.a);
+  save(); if(i===t.a&&pov.hop&&pov.hop.air){ landThen(i); return; }
+  render(); showFb(); FX.answer(i,i===t.a);
+}
+/* the right answer turns green at once, and the reply follows when she has landed: a panel that grows in mid leap would cover the puddle, or her */
+var landing=0;
+function landThen(i){
+  stage.classList.add('leaping');
+  var n=cur, b=$('enc').querySelectorAll('.choices button'), k; for(k=0;k<b.length;k++){ if(+b[k].dataset.trap===i) b[k].classList.add('right'); b[k].setAttribute('aria-disabled','true'); }
+  var late=0, reply=function(){ if(scr==='trap'&&cur===n&&pov.hop&&pov.hop.air&&pov.hop.ms<pov.hop.t2&&late++<15){ landing=setTimeout(reply,60); return; } landing=0; if(scr!=='trap'||cur!==n) return; render(); showFb(); FX.answer(i,true); }; /* a slow computer may still have her in the air */
+  clearTimeout(landing); landing=setTimeout(reply,Math.min(1900,pov.hop.t2+80));
 }
 /* ---------- what happens next, the mistake in the email, the challenges, the second chance, and the report at the end ----------
    The words live in content/: the lines under each puddle answer, and "slip", "sort", "check" and "talk" in the stop files. */
@@ -4253,9 +4405,9 @@ function sendHTML(s){
 function slipPick(k){
   var n=cur, r=st.slip[n]||(st.slip[n]={tried:[]}), at=slipAt(n); if(r.ok||!r.tried||r.tried.indexOf(k)>=0) return;
   if(k===at){ r.ok=1; toast(r.tried.length?'Found it +5':'Good catch +15'); SND.play('good'); } else { r.tried.push(k); toast('That line is fine',true); SND.play('tick'); }
-  save(); render(); if(r.ok) toTop();
+  save(); render(); if(r.ok) toTop(); hear($('stops').querySelector(r.ok?'.slipok':'.hunt-no'));
 }
-function slipShow(){ var n=cur, r=st.slip[n]||(st.slip[n]={tried:[]}); r.ok=1; r.shown=1; save(); render(); toTop(); }
+function slipShow(){ var n=cur, r=st.slip[n]||(st.slip[n]={tried:[]}); r.ok=1; r.shown=1; save(); render(); toTop(); hear($('stops').querySelector('.slipok')); }
 function toTop(){ var b=scrollBox(); if(b) b.scrollTop=0; }
 
 /* --- the challenges: sort the papers, cross-check the packet, or talk it through with the client --- */
@@ -4279,7 +4431,7 @@ var BINFACE={'The client':'Member A','You':'','The bank':'','Tax advisor':''}, B
 function sortHTML(n,c){
   var p=st.play[n]||{}, r=p.r||[], at=r.length, all=c.items.length, done=at>=all, last=at?c.items[at-1]:null, h, two=c.bins.length===2, creek=two&&/creek/i.test(c.title);
   var right=r.filter(function(x){ return x===1; }).length;
-  h='<p class="p-intro">'+(done?'<b>'+right+' of '+all+' right the first time.</b> '+(right===all?'Not one paper out of place.':'The ones to look at again are marked.'):c.intro)+'</p>';
+  h='<p class="p-intro">'+(done?'<b>'+right+' of '+all+' right the first time.</b> '+(right===all?'Not one out of place.':'The ones to look at again are marked.'):c.intro)+'</p>';
   if(!done) h+='<div class="s-card"><small>'+(at+1)+' of '+all+'</small><b>'+c.items[at].text+'</b></div>';
   h+='<div class="s-bins n'+c.bins.length+(creek?' creek':'')+'" role="group" aria-label="Where it goes">'+c.bins.map(function(b,i){
     var got=c.items.map(function(it,k){ return k<at&&it.bin===b?'<li class="'+(r[k]===1?'':'off')+'">'+IC(r[k]===1?'check':'reset')+'<span>'+it.text+'</span></li>':''; }).join('');
@@ -4306,6 +4458,7 @@ function checkPick(k){
   var n=cur, c=STOPS[n-1].check, p; if(!c) return; p=st.play[n]||(st.play[n]={}); if(!p.found){ p.found=[]; p.no=[]; } if(p.found.indexOf(k)>=0||p.no.indexOf(k)>=0) return; delete p.skip;
   if(wrongs(c).indexOf(k)>=0){ p.found.push(k); p.last='yes'; toast('Found one +5'); SND.play('good'); } else { p.no.push(k); p.last='no'; toast('That one matches',true); SND.play('tick'); }
   save(); render(); playEnd(n); if(playDone(n)) toTop();
+  hear(playDone(n)?$('play').querySelector('.p-intro'):(p.last==='no'?$('play').querySelector('.hunt-no'):($('play').querySelector('[data-ck="'+k+'"]')||{}).nextElementSibling));
 }
 
 /* --- a conversation: the client says something, the clinician picks what to say back, and tries again until it is right. Only a first try counts --- */
@@ -4347,7 +4500,7 @@ function backHTML(n){
 function backAnswer(i){
   var n=cur, k=backHere(n)||backDue(n), t=TRAPS[k], b; if(!t||i<0||i>=t.o.length) return;
   if(!st.back[k]||st.back[k].at!==n) st.back[k]={at:n,tried:[]}; b=st.back[k]; if(b.done||b.tried.indexOf(i)>=0) return;
-  if(i===t.a){ b.done=1; b.ok=b.tried.length?0:1; toast(b.ok?'Clean jump +15':'Across'); hop('jump'); SND.play('good'); if(b.ok&&window.FSRS&&st.rev[k]) st.rev[k]=FSRS.review(st.rev[k],true); }
+  if(i===t.a){ b.done=1; b.ok=b.tried.length?0:1; toast(b.ok?'Clean jump +15':'Across'); hop('jump',P(cur)+OVER+130-pov.pos); SND.play('good'); if(b.ok&&window.FSRS&&st.rev[k]) st.rev[k]=FSRS.review(st.rev[k],true); }
   else { b.tried.push(i); toast('Splash! Try again',true); hop('stumble'); SND.play('splash'); }
   save(); render(); showFb();
 }
@@ -4373,7 +4526,7 @@ function echoOf(n){ var i, s, l, tr, b, x, m; for(i=0;i<STOPS.length;i++){ s=STO
 function restHTML(n){
   var w=walkOf(n), W=WALKS[w], N=WALKS[w+1], na;
   if(!st.rest[n]){ st.rest[n]=1; save(); } na=nextAct(n);
-  return fill('<header class="e-head">'+IC('flag')+'<div><small>Rest stop · walk '+(w+1)+' of '+WALKS.length+' done</small><p>'+W.done+'</p></div></header><div class="e-body"><h3 class="rc-h">What to carry with you</h3><ul class="rc">'
+  return fill('<header class="e-head">'+IC('flag')+'<div><small>Rest stop · walk '+(w+1)+' of '+WALKS.length+' done</small><p>'+W.done+'</p></div></header><div class="e-body" tabindex="0" role="region" aria-label="What to carry with you"><h3 class="rc-h">What to carry with you</h3><ul class="rc">'
     +STOPS.slice(W.from-1,W.to).map(function(s){ var t=TRAPS[s.n], tr=st.trap[s.n]||{}, b=st.back[s.n], ok=tr.ok&&(!tr.miss||(b&&b.ok));
       return '<li class="'+(ok?'ok':(tr.ok?'miss':'none'))+'">'+IC(ok?'check':(tr.ok?'reset':'ask'))+'<span><b>'+s.label+'</b>'+(tr.ok?t.o[t.a]:'You walked past this one.')+'<em>'+(!tr.ok?'':(!tr.miss?'Right the first time':(b&&b.ok?'Right on the second chance':'Took more than one try')))+'</em></span></li>'; }).join('')+'</ul>'
     +'<p class="rc-t '+trustLv()+'">'+IC('heart')+'<span><b>Client trust: '+trustLv()+'.</b> '+(trustLv()==='shaky'?'Questions you missed come back later, and each one you get right wins some of it back.':'Member A will remember these calls further down the trail.')+'</span></p>'
@@ -4405,15 +4558,15 @@ function again(){
     if(playOf(n)){ if(!playDone(n)){ w.push('challenge not finished'); v+=2; } else if(playRight(n)<playSize(n)*.7){ w.push('challenge worth replaying'); v+=2; } }
     return {n:n,s:s,w:w,v:v}; }).filter(function(x){ return x.v>0; }).sort(function(a,b){ return b.v-a.v||a.n-b.n; });
 }
-function rank(){ var r=0, t=0; skills().forEach(function(x){ r+=x.p; t++; }); r/=t; return r>=.85?'Trail guide':(r>=.6?'Pathfinder':'Trail walker'); }
+function rank(){ var r=0, t=0; skills().forEach(function(x){ r+=x.p; t++; }); r/=t; return r>=.85?'Trailblazer':(r>=.6?'Pathfinder':'Trail walker'); }
 function skillRows(){ return '<ul class="sk">'+skills().map(function(x){ return '<li class="'+x.c+'"><b>'+x.name+'</b><em>'+x.lv+'</em><span class="sk-b" aria-hidden="true"><i style="width:'+Math.round(x.p*100)+'%"></i></span><small>'+x.r+' of '+x.t+' '+x.what+'</small></li>'; }).join('')+'</ul>'; }
 function finHTML(){
   var c=clearedCount(), open=STOPS.filter(function(x){return !isDone(x.n);}).map(function(x){return x.n;}), ag=again(), top=ag.slice(0,4);
   return '<div class="fin-art" role="img" aria-label="Wilma at the end of the trail with a rolled document in her mouth"></div><header class="e-head">'+IC('flag')+'<div><small>Trail\'s end · '+rank()+'</small><p>Matter closed. Acme, Corp. is a Delaware corporation, and the client knows the clinic is no longer watching its deadlines.</p></div></header>'
-    +'<div class="e-body finale"><b>'+fmt(score())+' points</b><p>'+Object.keys(st.rel).length+' of '+TOTAL_RELICS+' documents fetched and '+c+' of '+STOPS.length+' trail stops cleared.'+(open.length?' Still open: '+(open.length===1?'stop ':'stops ')+open.join(', ')+'.':'')+(walkOpen()?'':' Client trust: '+trustLv()+'.')+'</p>'
+    +'<div class="e-body finale"><b>'+fmt(score())+' points</b><p>'+gotPapers()+' of '+TOTAL_RELICS+' documents fetched and '+c+' of '+STOPS.length+' trail stops cleared.'+(open.length?' Still open: '+(open.length===1?'stop ':'stops ')+open.join(', ')+'.':'')+(walkOpen()?'':' Client trust: '+trustLv()+'.')+'</p>'
     +lastWords()
     +'<h3>What you showed</h3>'+skillRows()
-    +(top.length?'<h3>Worth another walk</h3><ul class="ag">'+top.map(function(x){ return '<li><button type="button" data-goto="'+x.n+'"><i>'+x.n+'</i><span><b>'+x.s.label+'</b>'+x.w[0].charAt(0).toUpperCase()+x.w.join(', ').slice(1)+'</span>'+IC('right')+'</button></li>'; }).join('')+'</ul>'+(ag.length>4?'<p class="small">'+(ag.length-4)+' more on the printed page.</p>':''):'<p class="allgood">'+IC('check')+' Nothing to redo. You cleared every stop cleanly.</p>')+'</div>'
+    +(top.length?'<h3>Worth another walk</h3><ul class="ag">'+top.map(function(x){ return '<li><button type="button" data-goto="'+x.n+'"><i>'+x.n+'</i><span><b>'+x.s.label+'</b>'+x.w[0].charAt(0).toUpperCase()+x.w.join(', ').slice(1)+'</span>'+IC('right')+'</button></li>'; }).join('')+'</ul>'+(ag.length>4?'<p class="small">'+(Math.min(ag.length,8)-4)+' more on the printed page.</p>':''):'<p class="allgood">'+IC('check')+' Nothing to redo. You cleared every stop cleanly.</p>')+'<p class="small">Found a mistake on the trail? <a href="https://github.com/enzoescalante/the-conversion-trail/issues/new/choose">Say so on GitHub</a>, without anything about a real client.</p></div>'
     +'<footer class="e-foot"><button class="btn sm" type="button" data-act="close">Stay here</button><span class="sp"></span><button class="btn sm" type="button" data-act="guide">Trail guide</button><button class="btn sm" type="button" data-act="about">Sources</button><button class="btn primary" type="button" data-act="print">'+IC('print')+'<span>Print my walk</span></button></footer>';
 }
 function bare(h){ var d=document.createElement('div'); d.innerHTML=fill(h); return plainOf(d); }
@@ -4422,7 +4575,7 @@ function fillPrint(){
   $('printout').innerHTML='<header><h1>The Conversion Trail</h1><p>'+rank()+' · '+fmt(score())+' points · '+clearedCount()+' of '+STOPS.length+' stops cleared · company with '+nMembers()+(walkOpen()?'':' · client trust: '+trustLv())+' · printed '+dShort(todayT())+'</p></header>'
     +'<h2>What I showed</h2>'+skillRows()
     +(ag.length?'<h2>Worth another walk</h2><ul class="pr-ag">'+ag.slice(0,8).map(function(x){ return '<li><b>'+x.n+'. '+x.s.label+':</b> '+x.w.join(', ')+'</li>'; }).join('')+'</ul>':'')
-    +'<h2>Fourteen traps to keep out of a real matter</h2><ol class="pr-t">'+STOPS.map(function(s){ return '<li><b>'+s.label+'.</b> '+bare(s.hazard)+'</li>'; }).join('')+'</ol>'
+    +'<h2>Fourteen traps to keep out of a real matter</h2><ol class="pr-t">'+STOPS.map(function(s){ return '<li><b>'+s.label.replace(/\.$/,'')+'.</b> '+bare(s.hazard)+'</li>'; }).join('')+'</ol>'
     +'<footer>A teaching example. Acme and its members are invented. Not legal advice. Check every step with your supervising attorney.</footer>';
 }
 function printWalk(){ fillPrint(); window.print(); }
@@ -4433,7 +4586,7 @@ var rvAt=0, rvTried=[], rvDone=false;
 function onP2(fn){ if(window.FSRS) fn(); else window.addEventListener('phase2-ready',fn,{once:true}); }
 function revDue(){ if(!window.FSRS) return []; return Object.keys(st.rev).map(Number).filter(function(n){ return TRAPS[n]&&FSRS.due(st.rev[n]); }).sort(function(a,b){ return a-b; }); }
 function revWhen(c){ var d=new Date(c.due), t=new Date(); t.setHours(0,0,0,0); var days=Math.round((new Date(d.getFullYear(),d.getMonth(),d.getDate())-t)/DAY);
-  return days<=0?'today':(days===1?'tomorrow':d.toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric'})); }
+  return days<=0?'later today':(days===1?'tomorrow':d.toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric'})); }
 function reviewHTML(){
   var intro='<p class="notice">A puddle question you miss on the trail comes back here the next day. Each time you answer it right on the first try, it waits longer before it comes back. A miss brings it back sooner. The list is saved in this browser with your walk.</p>';
   if(!window.FSRS) return '<div class="read">'+intro+'<p>Loading the review list.</p></div>';
@@ -4456,10 +4609,12 @@ function revAnswer(i){
   else { rvTried.push(i); SND.play('splash'); toast('Splash! Try again',true); }
   render();
 }
-function grab(k){ if(st.rel[k]) return; fetchGo([+k.split('-')[1]]); st.rel[k]=1; save(); toast('+10'); SND.play('paper'); hop('jump'); render(); FX.grab([+k.split('-')[1]]); }
-function grabAll(){ var n=cur, c=0, got=[]; fetchGo(STOPS[n-1].pack.map(function(p,j){ return j; })); STOPS[n-1].pack.forEach(function(p,j){ if(!st.rel[n+'-'+j]){ st.rel[n+'-'+j]=1; c++; got.push(j); } }); if(c){ save(); toast('+'+(c*10)); SND.play('paper'); hop('jump'); } render(); FX.grab(got); }
-function askPick(k,w){ if(st.ask[k]) return; var q=k.split('-'); st.ask[k]=w; save(); if(ASK[q[0]][q[1]][0]===w) { toast('Right. +5'); $('toast').className='toast'; /* read aloud only: the reply under the question says it too */ SND.play('treat'); } render(); FX.ask(k);
-  q=$('stops').querySelector('[data-ask="'+k+'"]'); if(q) q.closest('li').lastElementChild.scrollIntoView({block:'nearest'}); }
+function grab(k){ if(st.rel[k]) return; fetchGo([+k.split('-')[1]]); st.rel[k]=1; save(); toast('+10'); $('radioSr').textContent='Fetched. Plus 10.'; if(!pov.fetch) SND.play('paper'); hop('jump',overD(),overRun()); render(); FX.grab([+k.split('-')[1]]); }
+function grabAll(){ var n=cur, c=0, got=[]; fetchGo(STOPS[n-1].pack.map(function(p,j){ return j; })); STOPS[n-1].pack.forEach(function(p,j){ if(!st.rel[n+'-'+j]){ st.rel[n+'-'+j]=1; c++; got.push(j); } }); if(c){ save(); toast('+'+(c*10)); $('radioSr').textContent='Fetched. Plus '+c*10+'.'; if(!pov.fetch) SND.play('paper'); hop('jump',overD(),overRun()); } render(); FX.grab(got); }
+function askPick(k,w){ if(st.ask[k]) return; var q=k.split('-'); st.ask[k]=w; save(); if(ASK[q[0]][q[1]][0]===w) SND.play('treat'); render(); FX.ask(k);
+  q=$('stops').querySelector('[data-ask="'+k+'"]'); if(q){ q=q.closest('li'); hear(q.querySelector('.why')); q.lastElementChild.scrollIntoView({block:'nearest'}); } }
+/* after an answer the focus goes to the reply: a screen reader says it, right or wrong, and Tab goes on from there */
+function hear(e){ if(e){ e.tabIndex=-1; e.focus({preventScroll:true}); } }
 function go(n){
   n=Math.min(STOPS.length,Math.max(1,n)); var moved=n!==cur, from=cur; cur=n; scr=''; armed=false; tab=0;
   if(view==='map') setView('run',moved);
@@ -4471,15 +4626,16 @@ function go(n){
 /* the arrow walks on whatever is left, but says so: the map brings the clinician back */
 function ahead(){ var n=cur; if(n>=STOPS.length) return; go(n+1); if(!isDone(n)||relLeft(n)) toast('Stop '+n+' is still open'); }
 function begin(){
-  var v=$('startDate').value; st.start=pd(v)!==null?v:(st.start||iso(todayT())); var again=!!st.started; st.started=1; st.cur=cur; save(); count(again?'walk-continued':'walk-started');
-  stage.classList.remove('prestart'); scr=''; render(); fit(); showCard(); kick(); radioSay(cur); SND.unlock(); SND.play('hello'); barkNow(0); FX.begin();
+  var v=$('startDate').value; st.start=okDay(v)?v:(st.start||iso(todayT())); var again=!!st.started; st.started=1; st.cur=cur; sentTo=0; save(); count(again?'walk-continued':'walk-started');
+  if(hashStop()) try{ history.replaceState(null,'','#stop-'+cur); }catch(e){}
+  stage.classList.remove('prestart'); moreArt(); scr=''; render(); fit(); showCard(); kick(); radioSay(cur); SND.unlock(); SND.play('hello'); barkNow(0); FX.begin();
   var b=LAY==='tall'?$('radio'):$('quest').querySelector('.btn'); if(b) b.focus({preventScroll:true});
-  onP2(function(){ TOUR.maybe(); });
+  onP2(function(){ TOUR.maybe(); if(!again) return; var c=revDue().length; if(c) setTimeout(function(){ if(scr||view!=='run') return; toast(c+(c===1?' puddle question is':' puddle questions are')+' ready for review in the menu'); $('toast').classList.add('long'); },1800); });
 }
 function resetRun(){
   st=blank(); setMembers(MC); save(); doneSeen={}; $('startDate').value=iso(todayT()); toolState.vStart=toolState.vIssue=toolState.vAsOf=toolState.vShares=''; toolState.mem=UNITS[MC].slice(); toolState.uS=1000000; toolState.vWho='0'; toolState.vAuto=1;
-  radioOff();
-  cur=1; tab=0; scr=''; armed=false; dosAt=0; guideAt=1; pov.pos=0; pov.running=false; pov.got=-1; stage.classList.remove('moving','crossing'); setView('run',true); stage.classList.add('prestart');
+  radioOff(); sentTo=0;
+  cur=1; tab=0; scr=''; armed=false; dosAt=0; guideAt=1; pov.pos=0; pov.running=false; pov.hop=null; pov.camTo=null; pov.cg=null; pov.got=-1; stage.classList.remove('moving','crossing'); setView('run',true); stage.classList.add('prestart');
   startMode(); render(); draw(); try{ history.replaceState(null,'',location.pathname+location.search); }catch(e){} $('startBtn').focus();
 }
 /* Every visit opens on the start page. A walk saved in this browser shows Continue my walk; Start a new walk asks first: keep the walk, or erase it and start over. */
@@ -4492,13 +4648,15 @@ function startMode(){
   $('memStep').hidden=MC<4; $('memN').textContent=MC; $('memN').setAttribute('aria-label',nMembers());
   Array.prototype.forEach.call($('memStep').querySelectorAll('button'),function(e){ e.setAttribute('aria-disabled',String(+e.dataset.mstep<0?MC<=4:MC>=TOPM)); });
   $('startLbl').textContent=on?(newArmed?'Keep my walk':'Continue my walk at stop '+cur):'Start the walk';
-  stage.classList.toggle('returning',on); $('newBtn').hidden=!on; $('newBtn').classList.toggle('armed',newArmed);
-  $('newLbl').textContent=newArmed?'Erase it and start over':'Start a new walk';
+  stage.classList.toggle('returning',on); $('newBtn').hidden=!on&&!sentTo; $('newBtn').classList.toggle('armed',newArmed);
+  $('newBtn').querySelector('use').setAttribute('href',on?'#i-reset':'#i-play');
+  $('dayNote').textContent=on?'The day the intake form arrives. Every date on the trail follows from it.':'The day the intake form arrives. The whole trail follows these two answers.';
+  $('newLbl').textContent=!on?'Start at stop '+sentTo:(newArmed?'Erase it and start over':'Start a new walk');
 }
 function doAct(a){
   var na, b;
   if(a==='start'){ if(newArmed){ newArmed=false; startMode(); return; } begin(); return; }
-  if(a==='new'){ if(!newArmed){ newArmed=true; startMode(); $('startBtn').focus(); } else { newArmed=false; resetRun(); } return; }
+  if(a==='new'){ if(!st.started){ cur=sentTo||1; pov.pos=P(cur); begin(); return; } if(!newArmed){ newArmed=true; startMode(); $('startBtn').focus(); } else { newArmed=false; resetRun(); } return; }
   if(a==='close'){ closeScr(); return; }
   if(a==='radio'){ radioTap(); return; }
   if(a==='sound'){ SND.set(!SND.isOn()); syncSnd(); return; }
@@ -4546,10 +4704,26 @@ stage.addEventListener('click',function(e){
 });
 stage.addEventListener('change',function(e){
   var t=e.target, d=t.dataset||{};
-  if(d.log){ setAct(+d.log,t.value); render(); }
-  else if(t.name==='mc')pickMembers(t.value==='more'?4:+t.value);
-  else if(d.start){ if(pd(t.value)!==null){ st.start=t.value; save(); $('startDate').value=t.value; render(); } }
+  if(t.name==='mc') pickMembers(t.value==='more'?4:+t.value);
+  else if(d.log||d.start){ if(t.value?!okDay(t.value):!d.log) return;
+    if(d.log) setAct(+d.log,t.value); else { st.start=t.value; save(); $('startDate').value=t.value; }
+    redrawAround(t); }
 });
+/* A date box can report a date after every key, so a year being typed passes through 0002, 0020 and 0202 first. Nothing before 2000 counts,
+   and the board is redrawn around the box, never through it, so the typing goes on where it was. A year left half typed goes back to the saved date. */
+function okDay(v){ var t=pd(v); return t!==null&&t>=Date.UTC(2000,0,1); }
+function dayBox(t){ var d=t.dataset; return d.log?'[data-log="'+d.log+'"]':'[data-start]'; }
+function redrawAround(t){
+  var root=t.closest('#stops,#sys'), d=document.createElement('div'), m;
+  if(root){ d.innerHTML=linkify(root.id==='stops'?journalHTML(cur):sysHTML()); m=d.querySelector(dayBox(t)); }
+  if(!m){ render(); return; }
+  (function graft(a,b){ var i=0, j=0; if(a===t) return; while(!a.childNodes[i].contains(t)) i++; while(!b.childNodes[j].contains(m)) j++; var x=a.childNodes[i], y=b.childNodes[j];
+    while(a.firstChild!==x) a.removeChild(a.firstChild); while(a.lastChild!==x) a.removeChild(a.lastChild);
+    while(b.firstChild!==y) a.insertBefore(b.firstChild,x); while(y.nextSibling) a.appendChild(y.nextSibling);
+    if(x!==t) x.className=y.className; graft(x,y); })(root,d);
+  $('quest').innerHTML=questHTML(cur); paintMap(); if(radioMode!=='say') radioStatus(); kick();
+}
+stage.addEventListener('focusout',function(e){ var t=e.target, d=t.dataset||{}; if((d.log||d.start)&&t.value&&!okDay(t.value)) t.value=(d.log?st.act[d.log]:st.start)||''; });
 document.addEventListener('keydown',function(e){
   var t=e.target&&e.target.tagName, i, b;
   if(modalOpen()) return;
@@ -4567,10 +4741,13 @@ document.addEventListener('keydown',function(e){
   if(e.key==='ArrowRight') ahead();
   else if(e.key==='ArrowLeft') go(cur-1);
   else if(e.key==='m'||e.key==='M') setView(view==='map'?'run':'map');
-  else if(e.key==='Enter'&&t!=='BUTTON'&&t!=='A'&&view==='run'&&!pov.running) doAct('next');
+  else if(e.key==='Enter'&&!e.defaultPrevented&&t!=='BUTTON'&&t!=='A'&&view==='run'&&!pov.running) doAct('next');
 });
-function fromHash(){ var m=/^#stop-(\d+)$/.exec(location.hash||''); if(m){ cur=Math.min(STOPS.length,Math.max(1,+m[1])); return true; } return false; }
-window.addEventListener('hashchange',function(){ var m=/^#stop-(\d+)$/.exec(location.hash||''); if(m&&+m[1]!==cur) go(+m[1]); });
+/* an address can name a stop (#stop-9). On a walk already begun it goes there. Someone new starts at stop 1 all the same, with a second button for the stop they were sent */
+var sentTo=0;
+function hashStop(){ var m=/^#stop-(\d+)$/.exec(location.hash||''); return m?Math.min(STOPS.length,Math.max(1,+m[1])):0; }
+function fromHash(){ var n=hashStop(); if(!n) return false; if(!st.started){ sentTo=n>1?n:0; return true; } cur=n; return true; }
+window.addEventListener('hashchange',function(){ var n=hashStop(); if(!n) return; if(!st.started){ sentTo=n>1?n:0; startMode(); } else if(n!==cur){ go(n); if(stage.classList.contains('prestart')) startMode(); } });
 /* ---------- status box, small map and field radio ---------- */
 /* Pace is the health of the matter against the trail clock: five bars when on pace, one lost for each week past a planned window. */
 function lateBy(late){ var d=Math.round((todayT()-plan(late)[1])/DAY); return {d:d,s:d+(d===1?' day':' days')}; }
@@ -4622,10 +4799,10 @@ function fitHud(W,H,u){
 /* field radio: one message on the way to each stop, then a status report from the trail clock.
    The puddle question comes right after it, so a message never gives the answer away. */
 var RADIO={
- 1:['Clinic','CL','New intake: Acme, LLC, a PA LLC with three members, wants to become a DE Corporation. The conflict check is still open.'],
+ 1:['Clinic','CL','New intake: Acme, LLC, a Pennsylvania LLC with three members, wants to become a Delaware corporation. The conflict check is still open.'],
  2:['Clinic','CL','The conflict check is clear. Hold the intro meeting, get the scope approved, and get the engagement letter signed.'],
  3:['Member A','A','All three of us signed the engagement letter. What do you need from us first?'],
- 4:['Supervising attorney','SA','Four things have to be settled before the charter can be finalized. Two are the client\'s job, so ask early and say exactly what you need back.'],
+ 4:['Supervising attorney','SA','A few things have to be settled before the charter can be finalized. Some are the client\'s job, so ask early and say exactly what you need back.'],
  5:['Member A','A','We engaged a Delaware registered agent under the Acme, Corp. name. I sent you its exact legal name and street address.'],
  6:['Member A','A','The conversion table, the directors and the officers are confirmed. What comes next?'],
  7:['Your clinic partner','P','The whole draft set is done. That is a lot of pages, so let us make sure they all agree.'],
@@ -4637,7 +4814,7 @@ var RADIO={
  13:['Trail log','','The outside world has the new name. Next come the newspaper notices and the yearly deadlines, which are the company\'s job.'],
  14:['Supervising attorney','SA','The filings are confirmed and the documents are delivered. Time to end this matter the right way.']
 };
-var NEED={2:'every member signs the engagement letter',3:'the client returns the questionnaire and documents',4:'the client engages the Delaware registered agent',5:'the client confirms the conversion table, directors and officers',6:'the client confirms authorized shares and the incorporator',7:'the supervising attorney approves the packet',8:'every member signs bucket 1',9:'the client files in Delaware',10:'the client files in Pennsylvania',11:'the effective date arrives',12:'the client has the new EIN and has updated the bank',13:'the client places both newspaper notices',14:'you send the close-out email'};
+var NEED={2:'every member signs the engagement letter',3:'the client returns the questionnaire and documents',4:'the client engages the Delaware registered agent',5:'the client confirms the conversion table, directors and officers',6:'the client confirms authorized shares and the incorporator',7:'the supervising attorney approves the packet',8:'every member signs bucket 1',9:'the client files in Delaware',10:'the client files in Pennsylvania',11:'the effective date arrives',12:'the client has the right EIN and has updated the bank',13:'the client places both newspaper notices',14:'you send the close-out email'};
 function statusLine(n){
   var a=doneT(n), p=plan(n), late=lateStop(), day=Math.round((todayT()-startT())/DAY), s;
   if(doneT(14)!==null) return (n===14?'Logged '+dShort(doneT(14))+'. ':'')+'The matter is closed. The yearly deadlines are the company\'s job from here.';
@@ -4713,7 +4890,7 @@ function units(){
   var rows=u.map(function(x,i){ return '<tr><td>'+memName(i)+'</td><td class="num-r">'+fmt(x)+'</td><td class="num-r">'+(100*x/total).toFixed(2)+'%</td><td class="num-r">'+fmt(out[i])+'</td></tr>'; }).join('');
   rows+='<tr class="total"><td>Total</td><td class="num-r">'+fmt(total)+'</td><td class="num-r">100.00%</td><td class="num-r">'+fmt(s)+'</td></tr>';
   $('unitBody').innerHTML=rows; unitChart(u,out,total,s);
-  $('unitNote').textContent= exact ? 'The allocation resolves to whole shares, so the plan can say no fractional shares are issued.' : 'These units do not divide evenly. This table gives leftover shares to the largest fractions. Agree the rounding with every member and write the final whole numbers into the plan.';
+  $('unitNote').textContent= exact ? 'The allocation resolves to whole shares, so the plan can say no fractional shares are issued.' : 'These units do not divide evenly. This table gives leftover shares to the largest fractions. Agree on the rounding with every member and write the final whole numbers into the plan.';
 }
 function dates(){
   if(!$('effOut')) return;
@@ -4735,14 +4912,15 @@ function fees(){
   if(pa) rows.push(['Expedited service','PA',pa]);
   var total=0, html=rows.map(function(r){ total+=r[2]; return '<tr><td>'+r[0]+'</td><td>'+r[1]+'</td><td class="num-r">'+money(r[2])+'</td></tr>'; }).join('');
   html+='<tr class="total"><td>State filing fees to close</td><td></td><td class="num-r">'+money(total)+'</td></tr>';
-  html+='<tr><td>Later, each year: Delaware franchise tax minimum (assumed par value method) plus $50 report</td><td>DE</td><td class="num-r">'+money(450)+'</td></tr>';
+  html+='<tr><td>Later, each year: Delaware franchise tax minimum (assumed par value capital method) plus $50 report</td><td>DE</td><td class="num-r">'+money(450)+'</td></tr>';
   html+='<tr><td>Later, each year: Pennsylvania annual report</td><td>PA</td><td class="num-r">'+money(7)+'</td></tr>';
   $('feeBody').innerHTML=html; feeChart(rows,total);
 }
 function initTools(){
   chSweep(); memFields(); units();
-  toolState.eff=iso(effT()); var ef=$('eff'); if(ef){ ef.value=toolState.eff; ef.addEventListener('input',function(){ if(pd(ef.value)!==null){ toolState.eff=ef.value; st.act[11]=ef.value; save(); dates(); } }); } dates();
-  if($('vOut')){ if(!toolState.vIssue) toolState.vIssue=iso(effT()); if(!toolState.vStart) toolState.vStart=iso(effT()); if(!toolState.vAsOf) toolState.vAsOf=iso(addMonths(pd(toolState.vStart),18)); if(+toolState.vWho>=toolState.mem.length) toolState.vWho='0'; if(!toolState.vShares||toolState.vAuto) toolState.vShares=alloc()[+toolState.vWho];
+  toolState.eff=iso(effT()); var ef=$('eff'); if(ef){ ef.value=toolState.eff; ef.addEventListener('input',function(){ if(okDay(ef.value)){ toolState.eff=ef.value; st.act[11]=ef.value; save(); dates(); } }); } dates();
+  if($('vOut')){ var e1=iso(effT()), ef0=toolState.vEff; toolState.vEff=e1; /* these follow the effective date until someone types their own */
+    if(!toolState.vIssue||toolState.vIssue===ef0) toolState.vIssue=e1; if(!toolState.vStart||toolState.vStart===ef0) toolState.vStart=e1; if(!toolState.vAsOf||toolState.vAsOf===toolState.vAs0) toolState.vAsOf=toolState.vAs0=iso(addMonths(pd(toolState.vStart),18)); if(+toolState.vWho>=toolState.mem.length) toolState.vWho='0'; if(!toolState.vShares||toolState.vAuto) toolState.vShares=alloc()[+toolState.vWho];
     ['vIssue','vStart','vMonths','vCliff','vFreq','vAsOf'].forEach(function(id){ bind(id,vest); }); bind('vShares',function(){ toolState.vAuto=0; vest(); });
     var vw=$('vWho'); vw.value=toolState.vWho; vw.addEventListener('change',function(){ toolState.vWho=vw.value; toolState.vAuto=1; toolState.vShares=alloc()[+vw.value]; $('vShares').value=toolState.vShares; vest(); }); vest(); }
   if($('sOut')){ ['sCommon','sPref','sRes','sPar'].forEach(function(id){ bind(id,stockMap); }); stockMap(); }
@@ -4752,10 +4930,10 @@ function initTools(){
 setMembers(st.mc); doneSeen={};
 STOPS.forEach(function(s){ if(isDone(s.n)) doneSeen[s.n]=1; });
 $('startDate').value=st.start||iso(todayT());
-if(!fromHash()&&st.started){ if(st.cur) cur=Math.min(STOPS.length,Math.max(1,+st.cur||1)); else { cur=1; while(cur<STOPS.length&&isDone(cur)) cur++; } }
+if(!fromHash()&&st.started){ if(st.cur) cur=Math.min(STOPS.length,Math.max(1,Math.floor(+st.cur)||1)); else { cur=1; while(cur<STOPS.length&&isDone(cur)) cur++; } }
 startMode();
 pov.pos=P(cur); fit(); render(); FX.intro();
-onP2(function(){ var c=revDue().length; if(scr==='menu'||scr==='review') render(); if(c&&st.started&&!scr) setTimeout(function(){ if(stage.classList.contains('prestart')) return; toast(c+(c===1?' puddle question is':' puddle questions are')+' ready for review in the menu'); },1800); });
+onP2(function(){ var c=revDue().length; if(scr==='review'||(c&&scr==='menu')) render(); });
 })();
 /* The host shows its own small label in the bottom corner of the window, on top of the page ("Powered by Netlify").
    Find it and tell the page how much room it needs (--keep), so the trail ends just above it and it never covers a button.

@@ -1,10 +1,10 @@
 name: Quality checks
-# Phase 4: walks the whole trail on a phone, a tablet and a desktop, with an accessibility check
+# Walks the whole trail on a phone, a tablet and a desktop, with an accessibility check
 # on every screen. The report is saved with each run.
 #
 # When it runs: before every publish (the nightly publish calls it and publishes only if it passes),
 # and whenever someone presses "Run workflow" on this page. It no longer runs on each save to the
-# repo, because one walk uses about 36 of GitHub's free monthly minutes for private repos.
+# repo, because one walk on three screen sizes takes close to an hour of machine time.
 # Nothing reaches clinicians unwalked.
 on:
   workflow_dispatch:
@@ -19,6 +19,10 @@ on:
         type: boolean
         default: false
 
+# it only reads the repository
+permissions:
+  contents: read
+
 jobs:
   walk:
     # each screen size walks on its own machine at the same time
@@ -31,8 +35,11 @@ jobs:
     # room for the slowest machines; the walk itself stops after 45 minutes (playwright.config.js)
     timeout-minutes: 60
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      # the three tools below are pinned to one exact version each, so nobody can change them under us
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
         with:
           node-version: 22
           cache: npm
@@ -47,7 +54,7 @@ jobs:
       - run: npm run check
       - run: npx playwright install --with-deps chromium
       - run: npx playwright test --project=${{ matrix.size }}
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
         if: always()
         with:
           name: quality-report-${{ matrix.size }}

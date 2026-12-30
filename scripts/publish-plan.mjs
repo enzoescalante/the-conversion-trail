@@ -1,4 +1,4 @@
-// Decides whether tonight's publish should ask Netlify to build the trail (Phase 5).
+// Decides whether tonight's publish should ask Netlify to build the trail.
 // It publishes only when the Netlify build hook is set, something clinicians would see has changed
 // since the last publish, and this month's publishes are under the cap that keeps the free plan's
 // credits safe. Each publish costs about 15 of the 300 monthly credits; the rest pays for visitors'
@@ -14,7 +14,7 @@ const cap = Number(process.env.PUBLISH_CAP || 12);
 const force = process.env.FORCE === 'true';
 
 // The version Netlify built by itself when the repo was first imported.
-const FIRST_PUBLISH = '8c058883cb366539d5a7d7d5be680caf31e75808';
+const FIRST_PUBLISH = 'acaeec11eed12ebbbc968d87417fcc94e342feaa';
 
 // Files that never change what clinicians see; a change to only these does not need a publish.
 const BACKSTAGE = [/^\.github\//, /^tests\//, /^tools\//, /^scripts\/(publish-plan|check-stops)\.mjs$/, /\.md$/, /^playwright\.config\.js$/];

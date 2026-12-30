@@ -11,12 +11,12 @@
     "<strong>Clinic partner first.</strong> Your clinic partner reviews every substantive draft as another associate would: accuracy, internal consistency, fit with the client's goals. Not a rewrite, but they raise anything that looks wrong.",
     "<strong>Then the attorney.</strong> Send the whole packet with a cover email that lists each document, explains your drafting choices, and flags the points where you most want a second view.",
     "Be ready to explain your reasoning. Bring a recommendation, not \"what should we do?\"",
-    "Each kick-back becomes the next DRAFT V[n]. When approved, rename to COMPLETED ATTY APPROVED.",
+    "Each time a draft comes back with changes, save the next one as DRAFT V2, V3 and so on. When approved, rename to COMPLETED ATTY APPROVED.",
     "Update the weekly {{caseSystem}} comment: \"draft pending attorney review.\""
   ],
   "matter": [
     "Cross-check the packet against itself: names, share numbers, officer titles, effective date and registered agent must match in every document.",
-    "Confirm the Certificate of Conversion includes the statement that all provisions of the plan will be approved before it takes effect. The clinic's notes say Delaware's fill-in form leaves it out. {{badge:verified}} {{badge:clinic}}",
+    "Confirm the Certificate of Conversion includes the statement that all provisions of the plan will be approved before it takes effect. The state's fill-in form leaves out two things Acme needs: the statement that the plan will be approved, and the future effective date. Add both. {{badge:verified}} {{badge:clinic}}",
     "Recheck filing fees against the live schedules and tell the attorney the total."
   ],
   "commsLead": "The internal cover email matters as much as any client email. Model: list, explain, flag.",
@@ -25,7 +25,7 @@
     "cc": "Clinic partner",
     "subject": "Acme: Conversion Packet for Your Review and Approval",
     "body": [
-      "Attached: Plan of Conversion with exhibits, Certificate of Incorporation, Certificate of Conversion, Bylaws, Stockholders' Agreement, Organizational Consent, stock certificates, and the Pennsylvania field maps. My clinic partner has reviewed each.",
+      "Attached: Plan of Conversion with exhibits, Members' Consent, Certificate of Incorporation, Certificate of Conversion, Bylaws, Stockholders' Agreement, Organizational Board Consent, stock certificates, and the Pennsylvania field maps. My clinic partner has reviewed each.",
       "Summary: 1,000 units convert into 1,000,000 shares at 500,000 / 300,000 / 200,000. 10,000,000 authorized. Three directors, Member A in all officer roles. State filing fees come to about $631.",
       "How I handled open items: [exhibits, the § 265(c)(4) statement, exculpation, who signs certificates, EIN timing, franchise tax]. The point I would most value your view on: [one issue]."
     ]
@@ -45,7 +45,7 @@
     }
   ],
   "hazard": "Sending the attorney a draft your clinic partner has not read. The supervising attorney's role is final review, not catching what clinic partner review should have caught.",
-  "auth": "Clinic partner document review and question protocol: clinic syllabus. Status labels: matter file convention. {{badge:clinic}} · <span class=\"mono\">8 Del. C. § 265(c)(4)</span> {{badge:verified}}",
+  "auth": "Clinic partner document review and question protocol: clinic syllabus. Status labels: clinic convention. {{badge:clinic}} · <span class=\"mono\">8 Del. C. § 265(c)(4)</span> {{badge:verified}}",
   "ask": [
     {
       "who": "partner",

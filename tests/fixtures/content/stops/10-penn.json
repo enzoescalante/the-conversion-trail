@@ -10,7 +10,7 @@
   ],
   "clinic": [
     "Prepare field maps ahead of time: a worksheet showing exactly what to type for each form.",
-    "Call the Department of State beforehand if the online path is unclear. The clinic found the guided online filing that way, the day before filing.",
+    "Call the Department of State beforehand if the online path is unclear.",
     "After filing, send the bucket 2 email (next stop) and calendar the effective date."
   ],
   "matter": [
@@ -26,7 +26,7 @@
     "subject": "{{clinicShort}}: Acme, Filings Submitted in Delaware and Pennsylvania",
     "body": [
       "Today we filed the Certificate of Conversion and Certificate of Incorporation in Delaware and the Statement of Conversion and Foreign Registration Statement in Pennsylvania, each effective {EFF}. I will let you know when the states confirm.",
-      "Please do not sign anything in the name of Acme, Corp. before {EFF}, including the technology license. Acme is still an LLC until then."
+      "Apart from the foreign registration we filed today, please do not sign anything in the name of Acme, Corp. before {EFF}, including the technology license. Acme is still an LLC until then."
     ]
   },
   "pack": [
@@ -74,7 +74,7 @@
   "slip": {
     "line": "Acme is still an LLC until then.",
     "wrong": "Acme is already a corporation, so you can use the new name today.",
-    "why": "Acme is still an LLC until the effective date. Nothing is signed as Acme, Corp. before then."
+    "why": "Acme is still an LLC until the effective date. Apart from the foreign registration, nothing is signed as Acme, Corp. before then."
   },
   "sort": {
     "title": "Where does each paper go?",
@@ -98,7 +98,7 @@
       {
         "text": "Plan of Conversion",
         "bin": "Company records",
-        "why": "The plan is never filed. It is the company's proof of what the members approved."
+        "why": "Acme does not file the plan. It is the company's proof of what the members approved."
       },
       {
         "text": "Certificate of Incorporation",

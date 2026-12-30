@@ -1,4 +1,4 @@
-// Phase 5: the trail installs like an app and works offline, and an editor's invitation
+// The trail installs like an app and works offline, and an editor's invitation
 // email lands on the editor's sign-in page.
 import { test, expect } from '@playwright/test';
 
@@ -28,6 +28,11 @@ test('every visit opens on the start page; a saved walk continues or starts over
   await page.goto('./');
   await expect(page.locator('#startLbl')).toHaveText('Start the walk');
   await expect(page.locator('#newBtn')).toBeHidden();
+  // a link to one stop still starts someone new at the beginning, with a second button for that stop
+  await page.goto('./#stop-9');
+  await expect(page.locator('#startLbl')).toHaveText('Start the walk');
+  await expect(page.locator('#newLbl')).toHaveText('Start at stop 9');
+  await expect(page.locator('#newBtn')).toBeVisible();
   await page.evaluate(() => localStorage.setItem('acme-wilma-v1', JSON.stringify({ started: 1, cur: 3, seen: {}, trap: {}, rel: {}, ask: {}, act: {}, rev: {}, names: {} })));
   await page.goto('./#stop-3');
   await page.reload();
@@ -93,10 +98,13 @@ test("the host's corner label covers nothing on the trail", async ({ page }, inf
   await expect(page.locator('#next'), 'the walk arrow can be pressed').toBeVisible();
   await page.locator('#next').click({ trial: true });
 
-  // open the notice board the way a clinician would; on a phone the field radio talks first
-  const go = page.locator('#quest .btn.primary:visible').first();
-  for (let i = 0; i < 20 && (await g.getAttribute('data-scr')) !== 'journal'; i++) {
+  // open the notice board the way a clinician would; on a phone the field radio talks first.
+  // The puddle's question comes before the board: try its answers in turn, then press the gold button under the right one
+  const go = page.locator('#quest .btn.primary:visible, #enc .btn.primary:visible').first();
+  const answer = page.locator('#enc [data-trap]:not([disabled]):visible').first();
+  for (let i = 0; i < 30 && (await g.getAttribute('data-scr')) !== 'journal'; i++) {
     if (await go.count()) await go.click({ timeout: 3000 }).catch(() => {});
+    else if (await answer.count()) await answer.click({ timeout: 3000 }).catch(() => {});
     else await page.locator('#radio:visible').click({ timeout: 3000 }).catch(() => {});
     await page.waitForTimeout(300);
   }

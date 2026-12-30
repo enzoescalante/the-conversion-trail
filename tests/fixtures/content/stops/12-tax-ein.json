@@ -5,7 +5,7 @@
   "when": "April · weeks after closing",
   "lede": "The outside world learns the new name and form. The clinic does not give tax advice. Its job is to flag the questions, send the client to an accountant, and list who needs notice.",
   "client": [
-    "Applies for a new EIN and takes the filed certificates and the EIN letter to the bank and the payment processor.",
+    "Asks the accountant whether a new EIN is needed, then takes the filed certificates and the EIN letter to the bank and the payment processor.",
     "Sends the licensor the changes needed and starts its review early.",
     "Notifies customers, vendors, landlord, lender and insurer of the new name."
   ],
@@ -15,11 +15,11 @@
     "Keep the weekly update going until the file is closed."
   ],
   "matter": [
-    "<strong>EIN.</strong> The IRS says a partnership that incorporates needs a new EIN. {{badge:verified}} A multi-member LLC is normally taxed as a partnership. {{badge:inferred}} The clinic's matter got a new EIN. {{badge:clinic}}",
-    "<strong>Income tax.</strong> Usually structured as tax free under section 351, but liabilities, basis and the closing tax year can change that. Section 83(b) matters if a founder gets shares that still have to vest. For the accountant. {{badge:inferred}}",
+    "<strong>EIN.</strong> An EIN is the employer identification number, the company's federal tax ID. The IRS says a partnership that incorporates needs a new one, but an LLC that changes its tax election to a corporation does not. {{badge:verified}} A multi-member LLC is normally taxed as a partnership. {{badge:inferred}} Have the client ask the accountant whether a new EIN is needed.",
+    "<strong>Income tax.</strong> Usually structured as tax free under section 351, but liabilities, basis and who controls the company right afterward can change that. Section 83(b) matters if a founder gets shares that still have to vest. For the accountant. {{badge:inferred}}",
     "<strong>Bank.</strong> Accounts under the LLC do not carry over on their own. Some banks update in place, others open new accounts. {{badge:clinic}}",
-    "<strong>License.</strong> Amend to name Acme, Corp., describe shares instead of units, and correct the ownership table. {{badge:clinic}}",
-    "<strong>Contracts.</strong> Stay in force because it is the same entity. A short notice is enough unless a contract says more. {{badge:verified}}"
+    "<strong>License.</strong> Update the draft to name Acme, Corp., describe shares instead of units, and correct the ownership table. {{badge:clinic}}",
+    "<strong>Contracts.</strong> By statute the company is the same entity and its property is not transferred. {{badge:verified}} Contracts usually continue, but reread each one for consent, assignment or change of form terms before you say so. {{badge:inferred}}"
   ],
   "commsLead": "Answer the practical question the client actually asked, and tell them what to bring.",
   "comms": {
@@ -27,8 +27,8 @@
     "cc": "{{clinicCc}}",
     "subject": "Re: Bank accounts after the conversion",
     "body": [
-      "Good question. Because the corporation will have a new EIN, your bank and payment processor need the new entity name and EIN. The existing setup under the LLC will not carry over automatically.",
-      "I recommend calling the bank to ask about its process. Banks handle conversions differently. Have the certificate of conversion, the Certificate of Incorporation and the EIN confirmation letter ready."
+      "Good question. Your bank and payment processor need the new entity name, and the EIN your accountant confirms for the corporation. The existing setup under the LLC will not carry over automatically.",
+      "I recommend calling the bank to ask about its process. Banks handle conversions differently. Have the Certificate of Conversion, the Certificate of Incorporation and the EIN confirmation letter ready."
     ]
   },
   "pack": [
@@ -64,7 +64,7 @@
   "slip": {
     "line": "The existing setup under the LLC will not carry over automatically.",
     "wrong": "The bank will move the LLC's accounts over on its own.",
-    "why": "Accounts under the LLC do not carry over on their own. The bank needs the new name and the new EIN."
+    "why": "Accounts under the LLC do not carry over on their own. The bank needs the new name and the EIN the accountant confirms."
   },
   "sort": {
     "title": "Who answers it?",
@@ -83,7 +83,7 @@
       {
         "text": "\"Are our old contracts still good?\"",
         "bin": "You",
-        "why": "It is the same entity, so they stay in force. A short notice is enough unless a contract says more."
+        "why": "It is the same entity, so they usually continue. Reread each contract for a consent term before you say so."
       },
       {
         "text": "\"Can we keep our account numbers?\"",

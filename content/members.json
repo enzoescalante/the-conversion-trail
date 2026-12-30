@@ -60,10 +60,10 @@
     },
     {
       "stop": 1,
-      "three": "a PA LLC with three members",
-      "more": "a PA LLC with {{count}} members",
-      "two": "a PA LLC with two members",
-      "one": "a PA LLC with one member"
+      "three": "a Pennsylvania LLC with three members",
+      "more": "a Pennsylvania LLC with {{count}} members",
+      "two": "a Pennsylvania LLC with two members",
+      "one": "a Pennsylvania LLC with one member"
     },
     {
       "stop": 2,
@@ -94,7 +94,7 @@
     },
     {
       "stop": 2,
-      "three": "One member signs for all. The letter needs every member. A matter with a silent co-founder stalled here and again at signing.",
+      "three": "One member signs for all. The letter needs every member. A co-founder who goes silent can stall the matter here and again at signing.",
       "one": "Starting before the letter is signed. A single owner can say yes out loud, and that is still not a signed letter."
     },
     {
@@ -170,8 +170,8 @@
     },
     {
       "stop": 3,
-      "three": "<strong>Vote.</strong> Acme's operating agreement requires unanimous consent for a conversion. The statutory default is a majority of votes cast by members entitled to vote, unless the agreement says otherwise. {{badge:verified}}",
-      "one": "<strong>Approval.</strong> Member A is the only vote, so the conversion needs Member A's approval in writing. Read the operating agreement anyway, in case it asks for anything more. {{badge:inferred}}"
+      "three": "<strong>Vote.</strong> Acme's operating agreement requires unanimous consent for a conversion. The statutory default is a majority of votes cast by members entitled to vote, unless the agreement says otherwise. In an LLC run by managers, the managers approve too. {{badge:verified}}",
+      "one": "<strong>Approval.</strong> Member A is the only vote, so the conversion needs Member A's approval in writing. Read the operating agreement anyway, in case it asks for anything more. In an LLC run by managers, the managers approve too. {{badge:inferred}}"
     },
     {
       "stop": 3,
@@ -332,7 +332,7 @@
     },
     {
       "stop": 5,
-      "three": "Fractions. If units do not divide evenly into the share count, agree the rounding with every member and write final whole numbers into the plan.",
+      "three": "Fractions. If units do not divide evenly into the share count, agree on the rounding with every member and write final whole numbers into the plan.",
       "one": "Skipping the plan because there is only one owner. Pennsylvania requires it either way, and it is the record of what Member A approved."
     },
     {
@@ -352,7 +352,7 @@
     },
     {
       "stop": 5,
-      "three": "Agree the rounding with every member and write final whole numbers into the plan.",
+      "three": "Agree on the rounding with every member and write final whole numbers into the plan.",
       "one": "No. Write the plan and have Member A approve it in writing."
     },
     {
@@ -559,8 +559,13 @@
     },
     {
       "stop": 7,
-      "three": "Bylaws, Stockholders' Agreement, Organizational Consent, stock certificates, and",
-      "one": "Bylaws, Organizational Consent, the stock certificate, and"
+      "three": "Plan of Conversion with exhibits, Members' Consent,",
+      "one": "Plan of Conversion with exhibits, Written Consent of the Only Member,"
+    },
+    {
+      "stop": 7,
+      "three": "Bylaws, Stockholders' Agreement, Organizational Board Consent, stock certificates, and",
+      "one": "Bylaws, Organizational Board Consent, the stock certificate, and"
     },
     {
       "stop": 7,
@@ -669,10 +674,10 @@
     },
     {
       "stop": 8,
-      "three": "1. Plan of Conversion: all three of you sign on the signature page.",
-      "more": "1. Plan of Conversion: all {{count}} of you sign on the signature page.",
-      "two": "1. Plan of Conversion: both of you sign on the signature page.",
-      "one": "1. Plan of Conversion: sign on the signature page, as the only member."
+      "three": "1. Plan of Conversion, with the members' written consent: all three of you sign both signature pages.",
+      "more": "1. Plan of Conversion, with the members' written consent: all {{count}} of you sign both signature pages.",
+      "two": "1. Plan of Conversion, with the members' written consent: both of you sign both signature pages.",
+      "one": "1. Plan of Conversion, with the written consent of the only member: sign both signature pages."
     },
     {
       "stop": 8,
@@ -824,10 +829,10 @@
     },
     {
       "stop": 11,
-      "three": "Organizational Consent: all three of you sign as directors.",
-      "more": "Organizational Consent: Members A, B and C sign as directors.",
-      "two": "Organizational Consent: both of you sign as directors.",
-      "one": "Organizational Consent: sign it as the only director."
+      "three": "Organizational Board Consent: all three of you sign as directors.",
+      "more": "Organizational Board Consent: Members A, B and C sign as directors.",
+      "two": "Organizational Board Consent: both of you sign as directors.",
+      "one": "Organizational Board Consent: sign it as the only director."
     },
     {
       "stop": 11,
@@ -885,28 +890,18 @@
     },
     {
       "stop": 12,
-      "three": "Applies for a new EIN and takes the filed certificates",
+      "three": "Asks the accountant whether a new EIN is needed, then takes the filed certificates",
       "one": "Asks the accountant whether the company keeps its EIN or needs a new one, then takes the filed certificates"
     },
     {
       "stop": 12,
-      "three": "<strong>EIN.</strong> The IRS says a partnership that incorporates needs a new EIN. {{badge:verified}} A multi-member LLC is normally taxed as a partnership. {{badge:inferred}} The clinic's matter got a new EIN. {{badge:clinic}}",
-      "one": "<strong>EIN.</strong> With one owner the answer can change. A one-member LLC is normally ignored for income tax, as if the owner ran the business directly. {{badge:inferred}} When a company like that starts to count as separate, it keeps an EIN it already has, and gets one if it has none. <span class=\"mono\">Treas. Reg. § 301.6109-1(h)(2)</span> {{badge:verified}} That rule is about tax classification, and it doesn't mention a conversion under state law. Which one fits Acme is a question for the accountant. {{badge:inferred}}"
+      "three": "<strong>EIN.</strong> An EIN is the employer identification number, the company's federal tax ID. The IRS says a partnership that incorporates needs a new one, but an LLC that changes its tax election to a corporation does not. {{badge:verified}} A multi-member LLC is normally taxed as a partnership. {{badge:inferred}} Have the client ask the accountant whether a new EIN is needed.",
+      "one": "<strong>EIN.</strong> An EIN is the employer identification number, the company's federal tax ID. With one owner the answer can change. A one-member LLC is normally ignored for income tax, as if the owner ran the business directly. {{badge:inferred}} When a company like that starts to count as separate, it keeps an EIN it already has, and gets one if it has none. <span class=\"mono\">Treas. Reg. § 301.6109-1(h)(2)</span> {{badge:verified}} That rule is about tax classification, and it doesn't mention a conversion under state law. Which one fits Acme is a question for the accountant. {{badge:inferred}}"
     },
     {
       "stop": 12,
-      "three": "but liabilities, basis and the closing tax year can change that. Section 83(b) matters if a founder gets shares that still have to vest.",
+      "three": "but liabilities, basis and who controls the company right afterward can change that. Section 83(b) matters if a founder gets shares that still have to vest.",
       "one": "but liabilities and basis can change that. Section 83(b) matters if Member A gets shares that still have to vest."
-    },
-    {
-      "stop": 12,
-      "three": "Because the corporation will have a new EIN, your bank and payment processor need the new entity name and EIN.",
-      "one": "Your bank and payment processor need the new entity name, and the EIN your accountant confirms for the corporation."
-    },
-    {
-      "stop": 12,
-      "three": "The bank needs the new name and the new EIN.",
-      "one": "The bank needs the new name and the EIN the accountant confirms."
     },
     {
       "stop": 12,
@@ -922,11 +917,6 @@
       "stop": 12,
       "three": "It matters if a founder gets shares that still have to vest. The deadline is 30 days after the shares are transferred.",
       "one": "It matters if Member A gets shares that still have to vest. The deadline is 30 days after the shares are transferred."
-    },
-    {
-      "stop": 12,
-      "three": "the client has the new EIN and has updated the bank",
-      "one": "the client has the right EIN and has updated the bank"
     },
     {
       "stop": 14,

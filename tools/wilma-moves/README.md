@@ -13,6 +13,7 @@ Nothing here ships with the trail or runs when it is built. It is kept so a pose
 | `hero-harness.py` | Puts the same harness on her in the start page's painting: `hero3.webp` (in the history of this repository) in, `hero4.webp` out. |
 | `finale-harness.py` | The same for the ending's painting, where she faces us: `finale2.webp` (in the history of this repository) in, `finale3.webp` out. |
 | `pack.py` | Trims them onto three sheets, none over 4096 pixels, and writes `moves.json`, the list called `MV` in `index.html` |
+| `spring/` | The leap over the puddle: 34 pictures for `wilma13-leap.webp`, bent from two of her own pictures with a small skeleton (`skin.py`), posed in `keys.py` and timed in `leap.py`. In that folder, with `TRAIL` set to this repository, run `python leap.py 0 8`, then `8 16`, `16 24` and `24 40`, then `python pack.py`. The list it writes, `leapmv.json`, is `spring` in `MV` |
 | `hero.py` | The start page: her tail, the path behind it and a closed eyelid |
 
 RIFE runs on the processor through the `ncnn` package, with the model files of [rife-ncnn-vulkan](https://github.com/nihui/rife-ncnn-vulkan) (MIT): set `RIFE_MODEL` to its `models/rife-v4.6/flownet`. The rest needs `numpy`, `opencv-python-headless` and `Pillow`.

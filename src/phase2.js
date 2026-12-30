@@ -1,4 +1,4 @@
-/* Phase 2: guided learning.
+/* Guided learning.
    The trail page itself is plain script. This module loads after it and hands it three helpers on window:
    TOUR     a first-visit tour of the screen (Driver.js)
    FSRS     the spacing schedule for missed puddle questions (ts-fsrs)

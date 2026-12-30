@@ -239,7 +239,7 @@ export default function trailContent() {
       if (file.includes(`${path.sep}admin${path.sep}`) || file.includes('/admin/')) return html;
       const json = JSON.stringify(loadTrailContent(root)).replace(/</g, '\\u003c');
       const tags = [{ tag: 'script', children: `window.TRAIL_CONTENT=${json};`, injectTo: 'head' }];
-      // Usage counts (Phase 5): only on the published site, and only once an Umami website ID is set
+      // Usage counts: only on the published site, and only once an Umami website ID is set
       // in content/site.json ("Site settings" in /admin). Umami counts visits and the trail's events
       // (walk started, stop cleared, puddle missed, trail finished), with no names, answers or cookies.
       const id = readSite(root).umamiWebsiteId;

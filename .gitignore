@@ -3,3 +3,14 @@ dist/
 playwright-report/
 test-results/
 __pycache__/
+
+# Private settings, keys and local leftovers: never saved to the repository
+.env
+.env.*
+*.pem
+*.key
+.netlify/
+.npmrc
+*.log
+.DS_Store
+Thumbs.db

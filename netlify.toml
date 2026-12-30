@@ -1,4 +1,4 @@
-# The Conversion Trail on Netlify (Phase 5).
+# The Conversion Trail on Netlify.
 #
 # Netlify does not build the site on each commit. Each Publish from the /admin editor is a
 # commit, and a Netlify build costs about 15 of the free plan's 300 monthly credits, so the
@@ -22,8 +22,50 @@
   [headers.values]
     Cache-Control = "public, max-age=31536000, immutable"
 
-# Keep the editor out of search engines.
+# A browser keeps a picture for a day without asking again, so the offline helper can take its copy
+# from the browser instead of downloading it a second time. A changed picture gets a new file name.
+[[headers]]
+  for = "/img/*"
+  [headers.values]
+    Cache-Control = "public, max-age=86400"
+
+# ---------- security headers ----------
+# On every file. None of these can stop the trail from working.
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Permissions-Policy = "camera=(), geolocation=(), microphone=(), payment=(), usb=()"
+    Cross-Origin-Opener-Policy = "same-origin"
+
+# What the trail's page may load: only this site's own files. It is written for each address the page answers to,
+# because the offline helper saves it as /index.html, and a saved page keeps the headers it came with. So a change to
+# this policy alone reaches returning visitors only with the next change to index.html: change a line there too.
+# 'unsafe-inline' is here because the trail's code sits inside the page and because Netlify's corner
+# label does not show without it. script-src-attr 'none' still stops code hidden in a tag.
+# app.netlify.com is Netlify's own toolbar, which it puts on test copies only.
+# If usage counts (Umami) are ever turned on, its addresses must be added to script-src and connect-src.
+# Keep these policies off "/*": a second policy on /admin would block the editor.
+[[headers]]
+  for = "/"
+  [headers.values]
+    Content-Security-Policy = "default-src 'none'; script-src 'self' 'unsafe-inline'; script-src-attr 'none'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; worker-src 'self'; manifest-src 'self'; frame-src 'self' https://app.netlify.com; object-src 'none'; base-uri 'none'; form-action 'none'"
+
+[[headers]]
+  for = "/index.html"
+  [headers.values]
+    Content-Security-Policy = "default-src 'none'; script-src 'self' 'unsafe-inline'; script-src-attr 'none'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; worker-src 'self'; manifest-src 'self'; frame-src 'self' https://app.netlify.com; object-src 'none'; base-uri 'none'; form-action 'none'"
+
+[[headers]]
+  for = "/index"
+  [headers.values]
+    Content-Security-Policy = "default-src 'none'; script-src 'self' 'unsafe-inline'; script-src-attr 'none'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; worker-src 'self'; manifest-src 'self'; frame-src 'self' https://app.netlify.com; object-src 'none'; base-uri 'none'; form-action 'none'"
+
+# The editor: out of search engines, never inside another page, and only the two scripts it needs.
 [[headers]]
   for = "/admin/*"
   [headers.values]
     X-Robots-Tag = "noindex"
+    X-Frame-Options = "DENY"
+    Content-Security-Policy = "default-src 'none'; script-src 'self' https://identity.netlify.com https://unpkg.com/decap-cms@3.19.0/dist/; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self' blob: https://www.netlifystatus.com; frame-src 'self' blob:; manifest-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'"

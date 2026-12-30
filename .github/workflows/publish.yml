@@ -1,5 +1,5 @@
 name: Nightly publish
-# Phase 5: once a night, if anything changed (a Publish in the /admin editor or a code change),
+# Once a night, if anything changed (a Publish in the /admin editor or a code change),
 # walk all 14 stops on phone, tablet and desktop, and only if that passes, ask Netlify to build and
 # publish (through the build hook pasted into the NETLIFY_BUILD_HOOK secret; no Netlify key needed). Clinicians see changes the next morning. To publish right away, use
 # "Run workflow" on this page in GitHub.
@@ -26,13 +26,15 @@ concurrency:
 jobs:
   plan:
     runs-on: ubuntu-latest
+    timeout-minutes: 5
     outputs:
       go: ${{ steps.plan.outputs.go }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
         with:
           fetch-depth: 0
-      - uses: actions/setup-node@v4
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
         with:
           node-version: 22
       - id: plan
@@ -54,7 +56,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
       - name: Make sure main has not moved since the walk
         run: |
           now=$(git ls-remote origin refs/heads/main | cut -f1)

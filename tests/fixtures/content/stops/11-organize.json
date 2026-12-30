@@ -19,7 +19,7 @@
     "<strong>Board consent.</strong> Acknowledges the conversion, confirms the charter and bylaws, confirms the directors and officers named in the plan, approves certificated shares and the form of certificate, opens the stock ledger, covers banking and fiscal year. Section 265(l) already deems the plan's actions approved; the consent gives the minute book a clean start. {{badge:verified}} {{badge:clinic}}",
     "<strong>Bylaws.</strong> Took effect with the conversion because they were part of the approved plan. {{badge:verified}}",
     "<strong>Stock.</strong> Units converted at the effective time as the plan provides. Certificates C-1 to C-3 for 500,000, 300,000 and 200,000 shares, two officer signatures each, logged in the ledger. {{badge:verified}}",
-    "<strong>Licensor shares.</strong> Not issued now. They issue from the authorized pool when the license is signed. Recalculate if anything else is issued first. {{badge:clinic}}"
+    "<strong>Licensor shares.</strong> Not issued now. They issue from the authorized pool when the license is signed. {{badge:clinic}} Before they issue, the board approves the issuance and the attorney confirms which federal and state securities exemption covers it. Some exemptions need a filing within 15 days of the first sale. {{badge:inferred}} Recalculate if anything else is issued first. {{badge:clinic}}"
   ],
   "commsLead": "The second signature email. Say plainly that these are internal documents and that nothing here is filed.",
   "comms": {
@@ -28,7 +28,7 @@
     "subject": "[ACTION NEEDED] Acme, Corp.: Signature Documents and Next Steps",
     "body": [
       "Now that the filings are in and effective {EFF}, three more documents need your signatures. They are internal only and are dated {EFF} or later.",
-      "Stockholders' Agreement: Member A signs twice, once for the Company as President and once as a stockholder. Members B and C sign once. Leave the blank joinder page blank. Stock certificates: Member A signs each twice, as President and as Secretary. Organizational Consent: all three of you sign as directors.",
+      "Stockholders' Agreement: Member A signs twice, once for the Company as President and once as a stockholder. Members B and C sign once. Leave the blank joinder page blank. Stock certificates: Member A signs each twice, as President and as Secretary. Organizational Board Consent: all three of you sign as directors.",
       "Two reminders: Pennsylvania requires newspaper notices of the foreign registration, and the license should now be updated to name Acme, Corp. Details follow in my next email."
     ]
   },

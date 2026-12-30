@@ -3,7 +3,7 @@
   "label": "Sign",
   "title": "Set the effective date and sign bucket 1",
   "when": "Mar. 15 · signing day",
-  "lede": "Agree on an effective date with your client and treat it as the creek on the map. Everything that approves the conversion is dated before it. Everything the corporation does is dated on or after it. This is the hardest thing to explain to a client, so do not explain the process. Send buckets.",
+  "lede": "Agree on an effective date with your client and treat it as the creek on the map. Everything that approves the conversion is dated before it. Everything the corporation does is dated on or after it. This is the hardest thing to explain to a client, so do not explain the process. Send the papers in two buckets.",
   "client": [
     "Every member signs the unanimous written consent and the plan. Counterparts are fine.",
     "Member A alone signs the Certificate of Conversion (authorized person), the Certificate of Incorporation (incorporator) and the Pennsylvania foreign registration (president).",
@@ -27,7 +27,7 @@
     "subject": "[ACTION REQUIRED] {{clinicShort}}: Acme, LLC, Conversion Documents for Signature",
     "body": [
       "The conversion documents are final and ready to sign. I have attached four. Only the first needs all three signatures.",
-      "1. Plan of Conversion: all three of you sign on the signature page. The attachments are for your review and are not signed. 2. Certificate of Incorporation: Member A alone, as Incorporator. 3. Certificate of Conversion: Member A alone, as Authorized Person. 4. Foreign Registration Statement: Member A alone, as President.",
+      "1. Plan of Conversion, with the members' written consent: all three of you sign both signature pages. The attachments are for your review and are not signed. 2. Certificate of Incorporation: Member A alone, as Incorporator. 3. Certificate of Conversion: Member A alone, as Authorized Person. 4. Foreign Registration Statement: Member A alone, as President.",
       "One date on everything: the day you sign. The {EFF} dates already printed in the documents are the date the conversion takes effect. Please leave those as they are. Once everything is back, we will schedule the filing meeting."
     ]
   },

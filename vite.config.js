@@ -10,7 +10,7 @@ export default defineConfig({
   base: './',
   plugins: [
     trailContent(),
-    // Phase 5: the trail installs like an app on a phone, tablet or computer and keeps working offline.
+    // The trail installs like an app on a phone, tablet or computer and keeps working offline.
     // A new version is picked up by itself the next time the trail is opened online.
     VitePWA({
       registerType: 'autoUpdate',
@@ -36,18 +36,21 @@ export default defineConfig({
         // keeps showing the old one. With them, the next load shows the new version.
         skipWaiting: true,
         clientsClaim: true,
-        // Everything the walk needs, saved on the first visit. The sharper big-screen art, the sample
-        // document pictures and the Word templates are saved the first time they are used.
-        globPatterns: ['index.html', 'assets/**/*.{js,css}', 'js/**/*.js', 'fonts/**/*', 'img/*.webp', 'icons/icon-192.png'],
-        globIgnores: ['admin/**', 'img/dos-*.webp'],
+        // The page, its code and its fonts are saved on the first visit. Pictures are not listed here, because this
+        // list is always downloaded afresh and a visitor would pay for every picture twice: they are kept as they
+        // are used (runtimeCaching below), and the page hands over the ones it loaded before the helper was up
+        // (keepArt in index.html). The Word templates are saved the first time they are used.
+        globPatterns: ['index.html', 'assets/**/*.{js,css}', 'js/**/*.js', 'fonts/*.woff2', 'icons/icon-192.png'],
+        globIgnores: ['admin/**'],
         maximumFileSizeToCacheInBytes: 4 * 1024 * 1024,
         navigateFallback: 'index.html',
-        // The /admin editor always comes from the network, so editors see the latest version.
-        navigateFallbackDenylist: [/\/admin(\/|$)/],
+        // The saved page answers for the front page only. Every other address (the /admin editor, a mistyped one) goes to the network.
+        navigateFallbackAllowlist: [/^\/(index(\.html)?)?(\?.*)?$/],
         cleanupOutdatedCaches: true,
         runtimeCaching: [
           { urlPattern: /\/img\/2x\/.*\.webp$/, handler: 'CacheFirst', options: { cacheName: 'trail-art-2x', expiration: { maxEntries: 40 } } },
           { urlPattern: /\/img\/dos-\d+\.webp(\?.*)?$/, handler: 'CacheFirst', options: { cacheName: 'trail-doc-pictures', expiration: { maxEntries: 40 } } },
+          { urlPattern: /\/img\/.*\.webp$/, handler: 'StaleWhileRevalidate', options: { cacheName: 'trail-art', expiration: { maxEntries: 120 } } },
           { urlPattern: /\/templates\/.*$/, handler: 'StaleWhileRevalidate', options: { cacheName: 'trail-templates', expiration: { maxEntries: 40 } } },
         ],
       },

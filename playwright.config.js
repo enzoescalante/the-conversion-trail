@@ -1,4 +1,4 @@
-// Phase 4: quality checks. Playwright walks the whole trail on a phone, a tablet and a desktop,
+// Quality checks. Playwright walks the whole trail on a phone, a tablet and a desktop,
 // and axe-core checks accessibility on every screen it passes. Run with `npm run test:e2e`.
 import { defineConfig, devices } from '@playwright/test';
 

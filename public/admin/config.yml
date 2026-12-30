@@ -1,7 +1,7 @@
 # Settings for the Conversion Trail editor at /admin.
 # Online (on Netlify), editors sign in with an email and password through Netlify
 # Identity, and each Publish is saved to the GitHub repo through Git Gateway. No
-# GitHub account is needed. Changes go live with the nightly publish (see README).
+# GitHub account is needed. Changes go live with the nightly publish (see docs/publishing.md).
 # On your own computer, run "npm run edit" and edits are saved straight into the
 # content folder.
 backend:
@@ -26,7 +26,9 @@ collections:
     description: >-
       The 14 stops on the trail. Write {{clinicName}}, {{clinicShort}}, {{caseSystem}},
       {{approver}} or {{clinicCc}} to use the clinic settings, and {{badge:verified}},
-      {{badge:clinic}} or {{badge:inferred}} for the small source tags.
+      {{badge:clinic}} or {{badge:inferred}} for the small source tags. At stop 10, the title,
+      opening paragraph, clinic steps, legal work, documents and common mistake are set in the
+      page's code, so changes to them here do not show.
     folder: content/stops
     extension: json
     format: json
@@ -39,7 +41,7 @@ collections:
       - { name: n, label: Stop number, widget: hidden }
       - { name: label, label: Short name on the map, widget: string }
       - { name: title, label: Title, widget: string }
-      - { name: when, label: When, widget: string }
+      - { name: when, label: When, widget: string, hint: "For reference only. The trail works out its dates from the start date." }
       - { name: lede, label: Opening paragraph, widget: text }
       - name: client
         label: What the client does
@@ -266,8 +268,8 @@ collections:
           - { name: caseSystem, label: Case management system, widget: string, hint: "The name of the case software. Used wherever the trail says {{caseSystem}}." }
           - { name: approver, label: Who approves new clients, widget: string, hint: "For example Director." }
           - { name: clinicCc, label: Clinic copy line on emails, widget: string }
-          - { name: homeState, label: Home state, widget: string, hint: "Not used on the trail yet." }
-          - { name: targetState, label: State of the new corporation, widget: string, hint: "Not used on the trail yet." }
+          - { name: homeState, label: Home state, widget: string, hint: "Used in the Word copies. The trail's own text always says Pennsylvania and Delaware." }
+          - { name: targetState, label: State of the new corporation, widget: string, hint: "Used in the Word copies. The trail's own text always says Pennsylvania and Delaware." }
       - name: ending
         label: Last words at trail's end
         file: content/ending.json

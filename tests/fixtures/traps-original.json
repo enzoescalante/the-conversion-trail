@@ -28,7 +28,7 @@
   ]
  },
  "3": {
-  "q": "On the intro call the client asks how long this will take. You have not read the license yet. What do you say?",
+  "q": "On a call, the client asks how long this will take. You have not read the license yet. What do you say?",
   "o": [
    "Promise six weeks from today.",
    "Say the timing depends only on how fast the two states process filings.",
@@ -36,7 +36,7 @@
   ],
   "a": 2,
   "next": [
-   "Member A: You told us six weeks, so I gave the licensor a date. Now you say the license has to be dealt with first?",
+   "Member A: You told us six weeks, so I gave the licensor a date. Now you say the license changes the order of everything?",
    "Your clinic partner: The states are only part of it. The license's assignment and equity terms can decide the order of everything else.",
    "Member A: That makes sense. I will send you the draft license today."
   ]
@@ -59,7 +59,7 @@
   "q": "The units do not divide evenly into the share count. How do you handle it?",
   "o": [
    "Leave fractional shares in the plan and sort it out later.",
-   "Agree the rounding with every member and write final whole numbers into the plan.",
+   "Agree on the rounding with every member and write final whole numbers into the plan.",
    "Round quietly in the cap table."
   ],
   "a": 1,
@@ -177,7 +177,7 @@
   "a": 2,
   "next": [
    "Member A: I paid the big number. Now our accountant says the other method usually comes to far less.",
-   "Supervising attorney: The tax is due March 1. Paying late adds $200 plus 1.5% a month, so the client needs to hear about it now.",
+   "Supervising attorney: The tax is due March 1. Missing the report costs $200, and unpaid tax grows 1.5% a month, so the client needs to hear about it now.",
    "Member A: That number scared me. I will have our accountant run the other method before we pay."
   ]
  },

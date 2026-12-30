@@ -4,6 +4,7 @@ Run once with: python3 scripts/make-templates.py
 After that, the .docx files are the source. Open them in Word to change the wording.
 Tags in {curly braces} are filled in by the page when a clinician downloads a copy.
 """
+from datetime import datetime, timezone
 from pathlib import Path
 from docx import Document
 from docx.shared import Pt, RGBColor
@@ -13,8 +14,13 @@ OUT = Path(__file__).resolve().parent.parent / "public" / "templates"
 BAND = "Practice copy from the Conversion Trail. Not a form to file. Draft the real document from the clinic's approved template."
 
 
-def new_doc(title, sub=None):
+def new_doc(title, sub=None, name=None):
     d = Document()
+    who = d.core_properties
+    who.author = who.last_modified_by = "The Conversion Trail"
+    who.title = (name or title) + ", practice copy"
+    who.comments = ""
+    who.created = who.modified = datetime.now(timezone.utc)
     st = d.styles["Normal"]
     st.font.name = "Calibri"
     st.font.size = Pt(11)
@@ -88,7 +94,7 @@ def engage():
 
 
 def memc():
-    d = new_doc("{consentTitle}", "{company}")
+    d = new_doc("{consentTitle}", "{company}", name="Members' written consent")
     para(d, "The undersigned, being {undersigned} of {company}, a {homeState} limited liability company, {consents} to the following resolutions.")
     numbered(d, [
         ("Plan.", "The Plan of Conversion of {company} into {newCompany}, a {targetState} corporation, is approved."),

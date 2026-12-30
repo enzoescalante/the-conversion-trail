@@ -29,7 +29,7 @@
     "cc": "{{clinicCc}}",
     "subject": "{{clinicShort}}: Acme, LLC, A Note on Authorized Shares and Delaware Franchise Tax",
     "body": [
-      "With 10,000,000 authorized shares, Delaware's default calculation will show a very large franchise tax on the first notice. A second method, based on assets and issued shares, usually brings a small company to the $400 minimum. This is a known quirk. Please do not pay the default figure without checking the alternative with your accountant."
+      "With 10,000,000 authorized shares, Delaware's default calculation will show a very large franchise tax on the first notice. A second method, based on assets and issued shares, comes to $400 at the least, and the tax grows with the company's assets. With 10,000,000 authorized and 1,000,000 issued, Acme pays the minimum only while its total gross assets are $100,000 or less. This is a known quirk. Please do not pay the default figure without checking the alternative with your accountant."
     ]
   },
   "pack": [
@@ -54,7 +54,7 @@
       "status": "Draft V1"
     }
   ],
-  "hazard": "Exculpation written too broadly. Officer exculpation cannot cover claims by or in the right of the corporation. The matter's first draft needed the carve-out added. {{badge:clinic}}",
+  "hazard": "Exculpation written too broadly. Officer exculpation cannot cover claims by or in the right of the corporation. An early draft can miss the carve-out. {{badge:clinic}}",
   "auth": "<span class=\"mono\">8 Del. C. §§ 151(g), 158, 202</span> and franchise tax methods, <span class=\"mono\">17 CFR § 230.144</span> on resale {{badge:verified}} · <span class=\"mono\">8 Del. C. § 102(b)(7)</span> {{badge:inferred}}",
   "ask": [
     {
@@ -87,7 +87,7 @@
   "slip": {
     "line": "Please do not pay the default figure without checking the alternative with your accountant.",
     "wrong": "Please pay the default figure as soon as the notice arrives.",
-    "why": "The first notice shows the default method, which gives a very large number. The second method usually brings a small company to the $400 minimum."
+    "why": "The first notice shows the default method, which gives a very large number. The second method comes to $400 at the least, and the tax grows with the company's assets."
   },
   "talk": {
     "title": "Who can sell shares, and when?",

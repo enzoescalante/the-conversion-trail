@@ -10,7 +10,7 @@
   ],
   "clinic": [
     "The {{approver}} confirms the clinic can accept the client.",
-    "Run the duplicate contact check in {{caseSystem}} before assignment: search name, email and phone. Merge if it is a repeat client.",
+    "Run the duplicate contact check in {{caseSystem}}, the software your clinic uses to track its matters, before assignment: search name, email and phone. Merge if it is a repeat client.",
     "Send the conflict check request listing the business and each owner on their own line. Wait for clearance.",
     "Once assigned, contact the client within 24 hours.",
     "Open the matter in {{caseSystem}} and start logging time today."
@@ -25,7 +25,7 @@
     "cc": "{{clinicCc}}",
     "subject": "{{clinicName}}: Acme, LLC",
     "body": [
-      "My name is [Student]. I am a student with the clinic and I will be your point of contact. I would like to schedule a 30-minute introductory meeting by Zoom to discuss your plans and how the clinic can help. My availability next week is below.",
+      "My name is [Student]. I am a student with the clinic and I will be your point of contact. I would like to schedule a 30-minute introductory meeting by Zoom to discuss your plans and how the clinic can help. My availability next week: [three or four 30-minute times].",
       "If you cannot attend, please give at least three hours' notice by email. Missed meetings without notice can move a project back to the unassigned list."
     ]
   },

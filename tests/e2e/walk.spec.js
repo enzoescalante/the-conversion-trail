@@ -93,7 +93,7 @@ test('walk the whole trail with accessibility checks', async ({ page }, info) =>
   await check(page, 'start screen', found);
   // each screen size walks a company of another size. The phone gets ten members, where the lists are longest and the screen is narrowest
   const size = ['More', 'One', 'Three'][Math.max(0, info.config.projects.findIndex((p) => p.name === info.project.name)) % 3];
-  await page.locator('#memPick').getByText(size, { exact: true }).click();
+  await page.locator('#memPick').getByRole('radio', { name: size, exact: true }).check(); // the round button itself: it lies over its word
   await expect(page.locator('#memPick input:checked')).toHaveCount(1);
   if (size === 'More') { for (let i = 4; i < 10; i++) await page.locator('#memStep [data-mstep="1"]').click(); await expect(page.locator('#memN')).toHaveText('10'); }
   await page.locator('#startBtn').click();
@@ -118,6 +118,15 @@ test('walk the whole trail with accessibility checks', async ({ page }, info) =>
     // the same goes for a second chance and for a challenge
     const option = page.locator('#enc [data-trap]:not([disabled]):visible, #enc [data-back]:not([disabled]):visible, #play [data-bin]:visible, #play [data-ck]:not([disabled]):visible, #play [data-talk]:not([disabled]):visible').first();
     const go = page.locator(`${box} .btn.primary:visible`).first();
+    // once, close the last panel of a finished stop and stand there: the park has to go on, with the way on marked
+    if (s.scr === 'docs' && !seen.has('a finished stop') && /^Walk on/.test((await go.innerText()).trim())) {
+      seen.add('a finished stop');
+      await page.locator('#enc [data-act="close"]').click();
+      await expect(page.locator('#quest .btn.primary')).toHaveText(/^Walk on/);
+      await page.waitForTimeout(2500);
+      expect(errors, 'the park goes on at a finished stop').toEqual([]);
+      continue;
+    }
     if (['trap', 'back', 'play'].includes(s.scr)) {
       // after an answer the screen redraws; wait for either the next step or an answer still to try
       await expect(go.or(option).first(), `nothing to press on the ${s.scr} screen at stop ${s.stop}`).toBeVisible({ timeout: 15000 });

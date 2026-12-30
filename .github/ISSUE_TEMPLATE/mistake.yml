@@ -1,0 +1,32 @@
+name: Report a mistake
+description: A wrong rule, fee, date or word, or something that doesn't work
+title: "Mistake: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping. This page is public, so please **leave out anything about a real client**: no names, numbers, documents or screenshots from a real matter.
+  - type: input
+    id: where
+    attributes:
+      label: Where is it?
+      description: The stop number and the part of the screen, or the document.
+      placeholder: Stop 9, the Send tab
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What is wrong?
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: What should it say, and where does that come from?
+      description: For a point of law, a statute, a rule or a link to an official page helps most.
+  - type: input
+    id: device
+    attributes:
+      label: If something doesn't work, which device and browser?
+      placeholder: iPhone, Safari
