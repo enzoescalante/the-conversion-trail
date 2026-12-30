@@ -597,6 +597,7 @@ strong{color:var(--hi);font-weight:700}
 .game[data-lay=tall] .q-list .s{margin:0;min-height:1.25em;font-size:.95em}
 .game[data-lay=tall] .h-count{flex-direction:column;gap:calc(var(--u)*.5);padding:calc(var(--u)*1.2) calc(var(--u)*1.8)}
 .game[data-lay=tall] .h-count span{font-size:1em}
+.game[data-lay=tall].statrow .h-count{flex-direction:row;gap:calc(var(--u)*2);padding:calc(var(--u)*1.3) calc(var(--u)*2)} /* a tablet held upright: one row, so the counts stay clear of the sign and its stamp */
 
 .h-bar{position:absolute;left:var(--mx);right:var(--mx);bottom:var(--m);display:flex;gap:calc(var(--u)*1.2);align-items:flex-end;pointer-events:none}
 .h-bar>*{pointer-events:auto}
@@ -2557,8 +2558,11 @@ function tileGL(L,t,scroll,y,w,h,a,vflip){
     if(k&1){ s.scale.x=-s.scale.x; s.position.set(x+w,y); } else s.position.set(x,y);
     if(vflip){ s.scale.y=-s.scale.y; s.y=y+h; } }
 }
+/* The lettering of a sign and, once the stop is done, its paw stamp. The stamp reaches past the board, so the canvas has room on both sides (SIGNPAD) and signSpr sets it that much further left. */
+var SIGNPAD=20;
 function signTex(n){ var ok=isDone(n), id='sign'+n+(ok?'d':''), im=IM.sign, h=300, w=h*im.width/im.height;
-  return GL.bake(id,w,h,2,function(){ signText(n,w/2,0,w,h); if(ok) stamp(w/2+w*0.44,h*0.12,h*0.075); }); }
+  return GL.bake(id,w+SIGNPAD*2,h,2,function(){ var mid=SIGNPAD+w/2; signText(n,mid,0,w,h); if(ok) stamp(mid+w*0.44,h*0.12,h*0.075); }); }
+function signSpr(layer,n,left,top){ var sp=GL.spr(layer,signTex(n)); sp.position.set(left-SIGNPAD,top); sp.scale.set(0.5,0.5); return sp; }
 var WIND={shrub0:0.035,shrub1:0.035,grass:0.13,daisy:0.09,aster:0.09,leaves:0.04};
 /* small plants lean as a whole: over with the gust, and back and forth on their own beat */
 function lean(x,T,a){ var u=gust(x,T); return -a*(u*0.75+(0.35+0.65*u)*0.55*Math.sin(T*(1.9+((x*0.37)%1+1)%1*0.8)+x*0.09)); }
@@ -2638,7 +2642,7 @@ function drawGL(){
     if(hi&&(o.lm||o.k==='lamp'||o.k==='sign'||o.k==='bench')) GL.cast(t,x,GY+o.y+3,o.h/im.height,o.flip,0.5,sun);
     GL.prop('objs',t,x,GY+o.y+4,o.h,o.flip,WIND[o.k]?wind*lean(o.x,T,WIND[o.k]):0);
     if(o.k==='fountain'||o.k==='hives'||o.k==='hut') lively(GL,o,x,GY+o.y+4,T);
-    if(o.k==='sign'){ var sw=ow, st0=GY+o.y+4-o.h; sp=GL.spr('objs',signTex(o.n)); sp.position.set(x-sw/2,st0); sp.scale.set(0.5,0.5);
+    if(o.k==='sign'){ var sw=ow, st0=GY+o.y+4-o.h; signSpr('objs',o.n,x-sw/2,st0);
       if(o.n===cur) curSign=[x,st0,sw,o.h];
       if(o.n===cur) HOT.push({k:'sign',x:x-sw/2,y:st0+o.h*0.09,w:sw,h:o.h*0.37,cx:x,top:st0+o.h*0.09}); }
     if(om) GL.dim(om,1-pov.sum); }
@@ -2695,7 +2699,7 @@ function drawGL(){
       sp=GL.blob('glow','dot',fxx,fyy,11,11,0xdcff78,fa); sp.blendMode='add'; }
     /* the marker for this stop stays readable after dark */
     pov.sgn=pov.hop&&pov.hop.air?0:Math.min(1,(pov.sgn===undefined?1:pov.sgn)+0.05);
-    if(curSign&&pov.sgn>0){ sp=GL.spr('text',signTex(cur)); sp.position.set(curSign[0]-curSign[2]/2,curSign[1]+oy); sp.scale.set(0.5,0.5); sp.alpha=dusk*0.8*pov.sgn; } }
+    if(curSign&&pov.sgn>0){ sp=signSpr('text',cur,curSign[0]-curSign[2]/2,curSign[1]+oy); sp.alpha=dusk*0.8*pov.sgn; } }
   cues(T,fxp,base,sx); cheerFx(T); crossFx(T,sx);
   GL.end();
   if(got!==pov.got){ if(got>pov.got&&pov.got>=0&&pov.running) SND.play('treat'); pov.got=got; $('hCoins').textContent=got+' / '+PC.length; }
@@ -2885,9 +2889,10 @@ function signText(n,x,top,w,h){
   g.font='700 '+(h*0.082)+'px '+f; g.fillStyle='rgba(28,14,4,.55)'; g.fillText(STOPS[n-1].label.toUpperCase(),x,y2+h*0.007,bx*2);
   g.fillStyle=ok?'#bfe8a8':'#ffd45e'; g.fillText(STOPS[n-1].label.toUpperCase(),x,y2,bx*2);
 }
-function railRow(x0,x1,base,rh){ if(!IM.rail) return; var rim=IM.rail, k0=rh/rim.height, srcw=rim.width*0.9, endw=rim.width*0.1*k0, span=x1-x0, nr=Math.max(1,Math.round((span-endw)/(srcw*k0))), tw2=(span-endw)/nr, j;
-  for(j=0;j<nr;j++) g.drawImage(rim,0,0,srcw,rim.height,x0+j*tw2,base-rh,tw2+1,rh);
-  g.drawImage(rim,srcw,0,rim.width-srcw,rim.height,x1-endw,base-rh,endw,rh); }
+/* A run of rail. The picture is three posts and the bars between them, and its third post is its first one again RAILP further on, so each length starts on the post where the last one ended. */
+var RAILP=436/494;
+function railRow(x0,x1,base,rh){ if(!IM.rail) return; var rim=IM.rail, W=rim.width, H=rim.height, nr=Math.max(1,Math.round(((x1-x0)*H/rh/W-1)/RAILP)+1), kx=(x1-x0)/(W*((nr-1)*RAILP+1)), j, sw;
+  for(j=0;j<nr;j++){ sw=j<nr-1?W*0.9:W; g.drawImage(rim,0,0,sw,H,x0+j*W*RAILP*kx,base-rh,sw*kx,rh); } }
 /* the footbridge: the far rail and a deck that widens toward the viewer */
 function bridgeDeck(b0,b1,dy0,dy1){
   var F0=b0+16, F1=b1-16, N0=b0-10, N1=b1+10, i;
@@ -2896,7 +2901,7 @@ function bridgeDeck(b0,b1,dy0,dy1){
   var np=16, t0, t1, pgr;
   for(i=0;i<np;i++){ t0=i/np; t1=(i+1)/np; pgr=g.createLinearGradient(0,dy0,0,dy1); pgr.addColorStop(0,i%2?'#a87b46':'#b1844d'); pgr.addColorStop(1,i%2?'#c2935a':'#cb9c62'); g.fillStyle=pgr;
     g.beginPath(); g.moveTo(F0+(F1-F0)*t0+1,dy0+2); g.lineTo(F0+(F1-F0)*t1-1,dy0+2); g.lineTo(N0+(N1-N0)*t1-1.5,dy1-3); g.lineTo(N0+(N1-N0)*t0+1.5,dy1-3); g.closePath(); g.fill(); }
-  var wg=g.createLinearGradient(0,dy0,0,dy1); wg.addColorStop(0,'rgba(60,34,12,.38)'); wg.addColorStop(.3,'rgba(60,34,12,0)'); wg.addColorStop(1,'rgba(60,34,12,0)'); g.fillStyle=wg; g.fillRect(b0-12,dy0,BRW+24,dy1-dy0);
+  var wg=g.createLinearGradient(0,dy0,0,dy1); wg.addColorStop(0,'rgba(60,34,12,.38)'); wg.addColorStop(.3,'rgba(60,34,12,0)'); wg.addColorStop(1,'rgba(60,34,12,0)'); g.fillStyle=wg; g.beginPath(); g.moveTo(F0-3,dy0); g.lineTo(F1+3,dy0); g.lineTo(N1+3,dy1); g.lineTo(N0-3,dy1); g.closePath(); g.fill();
   g.fillStyle='#6b4423'; g.fillRect(N0-4,dy1-3,N1-N0+8,13); g.fillStyle='rgba(255,226,170,.4)'; g.fillRect(N0-4,dy1-3,N1-N0+8,2); g.fillStyle='rgba(30,16,4,.3)'; g.fillRect(N0-4,dy1+7,N1-N0+8,3);
 }
 /* The gateway over the footbridge. The board, high above Wilma, carries the effective date. The plate under it reads Acme, LLC on the way in and
@@ -3131,6 +3136,12 @@ function splitTails(only){
       PART[k]={body:b,tail:t};
     }catch(e){}
   });
+}
+/* the creek comes into sight softly on the far lawn, where the lawn itself is blurred, instead of starting on a hard line */
+function farEdge(im){
+  try{ var b=document.createElement('canvas'), c, gr, h=im.height*0.07, i; b.width=im.width; b.height=im.height; c=b.getContext('2d'); c.drawImage(im,0,0);
+    c.globalCompositeOperation='destination-out'; gr=c.createLinearGradient(0,0,0,h); for(i=0;i<=8;i++) gr.addColorStop(i/8,'rgba(0,0,0,'+(1-i*i/64*(3-i/4)).toFixed(3)+')'); c.fillStyle=gr; c.fillRect(0,0,im.width,h); return b;
+  }catch(e){ return im; }
 }
 /* how far the tail is lifted, in radians: quick happy wagging for a while after good news, otherwise two soft thumps now and then */
 function wagOf(T){
@@ -3423,7 +3434,7 @@ var kept={}, moreArt=function(){};
     l.sort(function(a,b){ return FIRST.indexOf(b)-FIRST.indexOf(a); }).forEach(function(k){ get(k,function(){ if(SIT[k]) splitTails(k); (MADE[k]||[]).forEach(GL.unbake); kick(); if(--n===0) keepArt(); }); }); sharpTrees(); kit(); };
   /* the trees come at their usual size first, so the walk starts as soon as before; where the screen can show it, the sharp ones take their place while the start page is being read */
   function sharpTrees(){ if(!HI2X||(LAY==='tall'&&ARTX<1.8)) return; for(var i=0;i<10;i++) (function(k){ var im=new Image(); im.onload=function(){ im._k=2; IM[k]=im; GL.drop(k); kick(); }; im.src='img/2x/'+k+'.webp'; })('tree'+i); }
-  function get(k,fn){ var im=new Image(), u=src[k], hi=u.indexOf('img/2x/')===0; im.onload=function(){ if(hi) im._k=2; if(!IM[k]) IM[k]=im; fn(); }; im.onerror=function(){ if(hi){ hi=false; im.src=u.replace('img/2x/','img/'); } else fn(); }; im.src=u; }
+  function get(k,fn){ var im=new Image(), u=src[k], hi=u.indexOf('img/2x/')===0; im.onload=function(){ if(hi) im._k=2; if(!IM[k]) IM[k]=k==='creek'?farEdge(im):im; fn(); }; im.onerror=function(){ if(hi){ hi=false; im.src=u.replace('img/2x/','img/'); } else fn(); }; im.src=u; }
   ks.forEach(function(k){ get(k,one); });
   if(document.fonts&&document.fonts.load) document.fonts.load('700 20px Fredoka').then(function(){ draw(); },function(){});
 })();
@@ -4794,6 +4805,7 @@ function fitHud(W,H,u){
   var room=LAY==='tall'&&H>=92*u&&W>=44*u;
   if(room) stage.style.setProperty('--mw',Math.min(W*0.6,38*u).toFixed(1)+'px');
   stage.classList.toggle('roomy',room);
+  stage.classList.toggle('statrow',LAY==='tall'&&W>=98*u);
   stage.classList.toggle('mapfit',LAY==='tall'&&W*471/1100>=0.45*H);
 }
 /* field radio: one message on the way to each stop, then a status report from the trail clock.
