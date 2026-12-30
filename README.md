@@ -6,7 +6,7 @@
 
 Nothing to install, no sign-in, no cost. It runs on a phone, a tablet or a computer.
 
-[![A short preview: Wilma, a black Lab in a red harness, walks through a painted autumn park beside the question "How does a student clinician prepare for a company conversion?" She passes four of the 14 trail stops of one hypothetical matter, sits beside an email with one line corrected before it goes out and a question about the order of review, walks a draft past each review, and carries sample documents marked for training only. The closing note says this is for education and is not legal advice.](.github/media/conversion-trail-preview.webp)](https://conversion-trail.netlify.app)
+<a href="https://conversion-trail.netlify.app"><picture><source srcset=".github/media/conversion-trail-preview.avif" type="image/avif"><img src=".github/media/conversion-trail-preview.webp" alt="A silent preview: Wilma, a black Lab in a red harness, walks through a painted autumn park beside the question &quot;How does a student clinician prepare for a company conversion?&quot; She passes four of the 14 trail stops of one hypothetical matter, sits beside an email with one line corrected before it goes out and a question about the order of review, walks a draft past each review, and carries sample documents marked for training only. The closing note says this is for education and is not legal advice." width="100%"></picture></a>
 
 [Download the 50-second demo with sound](https://github.com/enzoescalante/the-conversion-trail/raw/main/.github/media/conversion-trail-demo.mp4) (MP4, 10 MB)
 
