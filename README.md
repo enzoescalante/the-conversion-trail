@@ -6,9 +6,9 @@
 
 Nothing to install, no sign-in, no cost. It runs on a phone, a tablet or a computer.
 
-[![A short preview of the walk: Wilma on the start page, trotting past the first signs and fetching the documents, a question that marks up the paper, what the wrong answer did six months later, and the creek where Acme, LLC becomes Acme, Corp.](.github/media/conversion-trail-preview.webp)](https://conversion-trail.netlify.app)
+[![A short preview: Wilma, a black Lab in a red harness, walks through a painted autumn park beside the question "How does a student clinician prepare for a company conversion?" She passes four of the 14 trail stops of one hypothetical matter, sits beside an email with one line corrected before it goes out and a question about the order of review, walks a draft past each review, and carries sample documents marked for training only. The closing note says this is for education and is not legal advice.](.github/media/conversion-trail-preview.webp)](https://conversion-trail.netlify.app)
 
-[Download the 45-second demo with sound](https://github.com/enzoescalante/the-conversion-trail/raw/main/.github/media/conversion-trail-demo.mp4) (MP4, 10 MB)
+[Download the 50-second demo with sound](https://github.com/enzoescalante/the-conversion-trail/raw/main/.github/media/conversion-trail-demo.mp4) (MP4, 10 MB)
 
 You are the clinician, and Wilma the black Lab knows the way. You take Acme, LLC down a park trail, from the first intake email to the closing letter, and bring it out the far side as Acme, Corp.
 
