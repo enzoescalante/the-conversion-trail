@@ -27,6 +27,7 @@ For anyone who wants to change the trail or reuse its parts. To play it or use i
 | `public/share.jpg` | The picture a chat or an email shows when someone shares the link |
 | `tools/landmarks/` | How the landmarks, skies, trees, the gateway on the footbridge and the strips of Wilma's movements were made; nothing in it ships with the trail |
 | `tools/wilma-moves/` | How the pictures between Wilma's poses were made; nothing in it ships with the trail |
+| `public/feedback/` | The feedback form and its thank-you page (see [publishing.md](publishing.md)) |
 | `public/icons/` | The app icon (Wilma), for installing the trail on a phone or computer |
 | `tests/fixtures/content`, `tests/fixtures/*-original.json` | A frozen copy of the content and snapshots of the stops, puddles and ask lists it builds, used by `npm run check` to catch code changes. Text saved in the editor needs no snapshot refresh |
 

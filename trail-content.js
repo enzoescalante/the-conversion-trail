@@ -243,8 +243,12 @@ export default function trailContent() {
       // in content/site.json ("Site settings" in /admin). Umami counts visits and the trail's events
       // (walk started, stop cleared, puddle missed, trail finished), with no names, answers or cookies.
       const id = readSite(root).umamiWebsiteId;
-      if (!(ctx && ctx.server) && id) {
-        tags.push({ tag: 'script', attrs: { defer: true, src: 'https://cloud.umami.is/script.js', 'data-website-id': id, 'data-do-not-track': 'true' }, injectTo: 'head' });
+      // Only visits to the trail's own address (the canonical link in index.html) are counted, so the
+      // quality checks, test copies and local pages are not.
+      if (!(ctx && ctx.server) && id && process.env.CONTEXT !== 'deploy-preview') {
+        const own = /<link rel="canonical" href="https?:\/\/([^/"]+)/.exec(html);
+        if (!own) throw new Error('index.html needs its canonical link: visits are counted for that address only');
+        tags.push({ tag: 'script', attrs: { defer: true, src: 'https://cloud.umami.is/script.js', 'data-website-id': id, 'data-domains': own[1], 'data-do-not-track': 'true' }, injectTo: 'head' });
       }
       return { html, tags };
     },

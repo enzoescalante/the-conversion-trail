@@ -33,4 +33,8 @@ The build hook link can only start a build; it can't change or read anything in 
 
 Umami Cloud's free Hobby plan counts visits and four trail events: walk started, stop cleared (with the stop number), puddle missed (the stop number, first miss only) and trail finished. It sends no names, answers or cookies, and skips browsers that ask not to be tracked. To turn it on, make a free Umami Cloud account, add the site, and paste its website ID into Site settings in the editor. Counts start after the next nightly publish.
 
-The page's content policy in `netlify.toml` lets it load only its own files. If counts are ever turned on, add Umami's addresses there too, to `script-src` and `connect-src`.
+The website ID in this repository is empty, so a copy you publish counts nothing until you add your own. The live trail has its own ID. While your copy counts nothing, take the sentence about counting out of Sources and notes in `index.html` and out of the README. The page's content policy in `netlify.toml` already allows Umami's two addresses. Only visits to the address in the page's canonical link are counted, so test copies and the quality checks are not.
+
+## Feedback
+
+The form at `/feedback/` (`public/feedback/`) needs no account. Netlify Forms collects what people send: in Netlify, open the site, then Forms, and turn on form detection once. The next build finds the form. Under Submission notifications, add your email to get each note as it comes. Look in the spam list now and then, because real notes can land there.

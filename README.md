@@ -28,7 +28,7 @@ Questions a student misses come back later. The last screen shows what they did 
 - **When to use it:** before a student's first conversion matter, or stop by stop in class.
 - **Company size:** pick one to ten members, and the emails, signatures, share numbers and sample papers follow.
 - **Practice copies in Word:** the engagement letter, the members' consent and the letter that tells others about the new name.
-- **Privacy:** a walk is saved only in the student's own browser, and so are any names typed for the Word copies. Nothing typed is sent anywhere, and visits are not counted.
+- **Privacy:** a walk is saved only in the student's own browser, and so are any names typed for the Word copies. Nothing typed on the trail is sent anywhere. Visits, stops cleared, missed questions and finished walks are counted with [Umami](https://umami.is/), without cookies, names or answers. Only the feedback form sends what you write in it.
 
 ## What it is not
 
@@ -36,7 +36,7 @@ It is a teaching sample, not legal advice. Acme and its members are invented. La
 
 ## Found a mistake?
 
-[Tell us here](https://github.com/enzoescalante/the-conversion-trail/issues/new/choose) and say which stop it is on. You need a free GitHub account for that. Please leave out anything about a real client. For a security problem, see [SECURITY.md](SECURITY.md) instead.
+[Tell us on a short form](https://conversion-trail.netlify.app/feedback/), no account needed, or [open an issue](https://github.com/enzoescalante/the-conversion-trail/issues/new/choose) if you use GitHub. Please leave out anything about a real client. For a security problem, see [SECURITY.md](SECURITY.md) instead.
 
 ## Run it on your own computer
 

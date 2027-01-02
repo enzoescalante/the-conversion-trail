@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tell us what you think | The Conversion Trail</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="/icons/icon-192.png" type="image/png">
+<link rel="stylesheet" href="/feedback/feedback.css">
+<script src="/feedback/feedback.js" defer></script>
+</head>
+<body>
+<main>
+<h1>Tell us what you think</h1>
+<p>The trail is new, and your answer decides what gets fixed next. Only the first box is needed.</p>
+<p class="warn"><strong>Please leave out anything about a real client:</strong> no names, numbers or facts from a real matter.</p>
+<!-- Netlify reads this form when it builds the site and collects what people send (Forms in the site's Netlify page). -->
+<form name="trail-feedback" method="POST" action="/feedback/thanks/" data-netlify="true" netlify-honeypot="website">
+<input type="hidden" name="form-name" value="trail-feedback">
+<input type="hidden" name="subject" value="Conversion Trail feedback (%{submissionId})">
+<p class="trap" aria-hidden="true"><label>Leave this empty <input name="website" tabindex="-1" autocomplete="off"></label></p>
+<label for="message">What confused you, looked wrong, or worked well?</label>
+<textarea id="message" name="message" rows="6" required maxlength="4000"></textarea>
+<label for="stop">Which stop is it about? <span>(optional)</span></label>
+<select id="stop" name="stop">
+<option value="">The whole trail</option>
+<option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option>
+<option>8</option><option>9</option><option>10</option><option>11</option><option>12</option><option>13</option><option>14</option>
+</select>
+<fieldset>
+<legend>Would you use it with students? <span>(optional)</span></legend>
+<label class="pick"><input type="radio" name="would-use" value="Yes"> Yes</label>
+<label class="pick"><input type="radio" name="would-use" value="Maybe"> Maybe</label>
+<label class="pick"><input type="radio" name="would-use" value="No"> No</label>
+<label class="pick"><input type="radio" name="would-use" value="I am a student"> I'm a student</label>
+</fieldset>
+<label for="name">Your name and school <span>(optional)</span></label>
+<input id="name" name="name" type="text" autocomplete="name" maxlength="200">
+<label for="email">Your email, if you'd like a reply <span>(optional)</span></label>
+<input id="email" name="email" type="email" autocomplete="email" maxlength="200">
+<label class="pick quote"><input type="checkbox" name="may-quote" value="Yes"> You may quote me, with my name and school</label>
+<button type="submit">Send</button>
+</form>
+<p class="small">What you send goes to the person who runs the trail, through Netlify, the company that hosts it. Nothing from your walk is sent with it.</p>
+<p class="small"><a href="/">Back to the trail</a></p>
+</main>
+</body>
+</html>

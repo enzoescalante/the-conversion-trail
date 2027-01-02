@@ -1,6 +1,6 @@
 # Security
 
-The Conversion Trail is a free teaching game. Players have no accounts and pay nothing. Progress, and any names typed for the Word copies, stay in the player's own browser. Nothing typed is sent anywhere.
+The Conversion Trail is a free teaching game. Players have no accounts and pay nothing. Progress, and any names typed for the Word copies, stay in the player's own browser. Nothing typed on the trail is sent anywhere. Only the feedback form sends what is written in it, through Netlify Forms.
 
 ## Report a problem
 

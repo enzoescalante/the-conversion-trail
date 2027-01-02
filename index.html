@@ -672,9 +672,10 @@ strong{color:var(--hi);font-weight:700}
 .m-cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:calc(var(--u)*6);align-items:start}
 .game[data-lay=mid] .m-cols,.game[data-lay=tall] .m-cols{grid-template-columns:minmax(0,1fr);gap:calc(var(--u)*3)}
 .m-list{display:flex;flex-direction:column}
-.m-list button{display:flex;align-items:center;gap:1em;padding:calc(var(--u)*1.75) calc(var(--u)*1);background:none;border:0;border-bottom:1px solid var(--line2);color:var(--ink);font-family:var(--display);font-weight:600;font-size:1.04em;letter-spacing:.07em;text-transform:uppercase;text-align:left}
-.m-list button .ic{color:var(--gold)}
-.m-list button:hover{color:var(--gold);background:linear-gradient(90deg,rgba(42,104,55,.13),rgba(42,104,55,0))}
+.m-list button,.m-list a{text-decoration:none}
+.m-list button,.m-list a{display:flex;align-items:center;gap:1em;padding:calc(var(--u)*1.75) calc(var(--u)*1);background:none;border:0;border-bottom:1px solid var(--line2);color:var(--ink);font-family:var(--display);font-weight:600;font-size:1.04em;letter-spacing:.07em;text-transform:uppercase;text-align:left}
+.m-list button .ic,.m-list a .ic{color:var(--gold)}
+.m-list button:hover,.m-list a:hover{color:var(--gold);background:linear-gradient(90deg,rgba(42,104,55,.13),rgba(42,104,55,0))}
 .m-list button.danger:hover,.m-list button.armed{color:var(--red)}
 .m-list button.armed .ic{color:var(--red)}
 .orders{list-style:none;margin:0;padding:0}
@@ -1355,6 +1356,7 @@ button.s-name:active{transform:translateY(1px)}
 .gs .screen,.gs .enc{animation:none}
 .tcard b i{display:inline-block;font-style:normal}
 .st-note{margin:0;font-size:max(11px,.82em);color:rgba(246,233,200,.72);letter-spacing:.01em}
+.st-note a{color:#ffd45e}
 .st-note b{font-weight:600;color:rgba(246,233,200,.92)}
 
 /* =====================================================================
@@ -1746,7 +1748,7 @@ a.cite:hover{color:var(--gold);background:rgba(42,104,55,.1);text-decoration-col
         <button class="btn lg" id="newBtn" type="button" data-act="new" hidden><svg class="ic" aria-hidden="true"><use href="#i-reset"/></svg><span id="newLbl">Start a new walk</span></button>
         <button class="btn lg" type="button" data-act="guide"><svg class="ic" aria-hidden="true"><use href="#i-book"/></svg><span>Trail guide</span></button>
       </div>
-      <p class="st-note"><b>A teaching example.</b> Acme and its members are invented. Not legal advice.</p>
+      <p class="st-note"><b>A teaching example.</b> Acme and its members are invented. Not legal advice. <a href="feedback/" target="_blank" rel="noopener">Tell us what you think</a></p>
     </div>
   </div>
 </main>
@@ -1755,7 +1757,7 @@ a.cite:hover{color:var(--gold);background:rgba(42,104,55,.1);text-decoration-col
 <template id="aboutTpl">
   <div class="read">
     <p class="notice"><strong>Hypothetical for teaching.</strong> Acme and its members are invented, and the dates are computed from the start date you enter. The route follows Pennsylvania and Delaware law and one law school clinic's syllabus, templates and practice. Not legal advice. Confirm fees and statutes against the sources below. The trail rules in the menu come from the clinic syllabus and clinic practice.</p>
-    <p><strong>Found a mistake?</strong> <a href="https://github.com/enzoescalante/the-conversion-trail/issues/new/choose">Say so on the trail's GitHub page</a>. You need a free GitHub account. Please leave out anything about a real client.</p>
+    <p><strong>Found a mistake?</strong> <a href="feedback/" target="_blank" rel="noopener">Tell us on a short form</a>. No account needed. Please leave out anything about a real client.</p>
     <h3>How to read the tags</h3>
     <div class="legend">
       <div class="item"><span class="b v">Verified</span><span>checked against the official or statutory source in December 2026</span></div>
@@ -1774,7 +1776,7 @@ a.cite:hover{color:var(--gold);background:rgba(42,104,55,.1);text-decoration-col
       <li>Clinic materials: one law school clinic's syllabus, procedures, templates and class materials, and pictures of the Pennsylvania online Statement of Conversion. Names, numbers and addresses in the pictures were replaced with Acme placeholders, and the sample emails were written for Acme.</li>
     </ul>
     <p class="small"><strong>Not checked against a primary source:</strong> 8 Del. C. §§ 102(b)(7) and 141(f), the planned windows in the trail clock, the general descriptions of vesting, reserved shares, common stock and par value in the stock tools, the federal tax points at stop 12, first-year due dates in the date planner, the text of 15 Pa.C.S. § 4124(b) itself (confirmed in force and cross-referenced; the two-newspaper rule is from Department of State guidance), and the Pennsylvania portal screens, which may have changed since the pictures were taken.</p>
-    <p class="small">Wilma, the five people, the park, the trail signs and the map are original illustration generated with Higgsfield for this page, and eight of the landmarks along the way were modeled in <a href="https://www.blender.org/">Blender</a>. The walk is a picture of a legal change, not a move: nothing travels, and Acme can stay in Pennsylvania and register there as a foreign corporation. Your walk is saved in this browser only.</p>
+    <p class="small">Wilma, the five people, the park, the trail signs and the map are original illustration generated with Higgsfield for this page, and eight of the landmarks along the way were modeled in <a href="https://www.blender.org/">Blender</a>. The walk is a picture of a legal change, not a move: nothing travels, and Acme can stay in Pennsylvania and register there as a foreign corporation. Your walk is saved in this browser only. Visits, stops cleared, missed questions and finished walks are counted with <a href="https://umami.is/">Umami</a>, without cookies, names or answers.</p>
     <h3>Credits and licenses</h3>
     <p class="small">The park is drawn with <a href="https://pixijs.com/">PixiJS</a> and PixiJS Filters (MIT license), and the boards move with <a href="https://gsap.com/">GSAP</a> (GreenSock standard license). The tool charts are drawn with <a href="https://echarts.apache.org/">Apache ECharts</a> (Apache License 2.0) and the full-view pop-out is <a href="https://photoswipe.com/">PhotoSwipe</a> (MIT license). The typefaces are Fredoka and Source Sans 3 (SIL Open Font License 1.1). The tour is <a href="https://driverjs.com/">Driver.js</a>, the puddle review runs on <a href="https://github.com/open-spaced-repetition/ts-fsrs">ts-fsrs</a>, the Word copies are filled by <a href="https://github.com/alonrbar/easy-template-x">easy-template-x</a> with <a href="https://stuk.github.io/jszip/">JSZip</a>, and <a href="https://github.com/GoogleChrome/workbox">Workbox</a> keeps the trail working offline (all MIT license). The license texts travel with the page files. The bark is a generated sound effect; every other sound is made in the page.</p>
   </div>
@@ -3534,7 +3536,7 @@ var FX=(function(){
     if(ps!==s){
       if(['menu','clock','guide','about','review'].indexOf(ps)<0) board(box);
       rise(q('.s-head',box),{y:-8,delay:0.06});
-      if(s==='menu'){ rise(q('.m-list button',box),{x:-14,y:0,s:0.045,delay:0.12}); rise(kids(q('.m-cols .read',box)[0]),{delay:0.2,s:0.04}); }
+      if(s==='menu'){ rise(q('.m-list button,.m-list a',box),{x:-14,y:0,s:0.045,delay:0.12}); rise(kids(q('.m-cols .read',box)[0]),{delay:0.2,s:0.04}); }
       else if(s==='guide'){ rise(q('.g-index button',box),{x:-10,y:0,s:0.018,d:0.28,delay:0.1}); rise(q('.g-read',box),{delay:0.14}); }
       else rise(kids(q('.s-body',box)[0]),{delay:0.14,s:0.04});
     } else if(s==='guide'&&a[3]!==b[3]) rise(kids(q('.g-read',box)[0]),{x:(+a[3]>+b[3]?1:-1)*18,y:0,s:0.035});
@@ -4269,6 +4271,7 @@ function sysHTML(){
     +'<button type="button" data-act="review">'+IC('trap')+'<span>Puddle review'+(revDue().length?' · '+revDue().length+' ready':'')+'</span></button>'
     +'<button type="button" data-act="tour">'+IC('play')+'<span>Take the tour</span></button>'
     +'<button type="button" data-act="about">'+IC('info')+'<span>Sources and notes</span></button>'
+    +'<a href="feedback/?stop='+cur+'" target="_blank" rel="noopener">'+IC('send')+'<span>Tell us what you think</span></a>'
     +'<button type="button" data-act="reset" class="danger'+(armed?' armed':'')+'">'+IC('reset')+'<span>'+(armed?'Press again to erase this walk':'Reset my walk')+'</span></button></nav>'
     +'<div class="read"><h3>Your walk</h3><p>Stop '+cur+' of '+STOPS.length+': '+STOPS[cur-1].label+'. '+clearedCount()+' cleared, '+gotPapers()+' of '+TOTAL_RELICS+' documents, '+fmt(score())+' points.</p><p class="small">'+paceText()+'</p>'
     +'<h3>Trail rules</h3><ul class="orders"><li><b>24 h</b><span>first contact with a new client</span></li><li><b>48 h</b><span>to answer any client email</span></li><li><b>Weekly</b><span>client status and a '+CASE+' comment</span></li><li><b>Clinic partner first</b><span>before any attorney review</span></li><li><b>All in '+CASE+'</b><span>time, emails, notes</span></li><li><b>Scope</b><span>only what the engagement letter says</span></li></ul>'
@@ -4577,7 +4580,7 @@ function finHTML(){
     +'<div class="e-body finale"><b>'+fmt(score())+' points</b><p>'+gotPapers()+' of '+TOTAL_RELICS+' documents fetched and '+c+' of '+STOPS.length+' trail stops cleared.'+(open.length?' Still open: '+(open.length===1?'stop ':'stops ')+open.join(', ')+'.':'')+(walkOpen()?'':' Client trust: '+trustLv()+'.')+'</p>'
     +lastWords()
     +'<h3>What you showed</h3>'+skillRows()
-    +(top.length?'<h3>Worth another walk</h3><ul class="ag">'+top.map(function(x){ return '<li><button type="button" data-goto="'+x.n+'"><i>'+x.n+'</i><span><b>'+x.s.label+'</b>'+x.w[0].charAt(0).toUpperCase()+x.w.join(', ').slice(1)+'</span>'+IC('right')+'</button></li>'; }).join('')+'</ul>'+(ag.length>4?'<p class="small">'+(Math.min(ag.length,8)-4)+' more on the printed page.</p>':''):'<p class="allgood">'+IC('check')+' Nothing to redo. You cleared every stop cleanly.</p>')+'<p class="small">Found a mistake on the trail? <a href="https://github.com/enzoescalante/the-conversion-trail/issues/new/choose">Say so on GitHub</a>, without anything about a real client.</p></div>'
+    +(top.length?'<h3>Worth another walk</h3><ul class="ag">'+top.map(function(x){ return '<li><button type="button" data-goto="'+x.n+'"><i>'+x.n+'</i><span><b>'+x.s.label+'</b>'+x.w[0].charAt(0).toUpperCase()+x.w.join(', ').slice(1)+'</span>'+IC('right')+'</button></li>'; }).join('')+'</ul>'+(ag.length>4?'<p class="small">'+(Math.min(ag.length,8)-4)+' more on the printed page.</p>':''):'<p class="allgood">'+IC('check')+' Nothing to redo. You cleared every stop cleanly.</p>')+'<p class="small">Your opinion shapes the trail. <a href="feedback/" target="_blank" rel="noopener">Tell us what worked and what didn\'t</a>, without anything about a real client.</p></div>'
     +'<footer class="e-foot"><button class="btn sm" type="button" data-act="close">Stay here</button><span class="sp"></span><button class="btn sm" type="button" data-act="guide">Trail guide</button><button class="btn sm" type="button" data-act="about">Sources</button><button class="btn primary" type="button" data-act="print">'+IC('print')+'<span>Print my walk</span></button></footer>';
 }
 function bare(h){ var d=document.createElement('div'); d.innerHTML=fill(h); return plainOf(d); }
